@@ -8985,264 +8985,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Onsemi CAV24M01WE-GT3"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "ROM"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "CAV24M01WE-GT3"
-				(at 0 -7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 25.4 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/CAV24M01-D.PDF"
-				(at 0 -16.002 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "EEPROM Memory IC 1Mbit I2C 1 MHz 400 ns 8-SOIC"
-				(at 0 -13.462 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Onsemi CAV24M01WE-GT3"
-				(at 0 -10.922 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "CAV24M01WE-GT3"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOIC8_ONS SOIC8_ONS-M SOIC8_ONS-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Onsemi CAV24M01WE-GT3_0_0"
-				(rectangle
-					(start -5.08 6.35)
-					(end 5.08 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Onsemi CAV24M01WE-GT3_1_0"
-				(pin no_connect line
-					(at -7.62 3.81 0)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 1.27 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -1.27 0)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 7.62 -3.81 180)
-					(length 2.54)
-					(name "SDA"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 7.62 -1.27 180)
-					(length 2.54)
-					(name "SCL"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 7.62 1.27 180)
-					(length 2.54)
-					(name "WP"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 -3.81 0)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 3.81 180)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Panasonic ERJ-UP6F1R20V"
 			(pin_numbers
 				(hide yes)
@@ -10472,6 +10214,241 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:STM M24512-DRMN8TP/K"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "ROM"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "M24512"
+				(at 0 -7.874 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:STM M24512"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/9f/b1/6f/6d/89/91/4b/b5/DM00149697.pdf/files/DM00149697.pdf/jcr:content/translations/en.DM00149697.pdf"
+				(at 0 -17.018 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "EEPROM Memory IC 512Kbit I2C 1 MHz 450 ns 8-SOIC"
+				(at 0 -12.446 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "STM M24512-DRMN8TP/K"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "STM M24512-DRMN8TP/K_0_0"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "STM M24512-DRMN8TP/K_1_0"
+				(pin input line
+					(at -7.62 3.81 0)
+					(length 2.54)
+					(name "E0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 1.27 0)
+					(length 2.54)
+					(name "E1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -1.27 0)
+					(length 2.54)
+					(name "E2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 -3.81 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 7.62 -1.27 180)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at 7.62 1.27 180)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -3.81 0)
+					(length 2.54)
+					(name "~{WC}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 3.81 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -16068,7 +16045,7 @@
 	)
 	(rectangle
 		(start 193.04 304.165)
-		(end 273.05 347.98)
+		(end 295.275 347.98)
 		(stroke
 			(width 0)
 			(type default)
@@ -16768,9 +16745,9 @@
 		)
 		(uuid "a58b102d-a78d-452c-9ea2-b0301880faf5")
 	)
-	(text "I2C Address (Ax = Ex)\n+----+----++------+\n| A1 | A2 || Hex  |\n+----+----++------+\n|  0 |  0 || 0x?? |\n|  0 |  1 || 0x?? |\n|  1 |  0 || 0x?? |\n|  1 |  1 || 0x?? |\n+----+----++------+"
+	(text "M24512-DRE I2C ADDRESS SELECT  (0 = GND, 1 = VCC)\n+----+----+----+--------+-------+-------+---------+\n| E2 | E1 | E0 | 7-bit  | Write | Read  | ID page |\n+----+----+----+--------+-------+-------+---------+\n|  0 |  0 |  0 |  0x50  | 0xA0  | 0xA1  |  0x58   |\n|  0 |  0 |  1 |  0x51  | 0xA2  | 0xA3  |  0x59   |\n|  0 |  1 |  0 |  0x52  | 0xA4  | 0xA5  |  0x5A   |\n|  0 |  1 |  1 |  0x53  | 0xA6  | 0xA7  |  0x5B   |\n|  1 |  0 |  0 |  0x54  | 0xA8  | 0xA9  |  0x5C   |\n|  1 |  0 |  1 |  0x55  | 0xAA  | 0xAB  |  0x5D   |\n|  1 |  1 |  0 |  0x56  | 0xAC  | 0xAD  |  0x5E   |\n|  1 |  1 |  1 |  0x57  | 0xAE  | 0xAF  |  0x5F   |\n+----+----+----+--------+-------+-------+---------+\nTie E pins directly to VCC/GND. Floating = reads as 0.\nID page addresses (0x58-0x5F) are also claimed on the bus."
 		(exclude_from_sim no)
-		(at 247.142 310.388 0)
+		(at 244.094 306.324 0)
 		(effects
 			(font
 				(face "DejaVu Sans Mono")
@@ -16954,7 +16931,7 @@
 		)
 		(uuid "fc3d9b0b-676c-4768-bfed-59631f23ae51")
 	)
-	(text "128KiB EEPROM - Redundant"
+	(text "512Kbit EEPROM - Redundant"
 		(exclude_from_sim no)
 		(at 193.294 303.022 0)
 		(effects
@@ -17053,6 +17030,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0841fa03-1b37-4962-8022-15bde18b3aef")
+	)
+	(junction
+		(at 236.22 332.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "088f2a7d-763e-424c-9adf-420e66b1b0b5")
 	)
 	(junction
 		(at 215.9 39.37)
@@ -17553,6 +17536,12 @@
 		(uuid "5b323b56-a92d-4622-a810-175fcb8ce1e0")
 	)
 	(junction
+		(at 236.22 311.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c3825ea-50ac-4eed-b586-a2ae88cf1572")
+	)
+	(junction
 		(at 35.56 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17581,12 +17570,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ef8cc72-c5c8-4388-a95e-36e0ca7cc358")
-	)
-	(junction
-		(at 196.85 318.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60351aaf-96e0-4150-ba8f-69dfe7f5fd18")
 	)
 	(junction
 		(at 114.3 36.83)
@@ -17955,6 +17938,12 @@
 		(uuid "94ef6eaa-378c-46b7-b69e-e9d4c9f8000f")
 	)
 	(junction
+		(at 200.66 313.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95f3ebc7-a29a-4e3d-892d-618a978594f0")
+	)
+	(junction
 		(at 533.4 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18009,12 +17998,6 @@
 		(uuid "9ee8015d-844b-4f51-bc79-62687336fd47")
 	)
 	(junction
-		(at 196.85 316.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9fc8840c-9d2c-4a86-95ea-88b7a974702e")
-	)
-	(junction
 		(at 563.88 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18037,6 +18020,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9d75583-c89a-4223-b778-1d2d7435d455")
+	)
+	(junction
+		(at 200.66 335.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa3703bb-a424-43eb-b5cb-945e453bb7f3")
 	)
 	(junction
 		(at 400.05 59.69)
@@ -18249,12 +18238,6 @@
 		(uuid "c9b843aa-792e-447a-b76f-770711b7a9fc")
 	)
 	(junction
-		(at 196.85 340.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c9df9203-382e-400f-8ea3-8e79502713b3")
-	)
-	(junction
 		(at 154.94 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18315,6 +18298,12 @@
 		(uuid "d5d42e68-9eb3-45ca-8ee0-9d2b4c9fd1e9")
 	)
 	(junction
+		(at 200.66 311.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5f684b8-3f13-4790-9916-dc1e4054d0ac")
+	)
+	(junction
 		(at 563.88 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18367,6 +18356,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9601ffa-eb18-467a-9174-40a253a5250e")
+	)
+	(junction
+		(at 236.22 340.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9d008c5-e90d-4fa3-aa36-b468e75a4502")
 	)
 	(junction
 		(at 154.94 57.15)
@@ -18463,6 +18458,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed121ab2-93dd-48d2-901e-f6d10cb604fe")
+	)
+	(junction
+		(at 236.22 318.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef7371e8-a39c-47ea-ac2c-4d594ac5e41e")
 	)
 	(junction
 		(at 520.7 76.2)
@@ -18669,16 +18670,6 @@
 			(type default)
 		)
 		(uuid "01b9182e-b6ce-41e9-be1c-737711fd90c0")
-	)
-	(wire
-		(pts
-			(xy 196.85 332.74) (xy 196.85 335.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02069f58-e3e6-42a9-812f-18b96f0e297b")
 	)
 	(wire
 		(pts
@@ -19602,7 +19593,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 332.74) (xy 234.95 331.47)
+			(xy 236.22 332.74) (xy 236.22 331.47)
 		)
 		(stroke
 			(width 0)
@@ -19642,7 +19633,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 335.28) (xy 222.25 335.28)
+			(xy 220.98 335.28) (xy 223.52 335.28)
 		)
 		(stroke
 			(width 0)
@@ -19732,7 +19723,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 316.23) (xy 222.25 316.23)
+			(xy 220.98 316.23) (xy 223.52 316.23)
 		)
 		(stroke
 			(width 0)
@@ -20312,6 +20303,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 313.69) (xy 205.74 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26b52112-0939-43f0-b10d-37edf331c998")
+	)
+	(wire
+		(pts
 			(xy 154.94 41.91) (xy 154.94 43.18)
 		)
 		(stroke
@@ -20339,16 +20340,6 @@
 			(type default)
 		)
 		(uuid "275b4434-6b28-4741-a300-d9bbdf9fe9bf")
-	)
-	(wire
-		(pts
-			(xy 204.47 337.82) (xy 196.85 337.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "278ae265-61d5-4c91-9a05-3b61525ff080")
 	)
 	(wire
 		(pts
@@ -20452,6 +20443,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 335.28) (xy 200.66 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "294303a2-33ab-4b82-ad58-7a24505c94e5")
+	)
+	(wire
+		(pts
 			(xy 33.02 171.45) (xy 34.29 171.45)
 		)
 		(stroke
@@ -20509,16 +20510,6 @@
 			(type default)
 		)
 		(uuid "2a0c5e7a-e462-4f4b-aa82-7b9eeb1e91b6")
-	)
-	(wire
-		(pts
-			(xy 196.85 337.82) (xy 196.85 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a383754-e102-4f06-9b14-29c731ae052d")
 	)
 	(wire
 		(pts
@@ -20749,6 +20740,16 @@
 			(type default)
 		)
 		(uuid "30770287-14a3-4bd4-81fd-930ee9f8d20d")
+	)
+	(wire
+		(pts
+			(xy 200.66 316.23) (xy 205.74 316.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30ce5b67-10e0-4142-a240-acedb05a81f1")
 	)
 	(wire
 		(pts
@@ -21372,6 +21373,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 311.15) (xy 205.74 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f3c50c0-498c-4030-b832-305c44720935")
+	)
+	(wire
+		(pts
 			(xy 157.48 41.91) (xy 157.48 52.07)
 		)
 		(stroke
@@ -21982,7 +21993,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 313.69) (xy 222.25 313.69)
+			(xy 220.98 313.69) (xy 223.52 313.69)
 		)
 		(stroke
 			(width 0)
@@ -22059,6 +22070,16 @@
 			(type default)
 		)
 		(uuid "4c4d92df-44ac-4173-8d54-81cca00ccb66")
+	)
+	(wire
+		(pts
+			(xy 203.2 332.74) (xy 203.2 331.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c551269-d819-4020-80f3-2222a61a9c93")
 	)
 	(wire
 		(pts
@@ -23512,6 +23533,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 332.74) (xy 200.66 332.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c8d5df5-90aa-4385-82e5-fbc7cb96c669")
+	)
+	(wire
+		(pts
 			(xy 455.93 118.11) (xy 457.2 118.11)
 		)
 		(stroke
@@ -23702,7 +23733,17 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 332.74) (xy 219.71 332.74)
+			(xy 200.66 332.74) (xy 200.66 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f7c818e-555e-4fbc-ae76-ca70f91d8746")
+	)
+	(wire
+		(pts
+			(xy 236.22 332.74) (xy 220.98 332.74)
 		)
 		(stroke
 			(width 0)
@@ -23952,7 +23993,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 320.04) (xy 234.95 318.77)
+			(xy 236.22 320.04) (xy 236.22 318.77)
 		)
 		(stroke
 			(width 0)
@@ -24052,7 +24093,17 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 340.36) (xy 222.25 340.36)
+			(xy 196.85 311.15) (xy 200.66 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77372f25-9eaf-4eb1-8799-1489be713907")
+	)
+	(wire
+		(pts
+			(xy 220.98 340.36) (xy 236.22 340.36)
 		)
 		(stroke
 			(width 0)
@@ -24189,16 +24240,6 @@
 			(type default)
 		)
 		(uuid "7ac2f0e0-4483-44a3-9651-2e9c9a10dd32")
-	)
-	(wire
-		(pts
-			(xy 196.85 313.69) (xy 196.85 316.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ac432ec-fff4-490b-a2f0-bbd6c26b181c")
 	)
 	(wire
 		(pts
@@ -24519,6 +24560,16 @@
 			(type default)
 		)
 		(uuid "822a72df-ce0e-4973-aabb-de201f1c1167")
+	)
+	(wire
+		(pts
+			(xy 200.66 313.69) (xy 200.66 316.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "822f3264-7f2d-42cb-8630-ffe5d726fb30")
 	)
 	(wire
 		(pts
@@ -24942,6 +24993,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 311.15) (xy 200.66 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d7e6c45-fbe7-4fe0-ace7-7998f2f4f149")
+	)
+	(wire
+		(pts
 			(xy 118.11 280.67) (xy 118.11 284.48)
 		)
 		(stroke
@@ -25042,16 +25103,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 335.28) (xy 196.85 335.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fe2d1a4-bdb1-42a9-85c7-0758975aeec3")
-	)
-	(wire
-		(pts
 			(xy 400.05 58.42) (xy 400.05 59.69)
 		)
 		(stroke
@@ -25082,7 +25133,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 337.82) (xy 222.25 337.82)
+			(xy 220.98 337.82) (xy 223.52 337.82)
 		)
 		(stroke
 			(width 0)
@@ -26312,16 +26363,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 340.36) (xy 204.47 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa7c6e96-9711-4cc2-baf6-b9db6786ea9f")
-	)
-	(wire
-		(pts
 			(xy 54.61 191.77) (xy 57.15 191.77)
 		)
 		(stroke
@@ -26622,7 +26663,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 311.15) (xy 234.95 309.88)
+			(xy 236.22 311.15) (xy 236.22 309.88)
 		)
 		(stroke
 			(width 0)
@@ -27062,16 +27103,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 316.23) (xy 196.85 318.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb5f58f6-69aa-44b1-a862-b054846b2002")
-	)
-	(wire
-		(pts
 			(xy 347.98 118.11) (xy 349.25 118.11)
 		)
 		(stroke
@@ -27089,6 +27120,16 @@
 			(type default)
 		)
 		(uuid "bc4ce62a-1f65-4c70-8d53-23501f96d96d")
+	)
+	(wire
+		(pts
+			(xy 205.74 332.74) (xy 203.2 332.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcae98d5-e42a-4598-8e9f-7533b8fd79d3")
 	)
 	(wire
 		(pts
@@ -27352,7 +27393,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 318.77) (xy 222.25 318.77)
+			(xy 220.98 318.77) (xy 236.22 318.77)
 		)
 		(stroke
 			(width 0)
@@ -27892,7 +27933,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 341.63) (xy 234.95 340.36)
+			(xy 236.22 341.63) (xy 236.22 340.36)
 		)
 		(stroke
 			(width 0)
@@ -27982,17 +28023,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 316.23) (xy 196.85 316.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ced80193-42fd-44fd-ad81-7251a7122eec")
-	)
-	(wire
-		(pts
-			(xy 234.95 311.15) (xy 219.71 311.15)
+			(xy 236.22 311.15) (xy 220.98 311.15)
 		)
 		(stroke
 			(width 0)
@@ -28852,16 +28883,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 318.77) (xy 204.47 318.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e394cdf0-43d6-4b98-8518-2e6501ecb822")
-	)
-	(wire
-		(pts
 			(xy 39.37 109.22) (xy 39.37 104.14)
 		)
 		(stroke
@@ -28869,6 +28890,16 @@
 			(type default)
 		)
 		(uuid "e405e3b4-e4c5-495d-9a79-f32348342b03")
+	)
+	(wire
+		(pts
+			(xy 200.66 337.82) (xy 205.74 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e406478c-58db-4445-94e3-e916586bc724")
 	)
 	(wire
 		(pts
@@ -28949,6 +28980,16 @@
 			(type default)
 		)
 		(uuid "e56714e6-89f5-48af-98b5-c58454f055aa")
+	)
+	(wire
+		(pts
+			(xy 203.2 340.36) (xy 205.74 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5894455-aa30-489c-8706-400fbc4b54b4")
 	)
 	(wire
 		(pts
@@ -29102,6 +29143,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 335.28) (xy 200.66 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e863e9a8-9107-41e4-9a00-41b4b29ac720")
+	)
+	(wire
+		(pts
 			(xy 280.67 69.85) (xy 283.21 69.85)
 		)
 		(stroke
@@ -29179,16 +29230,6 @@
 			(type default)
 		)
 		(uuid "e9b40a8c-e1ca-4719-bb7a-c30c9a15cc5b")
-	)
-	(wire
-		(pts
-			(xy 204.47 313.69) (xy 196.85 313.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaf62ad5-407b-4c25-bd77-8f5791c3b6ec")
 	)
 	(wire
 		(pts
@@ -29459,6 +29500,16 @@
 			(type default)
 		)
 		(uuid "f40f7976-0b4f-4dab-8c62-af366bdfb116")
+	)
+	(wire
+		(pts
+			(xy 203.2 318.77) (xy 205.74 318.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f43928ec-ac6f-429b-a367-afe8f919c88d")
 	)
 	(wire
 		(pts
@@ -30131,16 +30182,6 @@
 		(uuid "0e1905bf-6342-4edb-befb-7ad2b0b56ae1")
 	)
 	(label "I2C_SDA"
-		(at 222.25 340.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0f45bfad-3c85-4acf-ab60-1ec9c8bde8f7")
-	)
-	(label "I2C_SDA"
 		(at 285.75 246.38 0)
 		(effects
 			(font
@@ -30390,16 +30431,6 @@
 		)
 		(uuid "4f62d14b-55f5-4aca-8678-f26700dae5f0")
 	)
-	(label "ROM2_WP"
-		(at 222.25 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4fc28ef9-37c5-46ce-8baf-0bb65bd42074")
-	)
 	(label "TC_PORT_A_JPR"
 		(at 33.02 276.86 180)
 		(effects
@@ -30500,6 +30531,16 @@
 		)
 		(uuid "5e7432f1-b6fb-40af-aa27-e43ef35e89b4")
 	)
+	(label "I2C_SDA"
+		(at 223.52 316.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "608c2ac6-1752-4dc4-b9e9-3bcf33b9937a")
+	)
 	(label "EFUSE_LED_IMON"
 		(at 238.76 52.07 0)
 		(effects
@@ -30549,16 +30590,6 @@
 			(justify left bottom)
 		)
 		(uuid "6a6372cd-a370-4467-b04a-7d7e7264948e")
-	)
-	(label "I2C_SCL"
-		(at 222.25 337.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6ae9ab6c-25a3-4e2d-a6e7-aeea51921b4c")
 	)
 	(label "VR1_VCC"
 		(at 50.8 78.74 180)
@@ -30810,6 +30841,16 @@
 		)
 		(uuid "89b6bfdd-7f13-44c0-ba1e-91761299b604")
 	)
+	(label "I2C_SDA"
+		(at 223.52 337.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8dbc4f31-6072-4aba-96a7-19f91fa6880f")
+	)
 	(label "DAC_SDA"
 		(at 54.61 212.09 180)
 		(effects
@@ -30879,6 +30920,16 @@
 			(justify right bottom)
 		)
 		(uuid "9a701654-1fbf-47f7-9601-a218c9a973c8")
+	)
+	(label "ROM1_WP"
+		(at 203.2 318.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9bc6aa4e-34c5-4f73-b70f-17be77ccce33")
 	)
 	(label "I2C_SDA"
 		(at 54.61 191.77 180)
@@ -30990,16 +31041,6 @@
 		)
 		(uuid "b64968b6-848b-4438-bdeb-ec82501e0173")
 	)
-	(label "ROM1_WP"
-		(at 222.25 313.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b8ac5ca0-81eb-41ee-89f9-5a67b20d1903")
-	)
 	(label "DAC_SCL"
 		(at 209.55 287.02 180)
 		(effects
@@ -31019,16 +31060,6 @@
 			(justify left bottom)
 		)
 		(uuid "bd04ece9-59c7-4911-b03a-bb2660c6834f")
-	)
-	(label "I2C_SDA"
-		(at 222.25 318.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf46f10c-016c-43f2-86d0-f3f6ce615e21")
 	)
 	(label "TC_STERN_A_JPR"
 		(at 33.02 271.78 180)
@@ -31170,6 +31201,16 @@
 		)
 		(uuid "d5727e83-ab81-4816-a737-e95730984ab3")
 	)
+	(label "ROM2_WP"
+		(at 203.2 340.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e00fb224-4ee3-41b4-8aef-40aea46b0d3d")
+	)
 	(label "VBUS_MCU"
 		(at 111.76 226.06 180)
 		(effects
@@ -31250,6 +31291,16 @@
 		)
 		(uuid "e775c725-80ab-43fd-8cc3-08c82e5794c6")
 	)
+	(label "I2C_SCL"
+		(at 223.52 335.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7a51554-12ec-4213-9d42-0c30282271ae")
+	)
 	(label "EFUSE_N2K_FAULT"
 		(at 90.17 189.23 0)
 		(effects
@@ -31320,16 +31371,6 @@
 		)
 		(uuid "f4bf4e64-82f1-4ca4-bd80-3c47daba399a")
 	)
-	(label "I2C_SCL"
-		(at 222.25 316.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f53b8def-2743-4878-a7c4-33c06caa3aa9")
-	)
 	(label "VBUS"
 		(at 168.91 177.8 90)
 		(effects
@@ -31339,6 +31380,16 @@
 			(justify left bottom)
 		)
 		(uuid "f6e9d9a1-37a0-4d09-bfbf-4ce04d2a20de")
+	)
+	(label "I2C_SCL"
+		(at 223.52 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f85137a6-8b21-41ff-bbd5-f679eab45e06")
 	)
 	(label "TC_PORT_A_VSET"
 		(at 242.57 269.24 0)
@@ -34517,6 +34568,115 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:STM M24512-DRMN8TP/K")
+		(at 213.36 336.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13d60923-f429-425e-ad9a-16480a548894")
+		(property "Reference" "ROM2"
+			(at 213.36 329.184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M24512"
+			(at 213.36 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:STM M24512"
+			(at 213.36 351.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/9f/b1/6f/6d/89/91/4b/b5/DM00149697.pdf/files/DM00149697.pdf/jcr:content/translations/en.DM00149697.pdf"
+			(at 213.36 353.568 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "EEPROM Memory IC 512Kbit I2C 1 MHz 450 ns 8-SOIC"
+			(at 213.36 348.996 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "STM M24512-DRMN8TP/K"
+			(at 213.36 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "5d7bcfeb-be56-4a8f-89ce-b0ce284c7712")
+		)
+		(pin "8"
+			(uuid "15cd155a-7875-4dfd-ad84-2bf7b0aab8d6")
+		)
+		(pin "4"
+			(uuid "46e02334-9e5e-416c-b622-ee1ecf7d11f4")
+		)
+		(pin "1"
+			(uuid "d34fcbbc-22fe-4251-85f1-5c4b3c9e377d")
+		)
+		(pin "3"
+			(uuid "d33dbfb2-3f81-4316-9ad0-2f2d5cf71874")
+		)
+		(pin "5"
+			(uuid "5f120767-e6e7-4cdc-83e4-d639ee712b06")
+		)
+		(pin "6"
+			(uuid "175d68d9-5bbb-407c-92fe-7b3b8edd69ca")
+		)
+		(pin "2"
+			(uuid "2e08479e-71b5-4477-b0b9-8263536d89f0")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "ROM2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "TI TPS26631PWP_1")
 		(lib_id "mr-parts:TI TPS26631PWP")
 		(at 203.2 115.57 0)
@@ -35570,7 +35730,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 196.85 332.74 0)
+		(at 203.2 331.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35580,7 +35740,7 @@
 		(dnp no)
 		(uuid "1c6d500f-6f09-49ec-b4ab-c8a180f23b81")
 		(property "Reference" "#PWR0217"
-			(at 196.85 336.55 0)
+			(at 203.2 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35591,7 +35751,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 196.85 329.184 0)
+			(at 203.2 327.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35601,7 +35761,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 332.74 0)
+			(at 203.2 331.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35612,7 +35772,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 332.74 0)
+			(at 203.2 331.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35623,7 +35783,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 196.85 332.74 0)
+			(at 203.2 331.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36794,7 +36954,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 234.95 331.47 0)
+		(at 236.22 331.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36804,7 +36964,7 @@
 		(dnp no)
 		(uuid "2448cb4d-64da-43ff-99e7-42b1eda7afc6")
 		(property "Reference" "#PWR0252"
-			(at 234.95 335.28 0)
+			(at 236.22 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36815,7 +36975,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 234.95 327.914 0)
+			(at 236.22 327.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36825,7 +36985,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 331.47 0)
+			(at 236.22 331.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36836,7 +36996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 331.47 0)
+			(at 236.22 331.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36847,7 +37007,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 234.95 331.47 0)
+			(at 236.22 331.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37786,7 +37946,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 234.95 336.55 0)
+		(at 236.22 336.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37796,7 +37956,7 @@
 		(dnp no)
 		(uuid "2f6f6afc-aaa3-4838-812b-79e90d8b5872")
 		(property "Reference" "C65"
-			(at 235.458 334.518 0)
+			(at 236.728 334.518 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37807,7 +37967,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 235.585 339.09 0)
+			(at 236.855 339.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37818,7 +37978,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 234.95 350.266 0)
+			(at 236.22 350.266 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37829,7 +37989,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
-			(at 234.95 354.33 0)
+			(at 236.22 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37840,7 +38000,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 234.95 352.298 0)
+			(at 236.22 352.298 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37851,7 +38011,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 234.95 347.98 0)
+			(at 236.22 347.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37862,7 +38022,7 @@
 			)
 		)
 		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 234.95 356.616 0)
+			(at 236.22 356.616 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39476,116 +39636,6 @@
 			(project "Masthead Controller"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "#FLG0110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Onsemi CAV24M01WE-GT3")
-		(at 212.09 314.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e22a4dc-e976-4024-b507-206a27c5aa83")
-		(property "Reference" "ROM1"
-			(at 212.09 307.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "CAV24M01WE-GT3"
-			(at 212.09 322.834 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 237.49 325.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/CAV24M01-D.PDF"
-			(at 212.09 330.962 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "EEPROM Memory IC 1Mbit I2C 1 MHz 400 ns 8-SOIC"
-			(at 212.09 328.422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Onsemi CAV24M01WE-GT3"
-			(at 212.09 325.882 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "a98dd273-82f0-471e-93e4-5f82a8f61be4")
-		)
-		(pin "5"
-			(uuid "080f177c-9065-4041-a498-53ed09cbb467")
-		)
-		(pin "8"
-			(uuid "e3f95f9a-a39b-4324-90ac-f1a10a8e2f93")
-		)
-		(pin "6"
-			(uuid "319837ff-c617-4433-8e68-a5d64f01aad8")
-		)
-		(pin "1"
-			(uuid "915097e7-c2e7-4249-9eef-a9272d6304c6")
-		)
-		(pin "4"
-			(uuid "da3fb7e1-f1ab-4c99-9ad2-0e5e5dca26ed")
-		)
-		(pin "3"
-			(uuid "157daa07-cf83-48c9-932c-b578addac88b")
-		)
-		(pin "2"
-			(uuid "6548f060-0c5f-4973-8595-52869e2d2d91")
-		)
-		(instances
-			(project "Masthead Controller"
-				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "ROM1")
 					(unit 1)
 				)
 			)
@@ -47721,8 +47771,117 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:STM M24512-DRMN8TP/K")
+		(at 213.36 314.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "757d89e0-66b7-45c1-ac25-263be34d0a98")
+		(property "Reference" "ROM1"
+			(at 213.36 307.594 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M24512"
+			(at 213.36 322.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:STM M24512"
+			(at 213.36 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/9f/b1/6f/6d/89/91/4b/b5/DM00149697.pdf/files/DM00149697.pdf/jcr:content/translations/en.DM00149697.pdf"
+			(at 213.36 331.978 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "EEPROM Memory IC 512Kbit I2C 1 MHz 450 ns 8-SOIC"
+			(at 213.36 327.406 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "STM M24512-DRMN8TP/K"
+			(at 213.36 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "48e57443-507c-40f4-816e-5e6b8587db4c")
+		)
+		(pin "8"
+			(uuid "bb4904b8-ec8d-47bf-aad7-cef4abe67c86")
+		)
+		(pin "4"
+			(uuid "f874aee9-1524-46c5-a87d-f3f0ed263b9b")
+		)
+		(pin "1"
+			(uuid "6a4304ee-3ddd-4c66-b67e-780dc0488b4b")
+		)
+		(pin "3"
+			(uuid "a26c227a-c66b-48a9-a60e-ddb9e139cce5")
+		)
+		(pin "5"
+			(uuid "44bed7a6-a90c-44ad-83ec-2ce615424aed")
+		)
+		(pin "6"
+			(uuid "0bf4424b-a787-4699-afc8-56de24a927f5")
+		)
+		(pin "2"
+			(uuid "40eec3db-b7a5-4434-a4fe-426b1e2d243f")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "ROM1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
-		(at 234.95 309.88 0)
+		(at 236.22 309.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47732,7 +47891,7 @@
 		(dnp no)
 		(uuid "765a075b-4579-44cc-bb33-b1749b552c29")
 		(property "Reference" "#PWR0250"
-			(at 234.95 313.69 0)
+			(at 236.22 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47743,7 +47902,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 234.95 306.324 0)
+			(at 236.22 306.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47753,7 +47912,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 309.88 0)
+			(at 236.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47764,7 +47923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 309.88 0)
+			(at 236.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47775,7 +47934,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 234.95 309.88 0)
+			(at 236.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50963,7 +51122,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 234.95 314.96 0)
+		(at 236.22 314.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -50973,7 +51132,7 @@
 		(dnp no)
 		(uuid "93f1791d-19c2-41bc-933e-58eba10ca6e5")
 		(property "Reference" "C64"
-			(at 235.458 312.928 0)
+			(at 236.728 312.928 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50984,7 +51143,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 235.585 317.5 0)
+			(at 236.855 317.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50995,7 +51154,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 234.95 328.676 0)
+			(at 236.22 328.676 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51006,7 +51165,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
-			(at 234.95 332.74 0)
+			(at 236.22 332.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51017,7 +51176,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 234.95 330.708 0)
+			(at 236.22 330.708 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51028,7 +51187,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 234.95 326.39 0)
+			(at 236.22 326.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51039,7 +51198,7 @@
 			)
 		)
 		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 234.95 335.026 0)
+			(at 236.22 335.026 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55446,7 +55605,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 196.85 318.77 0)
+		(at 196.85 311.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -55456,7 +55615,7 @@
 		(dnp no)
 		(uuid "aba5a82e-e5f1-4e64-af22-002ad33d5348")
 		(property "Reference" "#PWR0246"
-			(at 196.85 325.12 0)
+			(at 196.85 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55467,7 +55626,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.85 322.326 0)
+			(at 196.85 314.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -55477,7 +55636,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 318.77 0)
+			(at 196.85 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55488,7 +55647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 318.77 0)
+			(at 196.85 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55499,7 +55658,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 318.77 0)
+			(at 196.85 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56568,6 +56727,83 @@
 			(project "Masthead Controller"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 196.85 332.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6a47a79-e3f0-440d-8bfd-14aecc543929")
+		(property "Reference" "#PWR0249"
+			(at 196.85 339.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 196.85 336.296 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67419308-8454-4741-ae34-a87dee08beda")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "#PWR0249")
 					(unit 1)
 				)
 			)
@@ -59883,83 +60119,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 196.85 340.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cc5ba767-ab84-469b-842f-99da626590fd")
-		(property "Reference" "#PWR0249"
-			(at 196.85 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 196.85 343.916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 196.85 340.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 340.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 340.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e90abd0b-beed-4cc3-91cd-7c2a0687ec76")
-		)
-		(instances
-			(project "Masthead Controller"
-				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "#PWR0249")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 400.05 140.97 0)
 		(unit 1)
@@ -61358,116 +61517,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Onsemi CAV24M01WE-GT3")
-		(at 212.09 336.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d71713e1-14a5-4bf3-bc95-e2c8bfe03134")
-		(property "Reference" "ROM2"
-			(at 212.09 328.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "CAV24M01WE-GT3"
-			(at 212.09 344.424 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 237.49 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/CAV24M01-D.PDF"
-			(at 212.09 352.552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "EEPROM Memory IC 1Mbit I2C 1 MHz 400 ns 8-SOIC"
-			(at 212.09 350.012 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Onsemi CAV24M01WE-GT3"
-			(at 212.09 347.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "ccca3f2a-6793-494a-8d57-102d4ed709fb")
-		)
-		(pin "5"
-			(uuid "3d713219-4882-4e5a-bb1c-383ab0e04734")
-		)
-		(pin "8"
-			(uuid "13f50d94-6a73-4949-9c11-9804ee989600")
-		)
-		(pin "6"
-			(uuid "c261bb7a-348e-4cdd-9d2d-4111c7e0dae1")
-		)
-		(pin "1"
-			(uuid "7ed0c1b9-c63a-47d2-9747-1db9cc7fc20f")
-		)
-		(pin "4"
-			(uuid "8a5b7032-eaa2-48cb-b5c9-d8954b946fda")
-		)
-		(pin "3"
-			(uuid "d2c1ae3d-6fcb-4d9b-9d69-26e39c351a4c")
-		)
-		(pin "2"
-			(uuid "d3633e66-cde1-4287-b50c-e9b8b8241c39")
-		)
-		(instances
-			(project "Masthead Controller"
-				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "ROM2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Stackpole RNCP0805FTD22K1")
 		(at 233.68 55.88 270)
 		(unit 1)
@@ -62502,7 +62551,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 341.63 0)
+		(at 236.22 341.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -62512,7 +62561,7 @@
 		(dnp no)
 		(uuid "df1e299a-444f-4d0b-8631-ca96490072dd")
 		(property "Reference" "#PWR0253"
-			(at 234.95 347.98 0)
+			(at 236.22 347.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62523,7 +62572,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 345.186 0)
+			(at 236.22 345.186 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -62533,7 +62582,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 341.63 0)
+			(at 236.22 341.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62544,7 +62593,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 341.63 0)
+			(at 236.22 341.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62555,7 +62604,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 341.63 0)
+			(at 236.22 341.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64011,7 +64060,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 320.04 0)
+		(at 236.22 320.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -64021,7 +64070,7 @@
 		(dnp no)
 		(uuid "eb783427-0646-4a42-a69b-509e5a5fd353")
 		(property "Reference" "#PWR0251"
-			(at 234.95 326.39 0)
+			(at 236.22 326.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64032,7 +64081,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 323.596 0)
+			(at 236.22 323.596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64042,7 +64091,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 320.04 0)
+			(at 236.22 320.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64053,7 +64102,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 320.04 0)
+			(at 236.22 320.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64064,7 +64113,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 320.04 0)
+			(at 236.22 320.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
