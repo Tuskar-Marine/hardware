@@ -16745,7 +16745,7 @@
 		)
 		(uuid "a58b102d-a78d-452c-9ea2-b0301880faf5")
 	)
-	(text "M24512-DRE I2C ADDRESS SELECT  (0 = GND, 1 = VCC)\n+----+----+----+--------+-------+-------+---------+\n| E2 | E1 | E0 | 7-bit  | Write | Read  | ID page |\n+----+----+----+--------+-------+-------+---------+\n|  0 |  0 |  0 |  0x50  | 0xA0  | 0xA1  |  0x58   |\n|  0 |  0 |  1 |  0x51  | 0xA2  | 0xA3  |  0x59   |\n|  0 |  1 |  0 |  0x52  | 0xA4  | 0xA5  |  0x5A   |\n|  0 |  1 |  1 |  0x53  | 0xA6  | 0xA7  |  0x5B   |\n|  1 |  0 |  0 |  0x54  | 0xA8  | 0xA9  |  0x5C   |\n|  1 |  0 |  1 |  0x55  | 0xAA  | 0xAB  |  0x5D   |\n|  1 |  1 |  0 |  0x56  | 0xAC  | 0xAD  |  0x5E   |\n|  1 |  1 |  1 |  0x57  | 0xAE  | 0xAF  |  0x5F   |\n+----+----+----+--------+-------+-------+---------+\nTie E pins directly to VCC/GND. Floating = reads as 0.\nID page addresses (0x58-0x5F) are also claimed on the bus."
+	(text "M24512-DRMN8TP/K I2C ADDRESS SELECT  (0 = GND, 1 = VCC)\n+----+----+----+--------+-------+-------+---------+\n| E2 | E1 | E0 | 7-bit  | Write | Read  | ID page |\n+----+----+----+--------+-------+-------+---------+\n|  0 |  0 |  0 |  0x50  | 0xA0  | 0xA1  |  0x58   |\n|  0 |  0 |  1 |  0x51  | 0xA2  | 0xA3  |  0x59   |\n|  0 |  1 |  0 |  0x52  | 0xA4  | 0xA5  |  0x5A   |\n|  0 |  1 |  1 |  0x53  | 0xA6  | 0xA7  |  0x5B   |\n|  1 |  0 |  0 |  0x54  | 0xA8  | 0xA9  |  0x5C   |\n|  1 |  0 |  1 |  0x55  | 0xAA  | 0xAB  |  0x5D   |\n|  1 |  1 |  0 |  0x56  | 0xAC  | 0xAD  |  0x5E   |\n|  1 |  1 |  1 |  0x57  | 0xAE  | 0xAF  |  0x5F   |\n+----+----+----+--------+-------+-------+---------+\nTie E pins directly to VCC/GND. Floating = reads as 0.\nID page addresses (0x58-0x5F) are also claimed on the bus."
 		(exclude_from_sim no)
 		(at 244.094 306.324 0)
 		(effects
