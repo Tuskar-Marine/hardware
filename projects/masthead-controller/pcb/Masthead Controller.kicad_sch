@@ -16787,13 +16787,14 @@
 		)
 		(uuid "22c63c51-65e2-4261-8489-39e108eb8b0d")
 	)
-	(text "Solder short before deployment"
+	(text "Remove jumpers, direct connect for production"
 		(exclude_from_sim no)
-		(at 29.718 304.546 0)
+		(at 14.224 305.054 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "253ac081-6302-4480-a5f1-cfe0e4f70818")
 	)
@@ -17003,9 +17004,9 @@
 		)
 		(uuid "6c20411a-88d3-4f69-b9b9-a0fbe1e660cc")
 	)
-	(text "FST3 Jumper to simulate MCU failure\nSolder short before deployment."
+	(text "FST3 Jumper to simulate MCU failure\nRemove jumper, direct connection for deployment."
 		(exclude_from_sim no)
-		(at 148.336 152.146 0)
+		(at 136.652 151.892 0)
 		(effects
 			(font
 				(size 1.27 1.27)
