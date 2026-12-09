@@ -18550,6 +18550,12 @@
 		(uuid "ac66195b-6f8b-4112-9932-a53d4f1c208f")
 	)
 	(junction
+		(at 168.91 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad33fdef-2fcb-4f37-830b-85fd98fedf6c")
+	)
+	(junction
 		(at 134.62 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -20485,16 +20491,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 177.8) (xy 168.91 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a3dde42-157e-465f-8a42-c23d37621b15")
-	)
-	(wire
-		(pts
 			(xy 240.03 199.39) (xy 240.03 195.58)
 		)
 		(stroke
@@ -21355,6 +21351,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 175.26) (xy 168.91 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e7912da-3954-4caa-9f25-d214f99fee59")
+	)
+	(wire
+		(pts
 			(xy 207.01 283.21) (xy 207.01 284.48)
 		)
 		(stroke
@@ -21885,6 +21891,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 163.83) (xy 176.53 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bf51ee6-37ca-40f4-ba44-4a56de584c49")
+	)
+	(wire
+		(pts
 			(xy 556.26 128.27) (xy 556.26 130.81)
 		)
 		(stroke
@@ -22412,6 +22428,16 @@
 			(type default)
 		)
 		(uuid "458c6e6f-e80b-4910-9218-1782e115ab60")
+	)
+	(wire
+		(pts
+			(xy 170.18 175.26) (xy 168.91 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45ba82d8-18f7-449e-9103-dd4b1dd95263")
 	)
 	(wire
 		(pts
@@ -22995,6 +23021,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 163.83) (xy 176.53 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fdbcd38-6a2a-4f00-9ef3-a284ba163f8f")
+	)
+	(wire
+		(pts
 			(xy 58.42 116.84) (xy 58.42 119.38)
 		)
 		(stroke
@@ -23322,6 +23358,16 @@
 			(type default)
 		)
 		(uuid "564f6696-eac7-492d-9b95-db6b3705b6bf")
+	)
+	(wire
+		(pts
+			(xy 168.91 163.83) (xy 168.91 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5665839b-5f80-4b53-bbd2-520bc1839fa4")
 	)
 	(wire
 		(pts
@@ -25412,6 +25458,16 @@
 			(type default)
 		)
 		(uuid "81614bd2-ad9a-4be1-b7f8-36229230de30")
+	)
+	(wire
+		(pts
+			(xy 168.91 172.72) (xy 168.91 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8187d819-af13-4660-bbf0-433b37f02cc2")
 	)
 	(wire
 		(pts
@@ -32464,7 +32520,7 @@
 		(uuid "f4bf4e64-82f1-4ca4-bd80-3c47daba399a")
 	)
 	(label "VBUS"
-		(at 168.91 177.8 90)
+		(at 170.18 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59449,6 +59505,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 176.53 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be80a406-e787-42c7-939b-efb8910c5aa3")
+		(property "Reference" "#PWR064"
+			(at 176.53 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 168.656 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 176.53 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e72bd4a4-8a38-4974-a168-f76e102dc0d7")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 154.94 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -67666,6 +67799,109 @@
 			(project "Masthead Controller"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "#FLG0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kyocera 08051C105K4Z2A")
+		(at 168.91 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fba35544-c387-4ea8-bc9f-07c435cf0aba")
+		(property "Reference" "C32"
+			(at 169.418 166.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 169.418 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
+			(at 168.91 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+			(at 168.91 187.706 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
+			(at 168.91 183.134 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kyocera 08051C105K4Z2A"
+			(at 168.91 180.848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
+			(at 168.91 189.992 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "98f03ac7-1288-45b9-961c-ba0dd824d92f")
+		)
+		(pin "1"
+			(uuid "e84b7118-a36e-449c-bc23-97a51454fb0c")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "C32")
 					(unit 1)
 				)
 			)
