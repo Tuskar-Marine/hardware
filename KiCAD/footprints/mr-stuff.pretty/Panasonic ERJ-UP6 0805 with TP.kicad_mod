@@ -1,0 +1,177 @@
+(footprint "Panasonic ERJ-UP6 0805 with TP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "ERJUP6")
+	(tags "Resistor")
+	(property "Reference" "REF**"
+		(at 0 -1.45 0)
+		(layer "F.SilkS")
+		(uuid "5d93e43e-f009-42ee-a65d-7c88d95dc045")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Panasonic ERJ-UP6 0805 with TP"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "960970cd-2a37-4b7f-bad5-84f7f153582f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a0a0d3f0-a1c4-40f5-84d0-05b25cbbc7c6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99f6bba6-7f40-4d46-be80-45f6d6c1245d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.3 -0.6)
+		(end 0.3 -0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "130069b3-d618-4294-badf-83a8ecfc6667")
+	)
+	(fp_line
+		(start 0.3 0.6)
+		(end -0.3 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e0231711-cf6b-4264-99a2-84984fa91ce5")
+	)
+	(fp_rect
+		(start -3.65 -0.85)
+		(end 3.65 0.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "08d0a926-dab3-4994-a192-9aa2cf8c2309")
+	)
+	(fp_line
+		(start -1 -0.625)
+		(end 1 -0.625)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3c23873-fec0-4759-b3c7-16a41c4055e8")
+	)
+	(fp_line
+		(start -1 0.625)
+		(end -1 -0.625)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ee509cdd-8dc8-41a6-b738-d51015dc19f1")
+	)
+	(fp_line
+		(start 1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f192b452-fde4-42a6-b070-015e95a576ec")
+	)
+	(fp_line
+		(start 1 0.625)
+		(end -1 0.625)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71073974-ef5b-4648-8014-4e3b4c348fe1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.85 0)
+		(layer "F.Fab")
+		(uuid "3dc62999-d54b-446d-9bd1-53424415a13d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -3 0.25)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a2a8fcad-d4b6-4832-9bc9-98be3d0502a3")
+	)
+	(pad "1" smd rect
+		(at -1 0)
+		(size 1.15 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0a43751b-5559-458c-a21d-62102f75156e")
+	)
+	(pad "2" smd rect
+		(at 1 0)
+		(size 1.15 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "27c1ec99-6f9f-4a00-8624-eb91c0dfdb8d")
+	)
+	(pad "2" thru_hole circle
+		(at 3 0.25)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c58876f5-5b24-4e82-b985-675ac4e93a8c")
+	)
+	(embedded_fonts no)
+	(model "${MY_3DMODELS}/Panasonic ERJ-UP6/ERJUP6F1020V.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

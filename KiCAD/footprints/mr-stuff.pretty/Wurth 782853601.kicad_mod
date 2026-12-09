@@ -1,0 +1,149 @@
+(footprint "Wurth 782853601"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "600 Ohms @ 100 MHz 1 Signal Line Ferrite Bead 0805 (2012 Metric) 500mA 300mOhm")
+	(property "Reference" "REF**"
+		(at 0 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "4ddbca79-53ff-424b-a556-fc6c1a6518a8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WE-CBA_0805_W3.0"
+		(at 0 1.865 0)
+		(layer "F.Fab")
+		(uuid "15c4d095-438d-4f63-b597-2959633b7d30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.we-online.com/components/products/datasheet/782853601.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "278b35c5-b7ad-4ee9-beec-4a3d4637202a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "600 Ohms @ 100 MHz 1 Signal Line Ferrite Bead 0805 (2012 Metric) 500mA 300mOhm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f584e41-9617-493f-88a4-f01eeef52cf0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.4 -0.5)
+		(end 0.4 -0.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf26049b-1fdc-4f62-b340-6f8853553b91")
+	)
+	(fp_line
+		(start -0.4 0.5)
+		(end 0.4 0.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d47d52b0-f676-4e18-94ec-56a9c971de0b")
+	)
+	(fp_poly
+		(pts
+			(xy -1.7 -0.9) (xy 1.7 -0.9) (xy 1.7 0.9) (xy -1.7 0.9)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f2426203-b2a3-490a-b0b6-f1ac26b2531b")
+	)
+	(fp_line
+		(start -1 0.6)
+		(end -1 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b5277f9e-f706-4413-b119-889c4c40992b")
+	)
+	(fp_line
+		(start -1 0.6)
+		(end 1 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26f119ba-8e02-46aa-944b-bbcf3c4ae734")
+	)
+	(fp_line
+		(start 1 -0.6)
+		(end -1 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d5031515-32c7-4d5e-bdba-d3a71dd9ed75")
+	)
+	(fp_line
+		(start 1 0.6)
+		(end 1 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "19cf8c53-60fc-4492-b14c-245f70e7e5e9")
+	)
+	(pad "1" smd rect
+		(at -1.05 0)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cfa253c7-5abb-483a-bce7-adbd6961d7a4")
+	)
+	(pad "2" smd rect
+		(at 1.05 0)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2f7a2add-2de1-414b-ac20-6c1487b51fc4")
+	)
+	(embedded_fonts no)
+	(model "${MY_3DMODELS}/Wurth 782853601/WE-CBA_0805_CBA+%28rev1%29.stp"
+		(offset
+			(xyz 0 0 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)
