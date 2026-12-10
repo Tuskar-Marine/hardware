@@ -29950,7 +29950,7 @@
 		(uuid "aecfa2f0-8f54-4bd0-9e78-89c761a340c5")
 		(at 179.9 76.9 -90)
 		(property "Reference" "F1"
-			(at -4.3 0 0)
+			(at -4.3 0 270)
 			(layer "F.SilkS")
 			(uuid "5bc05dba-7984-4591-aece-0e8f0a3d9473")
 			(effects
@@ -29993,42 +29993,10 @@
 				)
 			)
 		)
-		(property "Part" "Bel Fuse 0679L0750-05"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ad329ea2-ca50-40af-840b-8f034260079f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Alt-Part" "Bel Fuse 0679L0750-01"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "02f494d3-1c3c-4a0a-9774-c5c2c91e6f43")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "*Fuse*")
 		(path "/522b48c7-716d-4536-adae-c970345d50c7")
 		(sheetname "/")
 		(sheetfile "N2K Transceiver.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30137,7 +30105,6 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/V_BW")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
 			(uuid "decc5be2-4474-425b-9959-e2b8f0d0c615")
 		)
 		(pad "2" smd rect
@@ -30146,7 +30113,6 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "V_OUT")
 			(pintype "passive")
-			(solder_mask_margin 0.102)
 			(uuid "62597819-48bd-4d5c-b964-63933b2e02f6")
 		)
 		(embedded_fonts no)
