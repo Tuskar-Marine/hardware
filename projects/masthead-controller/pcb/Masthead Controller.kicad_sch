@@ -16652,7 +16652,7 @@
 	)
 	(rectangle
 		(start 15.24 73.025)
-		(end 113.03 140.335)
+		(end 113.03 142.24)
 		(stroke
 			(width 0)
 			(type default)
@@ -17159,7 +17159,7 @@
 		)
 		(uuid "aecc7142-45d3-4cef-8a57-80be03efb248")
 	)
-	(text "Populate R3 _or_ R4, not both!\nR3: Forces PWM mode; consistent 2.2MHz switching. Noisier, but consistently so.\n    VHF squelch may be quieter.\nR4: Auto mode; switches to PFM (bursts, 50 kHz) under 10~15% load (60~90mA).\n    Expected that this board will live in that boundary, possibly resulting in\n    frequent PWM <-> PFM transitions. Bench testing required."
+	(text "Populate R3 _or_ R4, not both!\nR3: Forces PWM mode; consistent 2.2MHz switching. Noisier, but consistently so.\n    VHF squelch may be quieter.\nR4: Auto mode; switches to PFM (bursts, 50 kHz) under 10~15% load (60~90mA).\n    Expected that this board will live in that boundary, possibly resulting in\n    frequent PWM <-> PFM transitions. Bench testing required.\nDecide the final config and remove the unused option for production."
 		(exclude_from_sim no)
 		(at 16.002 127.508 0)
 		(effects
@@ -55895,7 +55895,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "a5114f8f-ae5a-4bb9-89dd-e71f0a3af41d")
 		(property "Reference" "FST3"
 			(at 77.47 150.622 90)
