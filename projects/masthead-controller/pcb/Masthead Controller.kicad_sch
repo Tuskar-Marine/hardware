@@ -15432,6 +15432,133 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:WireSolderPoint - 1x01 - 2.5mm pitch x 1.0mm diameter"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "E"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:WireSolderPoint - 1x01 - 2.5mm pitch x 1.0mm diameter"
+				(at 0 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder point for wire up to 0.34 mm² / 22 AWG"
+				(at 0 -3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "n/a"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "WireSolderPoint - 1x01 - 2.5mm pitch x 1.0mm diameter_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.5)
+						(type solid)
+					)
+					(fill
+						(type color)
+						(color 255 255 255 1)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Wurth 782853601"
 			(pin_numbers
 				(hide yes)
@@ -16652,7 +16779,7 @@
 	)
 	(rectangle
 		(start 15.24 73.025)
-		(end 113.03 142.24)
+		(end 113.03 144.78)
 		(stroke
 			(width 0)
 			(type default)
@@ -17159,7 +17286,7 @@
 		)
 		(uuid "aecc7142-45d3-4cef-8a57-80be03efb248")
 	)
-	(text "Populate R3 _or_ R4, not both!\nR3: Forces PWM mode; consistent 2.2MHz switching. Noisier, but consistently so.\n    VHF squelch may be quieter.\nR4: Auto mode; switches to PFM (bursts, 50 kHz) under 10~15% load (60~90mA).\n    Expected that this board will live in that boundary, possibly resulting in\n    frequent PWM <-> PFM transitions. Bench testing required.\nDecide the final config and remove the unused option for production."
+	(text "Populate R3 _or_ R4, not both!\nR3: Forces PWM mode; consistent 2.2MHz switching. Noisier, but consistently so.\n    VHF squelch may be quieter.\nR4: Auto mode; switches to PFM (bursts, 50 kHz) under 10~15% load (60~90mA).\n    Expected that this board will live in that boundary, possibly resulting in\n    frequent PWM <-> PFM transitions. Bench testing required.\nDecide the final config and remove the unused option for production.\n- FST4 used to simulate VR1 failure, to be removed for production."
 		(exclude_from_sim no)
 		(at 16.002 127.508 0)
 		(effects
@@ -17387,18 +17514,6 @@
 		(uuid "02ed26a9-18df-41da-8da9-ab3ef4eac311")
 	)
 	(junction
-		(at 48.26 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "02f129bd-2d3e-47f0-a129-65a6de77b40b")
-	)
-	(junction
-		(at 58.42 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "031a22b0-ca61-4cf8-83ec-3eb717231efc")
-	)
-	(junction
 		(at 273.05 276.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17591,6 +17706,12 @@
 		(uuid "1c4105ca-2a50-41c8-8215-bfc147963d69")
 	)
 	(junction
+		(at 59.69 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1cc29178-4eaf-4b40-827b-35d6ecfc65e6")
+	)
+	(junction
 		(at 495.3 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17601,6 +17722,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e754779-05f0-448d-affc-36ded708f935")
+	)
+	(junction
+		(at 46.99 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ee6ed10-7a6e-4310-bd7b-9aa8186b8bc4")
 	)
 	(junction
 		(at 496.57 68.58)
@@ -17709,6 +17836,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f312fe7-5af8-4046-b365-3a67ecd5480d")
+	)
+	(junction
+		(at 49.53 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30609eae-d955-438e-be27-b2ddbee75f40")
 	)
 	(junction
 		(at 147.32 109.22)
@@ -17933,12 +18066,6 @@
 		(uuid "524718d0-f8ca-4a42-9928-fa9c0acb66a9")
 	)
 	(junction
-		(at 45.72 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "563760f1-9dc8-491b-ae92-58a7ea27f009")
-	)
-	(junction
 		(at 320.04 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18017,12 +18144,6 @@
 		(uuid "6037e1b6-4129-436a-9fd6-ca5e29b7db3d")
 	)
 	(junction
-		(at 52.07 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "607fe4ee-50bd-4701-8677-2f0f6dc0ba79")
-	)
-	(junction
 		(at 303.53 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18053,16 +18174,16 @@
 		(uuid "626f9e20-37d6-45f2-8869-ca495261396a")
 	)
 	(junction
-		(at 52.07 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "62932563-31c7-4aed-8f2d-2a5de1dbafa4")
-	)
-	(junction
 		(at 236.22 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63278592-3a8c-4dba-b79b-2a79ea0b91a1")
+	)
+	(junction
+		(at 35.56 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63f31d28-58fd-40d7-95e6-2187411e5cc3")
 	)
 	(junction
 		(at 561.34 55.88)
@@ -18395,12 +18516,6 @@
 		(uuid "915d3c24-7da1-4ede-9e00-654f7974202a")
 	)
 	(junction
-		(at 39.37 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "917ab8e9-faad-444b-bd22-bbddfa097842")
-	)
-	(junction
 		(at 154.94 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18485,6 +18600,12 @@
 		(uuid "9ee8015d-844b-4f51-bc79-62687336fd47")
 	)
 	(junction
+		(at 64.77 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1740336-569c-4b5e-8f72-eb1e21984c75")
+	)
+	(junction
 		(at 450.85 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18551,13 +18672,19 @@
 		(uuid "ae25c02d-ed06-406a-adea-f00e70b6c64b")
 	)
 	(junction
+		(at 53.34 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af315da8-d328-4a42-87b4-3fe1023236f2")
+	)
+	(junction
 		(at 118.11 269.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b1120014-a6e9-44fe-88af-14c60ca26c77")
 	)
 	(junction
-		(at 63.5 81.28)
+		(at 74.93 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b1b50f24-ad76-44f1-93f4-ecde2bec24d0")
@@ -18609,6 +18736,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b85876a2-71d0-402d-bd56-937f0f25eb7b")
+	)
+	(junction
+		(at 53.34 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "baffabfc-7a5f-4d05-a270-f46015114bae")
 	)
 	(junction
 		(at 254 204.47)
@@ -18687,12 +18820,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3301e18-efa3-434b-9b2a-580e33d445d9")
-	)
-	(junction
-		(at 66.04 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c34560c9-2565-4f83-9dca-beb1cf9ef6c6")
 	)
 	(junction
 		(at 561.34 138.43)
@@ -18779,6 +18906,12 @@
 		(uuid "cd32945c-d442-41dc-9988-b9730b2df0ac")
 	)
 	(junction
+		(at 46.99 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cdaa3eca-1144-4238-a17d-bd930d174fde")
+	)
+	(junction
 		(at 342.9 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18813,12 +18946,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d14a9ec8-7a4c-4ab6-a0b5-6cb2cf3bfcec")
-	)
-	(junction
-		(at 45.72 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d2b92fe7-8cda-4932-ad99-2549888bfcbc")
 	)
 	(junction
 		(at 207.01 259.08)
@@ -18971,6 +19098,12 @@
 		(uuid "e6fcefb0-5187-4f4d-b49f-07d60f0c03bf")
 	)
 	(junction
+		(at 49.53 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7b8141a-ca7b-4a39-ad09-83439fc3621b")
+	)
+	(junction
 		(at 64.77 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -19005,6 +19138,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef7371e8-a39c-47ea-ac2c-4d594ac5e41e")
+	)
+	(junction
+		(at 40.64 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f07db2b2-25fe-47fc-b2b7-8365a4b22280")
 	)
 	(junction
 		(at 520.7 76.2)
@@ -19160,7 +19299,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 85.09) (xy 31.75 85.09)
+			(xy 29.21 85.09) (xy 35.56 85.09)
 		)
 		(stroke
 			(width 0)
@@ -19217,16 +19356,6 @@
 			(type default)
 		)
 		(uuid "00e55242-0963-4564-a548-e0463ff68bfb")
-	)
-	(wire
-		(pts
-			(xy 48.26 119.38) (xy 52.07 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "015406fd-e419-4661-b75d-345399e5e5d1")
 	)
 	(wire
 		(pts
@@ -19300,6 +19429,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 85.09) (xy 50.8 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0364df2b-61c7-4bfd-9e76-4828ba71f04b")
+	)
+	(wire
+		(pts
 			(xy 412.75 123.19) (xy 427.99 123.19)
 		)
 		(stroke
@@ -19370,7 +19509,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 116.84) (xy 39.37 119.38)
+			(xy 40.64 116.84) (xy 40.64 119.38)
 		)
 		(stroke
 			(width 0)
@@ -19640,7 +19779,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 81.28) (xy 63.5 83.82)
+			(xy 74.93 81.28) (xy 74.93 83.82)
 		)
 		(stroke
 			(width 0)
@@ -20047,6 +20186,16 @@
 			(type default)
 		)
 		(uuid "12a74181-e082-4e54-8eb6-abaebface9e1")
+	)
+	(wire
+		(pts
+			(xy 43.18 85.09) (xy 50.8 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13273b67-755f-48cc-963a-3fdad80dea3a")
 	)
 	(wire
 		(pts
@@ -20650,16 +20799,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 119.38) (xy 48.26 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fbd4364-360d-4879-a215-4d8509b96719")
-	)
-	(wire
-		(pts
 			(xy 280.67 152.4) (xy 283.21 152.4)
 		)
 		(stroke
@@ -20970,6 +21109,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 92.71) (xy 49.53 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27d8b54e-197d-47b9-bda2-dfeea4e8a638")
+	)
+	(wire
+		(pts
 			(xy 411.48 142.24) (xy 415.29 142.24)
 		)
 		(stroke
@@ -21090,6 +21239,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 104.14) (xy 49.53 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29976c6c-bb14-4b84-a0ce-f8dc1ecebc08")
+	)
+	(wire
+		(pts
 			(xy 289.56 199.39) (xy 293.37 199.39)
 		)
 		(stroke
@@ -21160,7 +21319,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 83.82) (xy 62.23 83.82)
+			(xy 74.93 83.82) (xy 73.66 83.82)
 		)
 		(stroke
 			(width 0)
@@ -21680,6 +21839,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 91.44) (xy 27.94 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37060c27-a11c-43dd-954c-02467b05666a")
+	)
+	(wire
+		(pts
 			(xy 242.57 274.32) (xy 242.57 284.48)
 		)
 		(stroke
@@ -21707,16 +21876,6 @@
 			(type default)
 		)
 		(uuid "374f45c7-9899-40f4-b9bb-facf50a9b31e")
-	)
-	(wire
-		(pts
-			(xy 39.37 85.09) (xy 39.37 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37817b9d-429d-4574-a9e5-41fc1ec95bfb")
 	)
 	(wire
 		(pts
@@ -22600,7 +22759,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 119.38) (xy 48.26 120.65)
+			(xy 49.53 119.38) (xy 49.53 120.65)
 		)
 		(stroke
 			(width 0)
@@ -22630,7 +22789,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 100.33) (xy 66.04 104.14)
+			(xy 64.77 102.87) (xy 64.77 104.14)
 		)
 		(stroke
 			(width 0)
@@ -22647,16 +22806,6 @@
 			(type default)
 		)
 		(uuid "49b68e0c-9b0e-4e9a-8d1b-0c51369b5bbc")
-	)
-	(wire
-		(pts
-			(xy 35.56 104.14) (xy 39.37 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49ccb6f5-0dc2-4d7c-a4cb-66bf1feef3ac")
 	)
 	(wire
 		(pts
@@ -22770,7 +22919,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 104.14) (xy 58.42 109.22)
+			(xy 59.69 104.14) (xy 59.69 109.22)
 		)
 		(stroke
 			(width 0)
@@ -22847,6 +22996,16 @@
 			(type default)
 		)
 		(uuid "4c87093d-7ffc-444d-999f-9f011dcc3d3e")
+	)
+	(wire
+		(pts
+			(xy 46.99 119.38) (xy 49.53 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c9a4bf5-2704-4e35-9bd9-b17eb16fa0de")
 	)
 	(wire
 		(pts
@@ -23020,7 +23179,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 116.84) (xy 58.42 119.38)
+			(xy 59.69 116.84) (xy 59.69 119.38)
 		)
 		(stroke
 			(width 0)
@@ -23200,7 +23359,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 104.14) (xy 45.72 109.22)
+			(xy 46.99 104.14) (xy 46.99 109.22)
 		)
 		(stroke
 			(width 0)
@@ -23600,16 +23759,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 104.14) (xy 71.12 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c2cb349-3bad-4ef7-9d48-81cbce18df69")
-	)
-	(wire
-		(pts
 			(xy 20.32 330.2) (xy 20.32 328.93)
 		)
 		(stroke
@@ -23770,7 +23919,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 78.74) (xy 63.5 78.74)
+			(xy 73.66 78.74) (xy 74.93 78.74)
 		)
 		(stroke
 			(width 0)
@@ -23967,6 +24116,16 @@
 			(type default)
 		)
 		(uuid "62c58780-9871-44cb-ac4d-d5e566ce1bd6")
+	)
+	(wire
+		(pts
+			(xy 49.53 104.14) (xy 53.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6305ab9a-4b00-4a6a-a09e-baaddaa86a05")
 	)
 	(wire
 		(pts
@@ -24367,6 +24526,16 @@
 			(type default)
 		)
 		(uuid "6bf88237-4cb1-494e-8325-a36d494f8271")
+	)
+	(wire
+		(pts
+			(xy 35.56 92.71) (xy 35.56 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bfd5520-f248-46e9-bdc9-7df8a1a75d5e")
 	)
 	(wire
 		(pts
@@ -25400,7 +25569,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 119.38) (xy 52.07 116.84)
+			(xy 53.34 119.38) (xy 53.34 116.84)
 		)
 		(stroke
 			(width 0)
@@ -26560,16 +26729,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 97.79) (xy 39.37 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9993a4bd-a815-4c25-a872-a0223d23e0df")
-	)
-	(wire
-		(pts
 			(xy 273.05 261.62) (xy 275.59 261.62)
 		)
 		(stroke
@@ -26707,6 +26866,16 @@
 			(type default)
 		)
 		(uuid "9c5efa83-3db7-4cdf-8382-36862f7cb0f3")
+	)
+	(wire
+		(pts
+			(xy 40.64 104.14) (xy 46.99 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c99172b-3925-403b-840f-01b97f3bbd5c")
 	)
 	(wire
 		(pts
@@ -26857,16 +27026,6 @@
 			(type default)
 		)
 		(uuid "a03875a2-4879-4096-99c0-fe7888eaaf72")
-	)
-	(wire
-		(pts
-			(xy 39.37 104.14) (xy 66.04 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a05d448c-d90f-4d55-8da3-39df85c4efe1")
 	)
 	(wire
 		(pts
@@ -27360,6 +27519,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 104.14) (xy 71.12 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9fe982e-3b6d-4219-9b19-cb54bae8ad74")
+	)
+	(wire
+		(pts
 			(xy 207.01 259.08) (xy 212.09 259.08)
 		)
 		(stroke
@@ -27500,6 +27669,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 119.38) (xy 53.34 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acb5e5f7-3b81-44de-bba3-a0aab7c53b4c")
+	)
+	(wire
+		(pts
 			(xy 30.48 162.56) (xy 30.48 163.83)
 		)
 		(stroke
@@ -27547,6 +27726,16 @@
 			(type default)
 		)
 		(uuid "adf84ab9-9228-44d2-b79e-86c98981620b")
+	)
+	(wire
+		(pts
+			(xy 53.34 104.14) (xy 59.69 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aebc64e2-dc1a-4252-9f86-c8529d7b8d9d")
 	)
 	(wire
 		(pts
@@ -27770,6 +27959,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 104.14) (xy 64.77 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b43f1361-94ee-4d9a-bc96-4594298c2db1")
+	)
+	(wire
+		(pts
 			(xy 207.01 212.09) (xy 209.55 212.09)
 		)
 		(stroke
@@ -27900,7 +28099,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 116.84) (xy 45.72 119.38)
+			(xy 46.99 116.84) (xy 46.99 119.38)
 		)
 		(stroke
 			(width 0)
@@ -28030,6 +28229,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 119.38) (xy 59.69 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b898d821-052c-4e09-b626-1bfca077ffe3")
+	)
+	(wire
+		(pts
 			(xy 66.04 113.03) (xy 66.04 110.49)
 		)
 		(stroke
@@ -28140,7 +28349,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 81.28) (xy 63.5 81.28)
+			(xy 81.28 81.28) (xy 74.93 81.28)
 		)
 		(stroke
 			(width 0)
@@ -28310,7 +28519,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 78.74) (xy 63.5 81.28)
+			(xy 74.93 78.74) (xy 74.93 81.28)
 		)
 		(stroke
 			(width 0)
@@ -28690,7 +28899,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 83.82) (xy 54.61 83.82)
+			(xy 62.23 83.82) (xy 66.04 83.82)
 		)
 		(stroke
 			(width 0)
@@ -28850,7 +29059,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 119.38) (xy 45.72 119.38)
+			(xy 40.64 119.38) (xy 46.99 119.38)
 		)
 		(stroke
 			(width 0)
@@ -29970,7 +30179,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 109.22) (xy 39.37 104.14)
+			(xy 40.64 109.22) (xy 40.64 104.14)
 		)
 		(stroke
 			(width 0)
@@ -30330,6 +30539,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 104.14) (xy 38.1 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb023bcb-b7b6-497f-95f9-cb025893381f")
+	)
+	(wire
+		(pts
 			(xy 187.96 68.58) (xy 187.96 69.85)
 		)
 		(stroke
@@ -30560,6 +30779,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 101.6) (xy 49.53 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f39bff70-2c25-4f04-9f95-8de61dd0a618")
+	)
+	(wire
+		(pts
 			(xy 223.52 91.44) (xy 227.33 91.44)
 		)
 		(stroke
@@ -30710,16 +30939,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 119.38) (xy 58.42 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5f5526b-ac4b-4c89-8af0-157b971c21da")
-	)
-	(wire
-		(pts
 			(xy 283.21 35.56) (xy 283.21 38.1)
 		)
 		(stroke
@@ -30820,7 +31039,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 78.74) (xy 54.61 78.74)
+			(xy 62.23 78.74) (xy 66.04 78.74)
 		)
 		(stroke
 			(width 0)
@@ -30927,6 +31146,16 @@
 			(type default)
 		)
 		(uuid "f9d9f52c-28d6-44a8-a9cd-419b2037e7f9")
+	)
+	(wire
+		(pts
+			(xy 35.56 92.71) (xy 41.91 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9da64d4-124c-4ddb-8ed5-95791938964a")
 	)
 	(wire
 		(pts
@@ -31100,7 +31329,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 104.14) (xy 52.07 109.22)
+			(xy 53.34 104.14) (xy 53.34 109.22)
 		)
 		(stroke
 			(width 0)
@@ -31649,7 +31878,7 @@
 		(uuid "6a6372cd-a370-4467-b04a-7d7e7264948e")
 	)
 	(label "VR1_VCC"
-		(at 50.8 78.74 180)
+		(at 62.23 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32107,6 +32336,16 @@
 			(justify right bottom)
 		)
 		(uuid "a967b852-ceb7-4d77-908d-92d17d246bca")
+	)
+	(label "VR1_VIN"
+		(at 49.53 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b31b53ab-1139-4b46-bf02-d2fe1aeeb30a")
 	)
 	(label "LDAC_DAC3"
 		(at 54.61 201.93 180)
@@ -33917,7 +34156,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Onsemi NRVBA1H100NT3G")
-		(at 39.37 93.98 270)
+		(at 45.72 92.71 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -33928,7 +34167,7 @@
 		(dnp no)
 		(uuid "09f3d5e9-c002-49c1-856d-f51d4d41d973")
 		(property "Reference" "D2"
-			(at 37.846 91.186 90)
+			(at 45.72 89.916 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33938,7 +34177,7 @@
 			)
 		)
 		(property "Value" "NRVBA1H100NT3G"
-			(at 41.91 93.98 0)
+			(at 45.72 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33948,7 +34187,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Onsemi NRVBA1"
-			(at 39.37 93.98 0)
+			(at 45.72 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33959,7 +34198,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mbra1h100-d.pdf"
-			(at 39.37 93.98 0)
+			(at 45.72 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33970,7 +34209,7 @@
 			)
 		)
 		(property "Description" "Diode 100 V 1A Surface Mount SMA"
-			(at 39.37 93.98 0)
+			(at 45.72 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33981,7 +34220,7 @@
 			)
 		)
 		(property "Part" "Onsemi NRVBA1H100NT3G"
-			(at 39.37 93.98 0)
+			(at 45.72 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40757,7 +40996,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Vishay RCA08050000ZSEASR")
-		(at 58.42 83.82 180)
+		(at 69.85 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40767,7 +41006,7 @@
 		(dnp no)
 		(uuid "3e60ef78-d8b3-42f1-a533-46b97b9a9518")
 		(property "Reference" "R4"
-			(at 58.42 83.82 0)
+			(at 69.85 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40777,7 +41016,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 58.42 86.106 0)
+			(at 69.85 86.106 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40787,7 +41026,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Vishay RCA-SR e3 0805"
-			(at 58.42 76.454 0)
+			(at 69.85 76.454 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40798,7 +41037,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20132/rca-sre3.pdf"
-			(at 58.42 74.168 0)
+			(at 69.85 74.168 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40809,7 +41048,7 @@
 			)
 		)
 		(property "Description" "0 Ohms Jumper Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 58.42 78.74 0)
+			(at 69.85 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40820,7 +41059,7 @@
 			)
 		)
 		(property "Part" "Vishay RCA08050000ZSEASR"
-			(at 58.42 71.628 0)
+			(at 69.85 71.628 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45659,7 +45898,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kemet C0805X101J5GACAUTO")
-		(at 58.42 113.03 0)
+		(at 59.69 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45669,7 +45908,7 @@
 		(dnp no)
 		(uuid "5e448d9a-f31d-4333-86a1-433b8356481c")
 		(property "Reference" "C6"
-			(at 58.928 110.744 0)
+			(at 60.198 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45680,7 +45919,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 58.928 115.316 0)
+			(at 60.198 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45691,7 +45930,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kemet C0805X"
-			(at 58.42 129.54 0)
+			(at 59.69 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45702,7 +45941,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1062_C0G_FT-CAP_SMD"
-			(at 58.42 131.826 0)
+			(at 59.69 131.826 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45713,7 +45952,7 @@
 			)
 		)
 		(property "Description" "100 pF ±5% 50V Ceramic Capacitor C0G, NP0 0805 (2012 Metric)"
-			(at 58.42 127.254 0)
+			(at 59.69 127.254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45724,7 +45963,7 @@
 			)
 		)
 		(property "Part" "Kemet C0805X101J5GACAUTO"
-			(at 58.42 124.968 0)
+			(at 59.69 124.968 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45918,7 +46157,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 66.04 100.33 0)
+		(at 64.77 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45928,7 +46167,7 @@
 		(dnp no)
 		(uuid "60f33f8b-e0c4-46f0-b556-1231d038f5b9")
 		(property "Reference" "#FLG05"
-			(at 66.04 98.425 0)
+			(at 64.77 100.965 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45939,7 +46178,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 66.04 96.52 0)
+			(at 64.77 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45949,7 +46188,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 100.33 0)
+			(at 64.77 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45960,7 +46199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 100.33 0)
+			(at 64.77 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45971,7 +46210,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 66.04 100.33 0)
+			(at 64.77 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48809,6 +49048,170 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:WireSolderPoint - 1x01 - 2.5mm pitch x 1.0mm diameter")
+		(at 21.59 91.44 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "759024f1-f73b-46cb-9f5d-ee8bc18eddd3")
+		(property "Reference" "E1"
+			(at 19.05 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 21.59 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:WireSolderPoint - 1x01 - 2.5mm pitch x 1.0mm diameter"
+			(at 21.59 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder point for wire up to 0.34 mm² / 22 AWG"
+			(at 21.59 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "n/a"
+			(at 21.59 84.074 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1218bdda-b786-4af1-b5ef-2c2b5346317c")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "E1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 27.94 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7612dc07-a48b-49da-a381-e703c528769c")
+		(property "Reference" "#PWR0182"
+			(at 27.94 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 27.94 94.996 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 27.94 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "704e964c-9774-4eb7-8caf-f9f15405c361")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "#PWR0182")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 236.22 309.88 0)
 		(unit 1)
@@ -49118,7 +49521,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.26 120.65 0)
+		(at 49.53 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -49128,7 +49531,7 @@
 		(dnp no)
 		(uuid "79054c6b-0f4d-41fd-a72a-6ca4481fcc87")
 		(property "Reference" "#PWR0165"
-			(at 48.26 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49139,7 +49542,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.26 124.46 0)
+			(at 49.53 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49149,7 +49552,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 120.65 0)
+			(at 49.53 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49160,7 +49563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 120.65 0)
+			(at 49.53 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49171,7 +49574,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 48.26 120.65 0)
+			(at 49.53 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51232,7 +51635,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Vishay RCA08050000ZSEASR")
-		(at 58.42 78.74 0)
+		(at 69.85 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51242,7 +51645,7 @@
 		(dnp yes)
 		(uuid "896462fd-9b13-4861-ac3e-379486660adf")
 		(property "Reference" "R3"
-			(at 58.42 78.74 0)
+			(at 69.85 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51252,7 +51655,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 58.42 76.454 0)
+			(at 69.85 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51262,7 +51665,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Vishay RCA-SR e3 0805"
-			(at 58.42 86.106 0)
+			(at 69.85 86.106 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51273,7 +51676,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20132/rca-sre3.pdf"
-			(at 58.42 88.392 0)
+			(at 69.85 88.392 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51284,7 +51687,7 @@
 			)
 		)
 		(property "Description" "0 Ohms Jumper Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 58.42 83.82 0)
+			(at 69.85 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51295,7 +51698,7 @@
 			)
 		)
 		(property "Part" "Vishay RCA08050000ZSEASR"
-			(at 58.42 90.932 0)
+			(at 69.85 90.932 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51322,7 +51725,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 45.72 113.03 0)
+		(at 46.99 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51332,7 +51735,7 @@
 		(dnp no)
 		(uuid "8aa689fe-1792-441a-a89f-08c82f8013d6")
 		(property "Reference" "C4"
-			(at 45.974 110.998 0)
+			(at 47.244 110.998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51343,7 +51746,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 45.974 115.316 0)
+			(at 47.244 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51354,7 +51757,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 45.72 126.492 0)
+			(at 46.99 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51365,7 +51768,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 45.72 130.81 0)
+			(at 46.99 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51376,7 +51779,7 @@
 			)
 		)
 		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 45.72 128.524 0)
+			(at 46.99 128.524 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51387,7 +51790,7 @@
 			)
 		)
 		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 45.72 124.46 0)
+			(at 46.99 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53513,7 +53916,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 50.8 83.82 0)
+		(at 62.23 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -53523,7 +53926,7 @@
 		(dnp no)
 		(uuid "9bb2a7ef-3052-4810-a88d-6f611bb20c92")
 		(property "Reference" "#PWR0164"
-			(at 50.8 90.17 0)
+			(at 62.23 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53534,7 +53937,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 87.376 0)
+			(at 62.23 87.376 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53544,7 +53947,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 83.82 0)
+			(at 62.23 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53555,7 +53958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 83.82 0)
+			(at 62.23 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53566,7 +53969,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 83.82 0)
+			(at 62.23 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55892,7 +56295,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -55918,7 +56321,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
 			(at 78.74 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -62703,7 +63106,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 39.37 113.03 0)
+		(at 40.64 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -62713,7 +63116,7 @@
 		(dnp no)
 		(uuid "d37c8de9-c724-4aab-9802-ecc717084890")
 		(property "Reference" "C3"
-			(at 39.624 110.998 0)
+			(at 40.894 110.998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -62724,7 +63127,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 39.624 115.316 0)
+			(at 40.894 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -62735,7 +63138,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 39.37 126.492 0)
+			(at 40.64 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62746,7 +63149,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 39.37 130.81 0)
+			(at 40.64 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62757,7 +63160,7 @@
 			)
 		)
 		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 39.37 128.524 0)
+			(at 40.64 128.524 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62768,7 +63171,7 @@
 			)
 		)
 		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 39.37 124.46 0)
+			(at 40.64 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64926,7 +65329,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Panasonic ERJ-UP6F10R0V")
-		(at 35.56 85.09 0)
+		(at 39.37 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -64936,7 +65339,7 @@
 		(dnp no)
 		(uuid "e642d780-04c6-4667-8f66-4b68182a70d3")
 		(property "Reference" "R74"
-			(at 35.56 85.09 0)
+			(at 39.37 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64946,7 +65349,7 @@
 			)
 		)
 		(property "Value" "10R"
-			(at 35.56 83.058 0)
+			(at 39.37 83.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64956,7 +65359,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Panasonic ERJ-UP6 0805"
-			(at 35.56 92.456 0)
+			(at 39.37 92.456 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64967,7 +65370,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C337.pdf"
-			(at 35.56 94.742 0)
+			(at 39.37 94.742 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64978,7 +65381,7 @@
 			)
 		)
 		(property "Description" "10 Ohms ±1% 0.5W, 1/2W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200, Pulse Withstanding Thick Film"
-			(at 35.56 90.17 0)
+			(at 39.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64989,7 +65392,7 @@
 			)
 		)
 		(property "Part" "Panasonic ERJ-UP6F10R0V"
-			(at 35.56 97.282 0)
+			(at 39.37 97.282 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65946,6 +66349,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 40.64 99.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed0df200-25fa-4c25-8b07-368c3751198b")
+		(property "Reference" "FST4"
+			(at 42.164 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 44.704 93.218 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Amphenol 68001-416HLF"
+			(at 40.64 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "399202e6-9d61-4437-848b-fa6a80b28b74")
+		)
+		(pin "1"
+			(uuid "953630c7-c4b2-463a-ac97-4c403d5dc5fd")
+		)
+		(instances
+			(project "Masthead Controller"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "FST4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:MT MCP4728T-E_UN")
 		(at 226.06 289.56 0)
 		(unit 1)
@@ -66622,7 +67116,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 52.07 113.03 0)
+		(at 53.34 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -66632,7 +67126,7 @@
 		(dnp no)
 		(uuid "f16e9586-0a9c-4ea4-bde5-4fdef2ad5cda")
 		(property "Reference" "C5"
-			(at 52.578 110.998 0)
+			(at 53.848 110.998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66643,7 +67137,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 52.705 115.57 0)
+			(at 53.975 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66654,7 +67148,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 52.07 126.746 0)
+			(at 53.34 126.746 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66665,7 +67159,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
-			(at 52.07 130.81 0)
+			(at 53.34 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66676,7 +67170,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 52.07 128.778 0)
+			(at 53.34 128.778 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66687,7 +67181,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 52.07 124.46 0)
+			(at 53.34 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66698,7 +67192,7 @@
 			)
 		)
 		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 52.07 133.096 0)
+			(at 53.34 133.096 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
