@@ -8992,7 +8992,7 @@
 		)
 		(uuid "c6ddc48e-1be6-4b44-94de-28b9ed45a755")
 	)
-	(text "Populate R3 _or_ R4, not both!\nR3: Forced PWM; 2.2 MHz with spread spectrum active at every load, including no load.\n    Noisier, but consistently so; VHF may be quieter.\nR4: Auto mode; below ~1/10 rated load (~60 mA) drops to PFM/DCM, frequency falls \n    toward zero at no load and spread spectrum turns off; VOUT ~1% high unloaded. \n    This board likely lives near that boundary (frequent PWM <-> PFM transitions). \nBench testing required."
+	(text "Populate R3 _or_ R4, not both!\nR3: Forced PWM; 2.2 MHz with spread spectrum active at every load, including no load.\n    Noisier, but consistently so; VHF may be quieter.\nR4: Auto mode; below ~1/10 rated load (~60 mA) drops to PFM/DCM, frequency falls \n    toward zero at no load and spread spectrum turns off; VOUT ~1% high unloaded. \n    This board likely lives near that boundary (frequent PWM <-> PFM transitions). \nBench testing required.\n- Decide the final config and remove the unused option for production"
 		(exclude_from_sim no)
 		(at 187.198 17.526 0)
 		(effects
