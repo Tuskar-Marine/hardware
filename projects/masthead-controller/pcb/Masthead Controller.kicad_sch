@@ -16706,8 +16706,8 @@
 		(uuid "a0cdaca2-ca0c-40b8-97f9-ba85ab85b19d")
 	)
 	(rectangle
-		(start 81.915 310.515)
-		(end 122.555 331.47)
+		(start 83.185 318.135)
+		(end 123.825 339.09)
 		(stroke
 			(width 0)
 			(type default)
@@ -16779,7 +16779,7 @@
 	)
 	(rectangle
 		(start 15.24 73.025)
-		(end 113.03 144.78)
+		(end 113.03 146.685)
 		(stroke
 			(width 0)
 			(type default)
@@ -16830,7 +16830,7 @@
 		)
 		(uuid "0ca78be1-b9ac-40cc-a41c-011deae14357")
 	)
-	(text "NOPE: Switch sense resistors back to normal footprints\nbefore any production run! The 'with TP' variants are\nfor board validation and testing. "
+	(text "NOTE: Switch sense resistors back to normal footprints\nbefore any production run! The 'with TP' variants are\nfor board validation and testing. "
 		(exclude_from_sim no)
 		(at 320.04 193.294 0)
 		(effects
@@ -16841,7 +16841,7 @@
 		)
 		(uuid "0d1b1708-b908-4ad1-ab22-eca06ae9cea1")
 	)
-	(text "1.4 uA current source\n0.3 ~ 2.5 VDC == range between 1% and 100% of ISENSE \n<0.3 VDC = off\n>2.5 VDC = 100%"
+	(text "0.3 ~ 2.5 VDC = 0 ~ 100% of IOUTNOM (recommended 5 ~ 100%)\n<0.2 VDC = off\n>2.5 VDC = 100%"
 		(exclude_from_sim no)
 		(at 369.316 181.864 0)
 		(effects
@@ -16862,7 +16862,7 @@
 		)
 		(uuid "14b9d166-0716-47f0-8f51-49af9c866c38")
 	)
-	(text "The eFuse is used for the N2K rather than a PTC for four reasons;\n1. Faster fault detection - The eFuse can detect and cut power in uS\n2. Off is actually off, where the PTC allows current leakage\n3. The software reset of the fuse doubles as a switched PDU\n4. Current monitoring can provide insight to potential pending failures\n\nThe 2N7002 is designed to protect the GPIO from 24v transients. Also,\nthe !SHDN can float to VIN, which would damage the GPIO. The gate\npulldown resistor ensures the fuse is deterministically set to on if the\nMCU fails to drive the shutdown signal."
+	(text "The eFuse is used for the N2K rather than a PTC for four reasons;\n1. Faster fault detection - The eFuse can detect and cut power in uS\n2. Off is actually off, where the PTC allows current leakage\n3. The software reset of the fuse doubles as a switched PDU\n4. Current monitoring can provide insight to potential pending failures\n\nThe 2N7002 is designed to protect the GPIO from 24v transients. It also\nisolates the GPIO from !SHDN: an unpowered MCU would otherwise clamp\n!SHDN low through its protection diode and turn the rail off. The gate\npulldown resistor ensures the fuse is deterministically set to on if the\nMCU fails to drive the shutdown signal."
 		(exclude_from_sim no)
 		(at 14.986 236.474 0)
 		(effects
@@ -16955,7 +16955,7 @@
 		)
 		(uuid "31716ea2-b196-477f-88a8-a120160bf77e")
 	)
-	(text "N2K 24V -> 12V (Class B)"
+	(text "N2K 24V -> 12V (filter between XP Class A/B; VHF test decides)"
 		(exclude_from_sim no)
 		(at 14.478 309.372 0)
 		(effects
@@ -16996,7 +16996,7 @@
 		)
 		(uuid "3fcdaee7-40af-4cd2-9baf-c8fcf686917c")
 	)
-	(text "Pin 12 disconnected; \nManual fuse reset required"
+	(text "Pin 12 open = latch-off;\nreset by SHDN toggle or power cycle"
 		(exclude_from_sim no)
 		(at 143.764 141.732 0)
 		(effects
@@ -17017,7 +17017,7 @@
 		)
 		(uuid "4890c4ec-65aa-431a-ba2b-09001d5dc3c7")
 	)
-	(text "24~28 VDC (27 V Recommended)\nTemp range -40 ~ +80 C\nCase: ASA, solid-infil, epoxy coated for waterproofing."
+	(text "24~28 VDC (27 V Recommended)\nOperating -25 ~ +80 C, storage -40 C\nCase: vented ASA (100% infill) in an aluminium shell.\nBoard conformal coated (required)."
 		(exclude_from_sim no)
 		(at 89.662 299.974 0)
 		(effects
@@ -17028,13 +17028,14 @@
 		)
 		(uuid "49f13b1a-4835-49ee-bceb-b2730586b4aa")
 	)
-	(text "Pin 12 disconnected; \nManual reset required"
+	(text "Pin 12 open = latch-off;\nreset by SHDN toggle or power cycle"
 		(exclude_from_sim no)
-		(at 154.432 74.168 0)
+		(at 143.764 74.168 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "4c42c240-512a-4841-ae79-aab379ee3e8a")
 	)
@@ -17108,17 +17109,6 @@
 			)
 		)
 		(uuid "69dd1654-7ab3-4c85-8cc4-47740eb4881d")
-	)
-	(text "IO1 & IO2 10kR can be depopulated\nfor debug/test/modification purposes."
-		(exclude_from_sim no)
-		(at 24.384 232.156 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c20411a-88d3-4f69-b9b9-a0fbe1e660cc")
 	)
 	(text "FST3 Jumper to simulate MCU failure\nRemove jumper, direct connection for deployment."
 		(exclude_from_sim no)
@@ -17286,7 +17276,7 @@
 		)
 		(uuid "aecc7142-45d3-4cef-8a57-80be03efb248")
 	)
-	(text "Populate R3 _or_ R4, not both!\nR3: Forces PWM mode; consistent 2.2MHz switching. Noisier, but consistently so.\n    VHF squelch may be quieter.\nR4: Auto mode; switches to PFM (bursts, 50 kHz) under 10~15% load (60~90mA).\n    Expected that this board will live in that boundary, possibly resulting in\n    frequent PWM <-> PFM transitions. Bench testing required.\nDecide the final config and remove the unused option for production.\n- FST4 used to simulate VR1 failure, to be removed for production."
+	(text "Populate R3 _or_ R4, not both!\nR3: Forces PWM mode; consistent 2.2MHz switching. Noisier, but consistently so.\n    VHF squelch may be quieter.\nR4: Auto mode; PFM below ~60 mA (frequency falls toward 0 at no load, VOUT ~1% high),\n    spread spectrum OFF while in PFM. R3 keeps 2.2 MHz + spread spectrum at all loads.\n    Expected that this board will live near that boundary, possibly resulting in\n    frequent PWM <-> PFM transitions. Bench testing required.\nDecide the final config and remove the unused option for production.\n- FST4 used to simulate VR1 failure, to be removed for production."
 		(exclude_from_sim no)
 		(at 16.002 127.508 0)
 		(effects
@@ -17308,7 +17298,7 @@
 		)
 		(uuid "bb32cb54-5579-4a81-bde1-3b49e9573cc4")
 	)
-	(text "Tricolour Starboard Light (Green, 83.5 mA Max)"
+	(text "Tricolour Starboard Light (Green, 83 mA Max)"
 		(exclude_from_sim no)
 		(at 391.668 97.79 0)
 		(effects
@@ -17348,7 +17338,7 @@
 		)
 		(uuid "cc01108b-f4ea-4ed4-afe5-8ad035cb0993")
 	)
-	(text "LED Driver E-Fuse (4.48A)"
+	(text "LED Driver E-Fuse (4.59A)"
 		(exclude_from_sim no)
 		(at 156.464 15.24 0)
 		(effects
@@ -17391,7 +17381,7 @@
 	)
 	(text "Board Thermistor"
 		(exclude_from_sim no)
-		(at 82.296 309.372 0)
+		(at 83.566 316.992 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17472,7 +17462,7 @@
 		)
 		(uuid "fce5477e-7379-4a0b-a3fe-33524193efd5")
 	)
-	(text "N2K 60R Termination Note:\nDirect connection to a single Airmar \n200WX weather station. Cable from 200WX \nto 1988451 less than 1 meter."
+	(text "N2K 62R Termination Note:\nDirect connection to a single Airmar \n200WX weather station. Cable from 200WX \nto 1988451 less than 1 meter."
 		(exclude_from_sim no)
 		(at 16.256 21.59 0)
 		(effects
@@ -18048,7 +18038,7 @@
 		(uuid "4c9f1293-a2c3-4f2e-b608-da68c52270fd")
 	)
 	(junction
-		(at 97.79 320.04)
+		(at 99.06 327.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f533ce3-f127-4d86-b835-d0f5d5bb4352")
@@ -20049,7 +20039,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 314.96) (xy 85.09 320.04)
+			(xy 86.36 322.58) (xy 86.36 327.66)
 		)
 		(stroke
 			(width 0)
@@ -20089,7 +20079,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 325.12) (xy 119.38 320.04)
+			(xy 120.65 332.74) (xy 120.65 327.66)
 		)
 		(stroke
 			(width 0)
@@ -20309,7 +20299,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 314.96) (xy 97.79 320.04)
+			(xy 99.06 322.58) (xy 99.06 327.66)
 		)
 		(stroke
 			(width 0)
@@ -21579,7 +21569,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 320.04) (xy 87.63 320.04)
+			(xy 86.36 327.66) (xy 88.9 327.66)
 		)
 		(stroke
 			(width 0)
@@ -22389,7 +22379,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 320.04) (xy 113.03 320.04)
+			(xy 120.65 327.66) (xy 114.3 327.66)
 		)
 		(stroke
 			(width 0)
@@ -24819,7 +24809,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 320.04) (xy 97.79 320.04)
+			(xy 96.52 327.66) (xy 99.06 327.66)
 		)
 		(stroke
 			(width 0)
@@ -25239,7 +25229,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 320.04) (xy 100.33 320.04)
+			(xy 99.06 327.66) (xy 101.6 327.66)
 		)
 		(stroke
 			(width 0)
@@ -31408,7 +31398,7 @@
 		(uuid "ffcbc245-6d65-485c-baa1-4ac225e80a4c")
 	)
 	(label "FST3_OUT"
-		(at 85.09 314.96 0)
+		(at 86.36 322.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32218,7 +32208,7 @@
 		(uuid "9a701654-1fbf-47f7-9601-a218c9a973c8")
 	)
 	(label "THERMISTOR"
-		(at 97.79 314.96 0)
+		(at 99.06 322.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40919,7 +40909,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 325.12 0)
+		(at 120.65 332.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40929,7 +40919,7 @@
 		(dnp no)
 		(uuid "3df14d74-0a80-450c-82f2-347fae82f321")
 		(property "Reference" "#PWR0254"
-			(at 119.38 331.47 0)
+			(at 120.65 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40940,7 +40930,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 328.676 0)
+			(at 120.65 336.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40950,7 +40940,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 325.12 0)
+			(at 120.65 332.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40961,7 +40951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 325.12 0)
+			(at 120.65 332.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40972,7 +40962,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 325.12 0)
+			(at 120.65 332.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52820,7 +52810,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Vishay NTCS0805E3103FHT")
-		(at 106.68 320.04 0)
+		(at 107.95 327.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -52830,7 +52820,7 @@
 		(dnp no)
 		(uuid "9329acfd-11cb-49d6-bafc-b22288dc6c27")
 		(property "Reference" "NTC1"
-			(at 106.68 317.246 0)
+			(at 107.95 324.866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52840,7 +52830,7 @@
 			)
 		)
 		(property "Value" "NTCS0805E3103FHT"
-			(at 106.68 324.104 0)
+			(at 107.95 331.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52850,7 +52840,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Vishay NTCS0805E"
-			(at 106.68 326.644 0)
+			(at 107.95 334.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52862,7 +52852,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/doc?29044"
-			(at 106.426 329.184 0)
+			(at 107.696 336.804 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52874,7 +52864,7 @@
 			)
 		)
 		(property "Description" "NTC Thermistor 10k 0805 (2012 Metric)"
-			(at 106.68 331.978 0)
+			(at 107.95 339.598 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52885,7 +52875,7 @@
 			)
 		)
 		(property "Part" "Vishay NTCS0805E3103FHT"
-			(at 106.68 324.358 0)
+			(at 107.95 331.978 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54831,7 +54821,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RNCP0805FTD10K0")
-		(at 91.44 320.04 180)
+		(at 92.71 327.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54841,7 +54831,7 @@
 		(dnp no)
 		(uuid "9f98dcb4-e28e-4aea-ab53-154d0e6da407")
 		(property "Reference" "R25"
-			(at 91.44 320.04 0)
+			(at 92.71 327.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54851,7 +54841,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 91.44 318.008 0)
+			(at 92.71 325.628 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54861,7 +54851,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 91.44 310.642 0)
+			(at 92.71 318.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54872,7 +54862,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 91.44 308.356 0)
+			(at 92.71 315.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54883,7 +54873,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 91.44 312.928 0)
+			(at 92.71 320.548 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54894,7 +54884,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD10K0"
-			(at 91.44 315.214 0)
+			(at 92.71 322.834 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
