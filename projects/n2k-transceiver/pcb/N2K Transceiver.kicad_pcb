@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "N2K Transceiver")
-		(date "2026-11-22")
-		(rev "1.0.0")
+		(date "2026-12-10")
+		(rev "Rev A")
 		(company "Tuskar Marine")
 	)
 	(layers
@@ -121,7 +121,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_f755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -41856,6 +41855,17 @@
 		(uuid "64a6ce4f-cbe6-4dae-972a-bd8949115cbd")
 	)
 	(gr_rect
+		(start 176.3 55.1)
+		(end 186.3 65.1)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "efc3d8f3-e1e4-4e71-8e9d-03716974f147")
+	)
+	(gr_rect
 		(start 190.926116 98.44891)
 		(end 191.726116 98.84891)
 		(stroke
@@ -42039,6 +42049,17 @@
 		(uuid "723a3623-e9e7-46d3-9e99-65721a5d7394")
 	)
 	(gr_rect
+		(start 116.55 98.55)
+		(end 136.55 106.05)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "a8ad391f-551b-43a0-8342-0eeb476f7b27")
+	)
+	(gr_rect
 		(start 107.9 54)
 		(end 195.9 116)
 		(stroke
@@ -42113,6 +42134,18 @@
 		(at 171.4 62.009003 0)
 		(layer "F.SilkS")
 		(uuid "82ae392e-3b25-40fc-9b25-0177610a0af2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Support \nQR Code \nSticker"
+		(at 178.3 59.9 0)
+		(layer "F.SilkS")
+		(uuid "37082000-5d7d-4584-9ea4-6af961320360")
 		(effects
 			(font
 				(size 1 1)
@@ -42349,8 +42382,8 @@
 			(justify right)
 		)
 	)
-	(gr_text "N2K Transceiver\nv1.0.0 - 2026\nMRGN-0019 Rev. A"
-		(at 126.3 95.4 90)
+	(gr_text "N2K Transceiver\nMRGN-0019 Rev. A\nAssembly ID on Back"
+		(at 126.3 95.7 90)
 		(layer "F.SilkS")
 		(uuid "e6ba44e3-da7a-4365-bd3c-3ef5849ee835")
 		(effects
@@ -42742,6 +42775,18 @@
 			)
 		)
 	)
+	(gr_text "ID Label"
+		(at 126.55 102.3 0)
+		(layer "B.SilkS")
+		(uuid "17a258ac-bc2d-45ed-bb2c-09d6e014957a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "USB-C is not isolated!\nConnecting to a laptop\nplugged into power will\nbond the NMEA2000 ground\nto the electrical ground.\n\nDebug/Flash with a battery powered laptop \nwhen connected to the NMEA2000 bus."
 		(at 154.2 62 0)
 		(layer "B.SilkS")
@@ -42753,18 +42798,6 @@
 			)
 			(justify left mirror)
 		)
-	)
-	(barcode
-		(at 181.3 60.1 0)
-		(layer "F.SilkS")
-		(size 10 10)
-		(text "HTTPS://TSUKAR.CA/S/MRGN-0019-A")
-		(text_height 1.5)
-		(type qr)
-		(ecc_level M)
-		(hide yes)
-		(knockout no)
-		(uuid "86ac71eb-9478-42ba-a4b9-e0777cdfe265")
 	)
 	(segment
 		(start 135.860501 101.573301)
