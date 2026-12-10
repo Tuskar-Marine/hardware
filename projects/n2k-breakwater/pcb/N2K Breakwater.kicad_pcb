@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "N2K Breakwater")
-		(date "2026-11-22")
-		(rev "1.0.0")
+		(date "2026-12-10")
+		(rev "Rev. A")
 		(company "Tuskar Marine")
 	)
 	(layers
@@ -121,6 +121,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_f755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -2394,6 +2395,17 @@
 		(layer "F.Cu")
 		(uuid "25d95262-4dc0-40f3-989f-ef985eb3a521")
 		(at 101.7 92.5)
+		(property "Reference" "C5"
+			(at -3.2 0 0)
+			(layer "F.SilkS")
+			(uuid "3fc0f854-262b-4a0c-b010-2db4b3910606")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Value" "4700pF"
 			(at 0 1.7 0)
 			(layer "F.Fab")
@@ -2425,17 +2437,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference" "C5"
-			(at -3.2 0 0)
-			(layer "F.SilkS")
-			(uuid "3fc0f854-262b-4a0c-b010-2db4b3910606")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -5583,6 +5584,17 @@
 		(layer "F.Cu")
 		(uuid "5a645e2c-f563-48ea-bf77-be0805d71617")
 		(at 55.8 93.7 -90)
+		(property "Reference" "C1"
+			(at -2.9 0 180)
+			(layer "F.SilkS")
+			(uuid "0cc21ac6-7d02-4ffd-83d1-3c3ab5e81c3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Value" "4700pF"
 			(at 0 1.7 90)
 			(layer "F.Fab")
@@ -5614,17 +5626,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference" "C1"
-			(at -2.9 0 180)
-			(layer "F.SilkS")
-			(uuid "0cc21ac6-7d02-4ffd-83d1-3c3ab5e81c3f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -9579,19 +9580,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f7c8fbe4-39b7-45f8-ad82-46045399289a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19589144-474d-499a-8eb1-8570d33a9f53")
 			(effects
 				(font
 					(size 1 1)
@@ -14463,6 +14451,17 @@
 		(layer "F.Cu")
 		(uuid "ae317095-4894-4ac7-a6e4-335ec86e4323")
 		(at 114.6 92.3 -90)
+		(property "Reference" "C13"
+			(at 0 1.4 90)
+			(layer "F.SilkS")
+			(uuid "7a09eead-cb67-4790-b419-bffb950e0d3c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Value" "0.047uF"
 			(at 0 1.65 90)
 			(layer "F.Fab")
@@ -14493,17 +14492,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference" "C13"
-			(at 0 1.4 90)
-			(layer "F.SilkS")
-			(uuid "7a09eead-cb67-4790-b419-bffb950e0d3c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -16942,19 +16930,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8380e46b-2c4b-4964-a926-3fa9ceaea380")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ae8ed0dc-a6b0-4ffd-b25f-17fed4fc8206")
 			(effects
 				(font
 					(size 1 1)
@@ -20727,6 +20702,17 @@
 			)
 		)
 	)
+	(gr_rect
+		(start 63.82 105.8)
+		(end 73.82 115.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c0b00dfe-76c0-4801-9e8b-4b0692ecab66")
+	)
 	(gr_line
 		(start 132.1 93.4)
 		(end 131.9 93.6)
@@ -20840,8 +20826,8 @@
 		(uuid "c181ab30-c1a0-4b58-a09c-b09aab3bced0")
 	)
 	(gr_rect
-		(start 134.5 93)
-		(end 134.1 93.8)
+		(start 134.1 93)
+		(end 134.5 93.8)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -20911,6 +20897,17 @@
 		(uuid "beaef4e4-93da-4ecd-a67f-72199f92520e")
 	)
 	(gr_rect
+		(start 63.8 108.3)
+		(end 83.8 115.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "ec4717ca-f24c-44c4-80f9-9a7892245b8c")
+	)
+	(gr_rect
 		(start 50 79.5)
 		(end 141.2 117)
 		(stroke
@@ -20933,7 +20930,7 @@
 			(justify left top)
 		)
 	)
-	(gr_text "N2K Breakwater\nv1.0.0 - 2026\nMRGN-0020 Rev. A"
+	(gr_text "N2K Breakwater\nMRGN-0020 Rev. A\nAssembly ID on Back"
 		(at 109.6 112.1 0)
 		(layer "F.SilkS")
 		(uuid "e6ba44e3-da7a-4365-bd3c-3ef5849ee835")
@@ -21125,6 +21122,18 @@
 			(justify left)
 		)
 	)
+	(gr_text "Support\nQR Code\nSticker"
+		(at 65.9 112.7 0)
+		(layer "F.SilkS")
+		(uuid "1c59e8f8-e216-477e-9d6e-4e47cf008a1a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "PMIC"
 		(at 77 87.3 0)
 		(layer "F.SilkS")
@@ -21264,17 +21273,17 @@
 			)
 		)
 	)
-	(barcode
-		(at 68.82 110.8 0)
-		(layer "F.SilkS")
-		(size 10 10)
-		(text "HTTPS://TSUKAR.CA/S/MRGN-0020-A")
-		(text_height 1.5)
-		(type qr)
-		(ecc_level M)
-		(hide yes)
-		(knockout no)
-		(uuid "86ac71eb-9478-42ba-a4b9-e0777cdfe265")
+	(gr_text "ID Label"
+		(at 73.8 112.05 0)
+		(layer "B.SilkS")
+		(uuid "0130275b-051c-4d2e-9eda-cba2f41185ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
 	)
 	(segment
 		(start 123.8025 90.53)
@@ -24518,6 +24527,158 @@
 		(uuid "7026dd15-e2b7-4e6b-b2e2-f0eba5b3c262")
 	)
 	(segment
+		(start 109.2 87.4)
+		(end 108.9 87.1)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "1a86cca7-a815-4503-a8dc-28ae5b4719fd")
+	)
+	(segment
+		(start 110.2 87.2)
+		(end 110 87.4)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "331495cd-644f-45b1-907c-5544fab82559")
+	)
+	(segment
+		(start 110 87.4)
+		(end 109.2 87.4)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "a9841880-5b9b-45ba-bdfe-d3cd11483460")
+	)
+	(segment
+		(start 107 81.6)
+		(end 107.9 82.5)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "b1686294-39bb-4fc6-b656-0239c88087ff")
+	)
+	(segment
+		(start 106.6872 81.6)
+		(end 107 81.6)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "b5a9a00f-043f-46e6-b639-81c96cafe85d")
+	)
+	(segment
+		(start 108.9 87.1)
+		(end 107.96 87.1)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "e1abb364-0922-427f-8030-3eb4f1f2e197")
+	)
+	(via
+		(at 110.2 87.2)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "4ea0e5bc-04a6-43f5-bddd-8a4402025d40")
+	)
+	(via
+		(at 107.9 82.5)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "724d5d29-36ee-4942-9817-ac202fab2015")
+	)
+	(segment
+		(start 110.2 87.2)
+		(end 110.2 86.7)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "07f6eff5-8f53-4677-b2e2-ce9aa0a6fa45")
+	)
+	(segment
+		(start 110.2 86.7)
+		(end 109.857565 86.357565)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "0cd72c46-5ae2-43d5-8237-dac940ec1929")
+	)
+	(segment
+		(start 109.857565 86.357565)
+		(end 109.857565 84.457565)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "4de5fd59-21b4-420a-9470-ccbc40efe40c")
+	)
+	(segment
+		(start 109.857565 84.457565)
+		(end 107.9 82.5)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "8ad0bf01-7795-4ea2-b0bb-192021c480ea")
+	)
+	(segment
+		(start 80.2 85.2)
+		(end 82.9 82.5)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "d9b634c3-3ee2-4593-988e-9dff0596b750")
+	)
+	(segment
+		(start 82.9 82.5)
+		(end 107.9 82.5)
+		(width 0.254)
+		(layer "B.Cu")
+		(net "/PMIC_FAULT")
+		(uuid "f2f3dc4b-3c66-485a-b872-aa8b63d8e096")
+	)
+	(segment
+		(start 110.9703 86.6)
+		(end 107.96 86.6)
+		(width 0.1524)
+		(layer "F.Cu")
+		(net "/PMIC_VOUT")
+		(uuid "027df849-5d6a-43e8-9de8-b226c6d14ced")
+	)
+	(segment
+		(start 112.2 87.328)
+		(end 111.6983 87.328)
+		(width 0.1524)
+		(layer "F.Cu")
+		(net "/PMIC_VOUT")
+		(uuid "02eb21b4-1da8-4baa-b6a6-943eada87901")
+	)
+	(segment
+		(start 111.6983 87.328)
+		(end 110.9703 86.6)
+		(width 0.1524)
+		(layer "F.Cu")
+		(net "/PMIC_VOUT")
+		(uuid "2bbddc3e-9e36-45bb-ae03-72a44bd39813")
+	)
+	(segment
+		(start 112.362 87.166)
+		(end 112.2 87.328)
+		(width 0.1524)
+		(layer "F.Cu")
+		(net "/PMIC_VOUT")
+		(uuid "5c2f60cd-f31b-4957-a226-3d24ad41f0b5")
+	)
+	(segment
+		(start 115.6 87.166)
+		(end 112.362 87.166)
+		(width 0.1524)
+		(layer "F.Cu")
+		(net "/PMIC_VOUT")
+		(uuid "f3e671ac-eedb-48dd-bc4e-41efc08d3617")
+	)
+	(segment
 		(start 131.2 93.4)
 		(end 132.5 94.7)
 		(width 0.254)
@@ -24748,158 +24909,6 @@
 		(layer "B.Cu")
 		(net "/POWER_CYCLE")
 		(uuid "d6c113f2-e6d5-401d-95cc-03abc09be075")
-	)
-	(segment
-		(start 109.2 87.4)
-		(end 108.9 87.1)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "1a86cca7-a815-4503-a8dc-28ae5b4719fd")
-	)
-	(segment
-		(start 110.2 87.2)
-		(end 110 87.4)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "331495cd-644f-45b1-907c-5544fab82559")
-	)
-	(segment
-		(start 110 87.4)
-		(end 109.2 87.4)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "a9841880-5b9b-45ba-bdfe-d3cd11483460")
-	)
-	(segment
-		(start 107 81.6)
-		(end 107.9 82.5)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "b1686294-39bb-4fc6-b656-0239c88087ff")
-	)
-	(segment
-		(start 106.6872 81.6)
-		(end 107 81.6)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "b5a9a00f-043f-46e6-b639-81c96cafe85d")
-	)
-	(segment
-		(start 108.9 87.1)
-		(end 107.96 87.1)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "e1abb364-0922-427f-8030-3eb4f1f2e197")
-	)
-	(via
-		(at 110.2 87.2)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "4ea0e5bc-04a6-43f5-bddd-8a4402025d40")
-	)
-	(via
-		(at 107.9 82.5)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "724d5d29-36ee-4942-9817-ac202fab2015")
-	)
-	(segment
-		(start 110.2 87.2)
-		(end 110.2 86.7)
-		(width 0.254)
-		(layer "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "07f6eff5-8f53-4677-b2e2-ce9aa0a6fa45")
-	)
-	(segment
-		(start 110.2 86.7)
-		(end 109.857565 86.357565)
-		(width 0.254)
-		(layer "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "0cd72c46-5ae2-43d5-8237-dac940ec1929")
-	)
-	(segment
-		(start 109.857565 86.357565)
-		(end 109.857565 84.457565)
-		(width 0.254)
-		(layer "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "4de5fd59-21b4-420a-9470-ccbc40efe40c")
-	)
-	(segment
-		(start 109.857565 84.457565)
-		(end 107.9 82.5)
-		(width 0.254)
-		(layer "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "8ad0bf01-7795-4ea2-b0bb-192021c480ea")
-	)
-	(segment
-		(start 80.2 85.2)
-		(end 82.9 82.5)
-		(width 0.254)
-		(layer "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "d9b634c3-3ee2-4593-988e-9dff0596b750")
-	)
-	(segment
-		(start 82.9 82.5)
-		(end 107.9 82.5)
-		(width 0.254)
-		(layer "B.Cu")
-		(net "/PMIC_FAULT")
-		(uuid "f2f3dc4b-3c66-485a-b872-aa8b63d8e096")
-	)
-	(segment
-		(start 110.9703 86.6)
-		(end 107.96 86.6)
-		(width 0.1524)
-		(layer "F.Cu")
-		(net "/PMIC_VOUT")
-		(uuid "027df849-5d6a-43e8-9de8-b226c6d14ced")
-	)
-	(segment
-		(start 112.2 87.328)
-		(end 111.6983 87.328)
-		(width 0.1524)
-		(layer "F.Cu")
-		(net "/PMIC_VOUT")
-		(uuid "02eb21b4-1da8-4baa-b6a6-943eada87901")
-	)
-	(segment
-		(start 111.6983 87.328)
-		(end 110.9703 86.6)
-		(width 0.1524)
-		(layer "F.Cu")
-		(net "/PMIC_VOUT")
-		(uuid "2bbddc3e-9e36-45bb-ae03-72a44bd39813")
-	)
-	(segment
-		(start 112.362 87.166)
-		(end 112.2 87.328)
-		(width 0.1524)
-		(layer "F.Cu")
-		(net "/PMIC_VOUT")
-		(uuid "5c2f60cd-f31b-4957-a226-3d24ad41f0b5")
-	)
-	(segment
-		(start 115.6 87.166)
-		(end 112.362 87.166)
-		(width 0.1524)
-		(layer "F.Cu")
-		(net "/PMIC_VOUT")
-		(uuid "f3e671ac-eedb-48dd-bc4e-41efc08d3617")
 	)
 	(zone
 		(net "GND")

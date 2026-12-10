@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "N2K Breakwater")
-		(date "2026-11-22")
-		(rev "1.0.0")
+		(date "2026-12-10")
+		(rev "Rev. A")
 		(company "Tuskar Marine")
 	)
 	(lib_symbols
@@ -1933,7 +1933,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+			(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
 				(at 0 -18.796 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1957,17 +1957,6 @@
 			)
 			(property "Part" "Kyocera 08051C105K4Z2A"
 				(at 0 -11.938 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-				(at 0 -21.082 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2932,7 +2921,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "C"
-				(at -2.54 3.81 0)
+				(at -0.762 3.048 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2943,13 +2932,14 @@
 				)
 			)
 			(property "Value" "47uF"
-				(at 0 -4.318 0)
+				(at -2.54 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" "mr-stuff:Nichicon PCM"
@@ -2998,121 +2988,87 @@
 					(justify bottom)
 				)
 			)
-			(symbol "Nichicon PCM1V470MCL1GS_0_0"
-				(rectangle
-					(start -1.173 -1.532)
-					(end -0.284 -1.405)
+			(symbol "Nichicon PCM1V470MCL1GS_0_1"
+				(polyline
+					(pts
+						(xy -2.794 -1.27) (xy -1.778 -1.27)
+					)
 					(stroke
-						(width 0.1)
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 -1.778) (xy -2.286 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 -2.286)
+					(end -1.016 2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.508 2.286)
+					(end 1.016 -2.286)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type outline)
 					)
 				)
-				(rectangle
-					(start -0.792 -1.913)
-					(end -0.665 -1.024)
-					(stroke
-						(width 0.1)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 2.54) (xy 0.508 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0) (xy 0.508 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 1.524 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.286 -2.54)
-					(mid 1.4851 0)
-					(end 2.286 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "Nichicon PCM1V470MCL1GS_1_1"
 				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
+					(at -3.81 0 0)
+					(length 2.794)
 					(name ""
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
+					(at 3.81 0 180)
+					(length 2.794)
 					(name ""
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -9959,12 +9915,6 @@
 		(uuid "3576b713-2d70-4555-9f49-ca54667226f6")
 	)
 	(junction
-		(at 39.37 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "369cc820-1d65-4db4-935f-f6188d6eedaa")
-	)
-	(junction
 		(at 127 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10103,12 +10053,6 @@
 		(uuid "a196453e-fbff-4642-81b1-538544993fec")
 	)
 	(junction
-		(at 39.37 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "af01e067-42fa-452f-878d-d62ad35fdba7")
-	)
-	(junction
 		(at 45.72 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10157,6 +10101,12 @@
 		(uuid "d517e7e2-8008-42c2-a202-7ee7e9b0649f")
 	)
 	(junction
+		(at 39.37 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d98ca2e5-58cc-4a9c-855a-c7d747b7eef9")
+	)
+	(junction
 		(at 118.11 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10173,6 +10123,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6613496-dced-4119-abd1-c755e9d1095e")
+	)
+	(junction
+		(at 39.37 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "effa67ef-5007-497b-a627-294d3cf00cd8")
 	)
 	(junction
 		(at 27.94 187.96)
@@ -10625,6 +10581,16 @@
 			(type default)
 		)
 		(uuid "230b557f-0679-4386-bfdf-c99fd8a525ab")
+	)
+	(wire
+		(pts
+			(xy 39.37 180.34) (xy 39.37 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "246e0d39-f2db-419e-a53c-c104867a9398")
 	)
 	(wire
 		(pts
@@ -11385,16 +11351,6 @@
 			(type default)
 		)
 		(uuid "60bcbf67-44aa-4c98-b191-78143f03ee37")
-	)
-	(wire
-		(pts
-			(xy 39.37 179.07) (xy 39.37 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60c546cb-2988-4193-bbe4-d9adbcc7277a")
 	)
 	(wire
 		(pts
@@ -18257,17 +18213,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 31.75 205.232 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a5f25bc5-e89c-4d0a-a8b5-02db5b5cff0b")
 		)
@@ -18428,17 +18373,6 @@
 		)
 		(property "Part" "Kyocera 08051C105K4Z2A"
 			(at 173.99 46.228 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 173.99 55.372 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22893,7 +22827,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Nichicon PCM1V470MCL1GS")
-		(at 39.37 182.88 270)
+		(at 39.37 184.15 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22903,7 +22837,7 @@
 		(dnp no)
 		(uuid "f8700559-93ca-4c28-a065-ca0846458921")
 		(property "Reference" "C4"
-			(at 39.878 182.118 90)
+			(at 39.624 181.864 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22925,7 +22859,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Nichicon PCM"
-			(at 32.004 182.88 0)
+			(at 32.004 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22937,7 +22871,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pcm.pdf"
-			(at 25.908 182.88 0)
+			(at 25.908 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22948,7 +22882,7 @@
 			)
 		)
 		(property "Description" "47 µF 35 V Aluminum - Polymer Capacitors Radial, Can - SMD 48mOhm 6000 Hrs @ 125°C"
-			(at 28.194 182.88 0)
+			(at 28.194 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22959,7 +22893,7 @@
 			)
 		)
 		(property "Part" "Nichicon PCM1V470MCL1GS"
-			(at 29.718 182.88 0)
+			(at 29.718 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
