@@ -29950,7 +29950,7 @@
 		(uuid "aecfa2f0-8f54-4bd0-9e78-89c761a340c5")
 		(at 179.9 76.9 -90)
 		(property "Reference" "F1"
-			(at -4.3 0 270)
+			(at -4.3 0 0)
 			(layer "F.SilkS")
 			(uuid "5bc05dba-7984-4591-aece-0e8f0a3d9473")
 			(effects
@@ -29993,10 +29993,42 @@
 				)
 			)
 		)
+		(property "Part" "Bel Fuse 0679L0750-05"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3873a39-e9b8-4197-883d-21b8bbe73205")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Alt-Part" "Bel Fuse 0679L0750-01"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6114455-e055-4536-8dbf-d84832721cda")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*Fuse*")
 		(path "/522b48c7-716d-4536-adae-c970345d50c7")
 		(sheetname "/")
 		(sheetfile "N2K Transceiver.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
