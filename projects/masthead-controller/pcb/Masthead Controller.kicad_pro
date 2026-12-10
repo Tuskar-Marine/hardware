@@ -701,7 +701,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.254,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -725,7 +725,7 @@
       },
       {
         "clearance": 0.2,
-        "name": "Power_3V3",
+        "name": "Power_LV",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
@@ -747,136 +747,112 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(L6-Pad2)"
+        "netclass": "Power_24V",
+        "pattern": "+24V_ISO"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "+24V_LED"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "+24V_N2K"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(NFET1-D)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(NFET2-D)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(PS1-+VIN)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(C21-Pad1)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(F1-Pad1)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(D2-A)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(D2-K)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(EF1-B_GATE)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(EF2-B_GATE)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(EF1-DRV)"
+      },
+      {
+        "netclass": "Power_24V",
+        "pattern": "Net-(EF2-DRV)"
+      },
+      {
+        "netclass": "Power_LV",
+        "pattern": "+3.3V"
+      },
+      {
+        "netclass": "Power_LV",
+        "pattern": "/FST3_OUT"
+      },
+      {
+        "netclass": "Power_LV",
+        "pattern": "/VR1_VCC"
+      },
+      {
+        "netclass": "Power_LV",
+        "pattern": "/VBUS"
+      },
+      {
+        "netclass": "Power_LV",
+        "pattern": "+12V_N2K"
+      },
+      {
+        "netclass": "Power_LV",
+        "pattern": "Net-(D1-K)"
+      },
+      {
+        "netclass": "Signal_Analog",
+        "pattern": "/*_DAC"
+      },
+      {
+        "netclass": "Signal_Analog",
+        "pattern": "/*_VSET"
+      },
+      {
+        "netclass": "Signal_Analog",
+        "pattern": "/EFUSE_LED_IMON"
+      },
+      {
+        "netclass": "Signal_Analog",
+        "pattern": "/EFUSE_N2K_IMON"
+      },
+      {
+        "netclass": "Signal_Analog",
+        "pattern": "Net-(ADC1-AIN2)"
+      },
+      {
+        "netclass": "Signal_Analog",
+        "pattern": "/THERMISTOR"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "/ANCHOR_PRI_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/ANCHOR_SEC_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD9-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/DECK_PRI_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD8-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/DECK_SEC_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD7-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD6-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD5-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/STEAMING_PRI_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD4-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/STEAMING_SEC_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD3-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/TC_PORT_PRI_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD2-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/TC_PORT_SEC_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD12-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/TC_STBD_PRI_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD11-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/TC_STBD_SEC_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD10-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/TC_STERN_PRI_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(LD1-ISENSE)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "/TC_STERN_SEC_JPR"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(L9-Pad2)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(L8-Pad2)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(D10-A)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(D11-A)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(D12-A)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(D13-A)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(D14-A)"
-      },
-      {
-        "netclass": "LED_Switching",
-        "pattern": "Net-(D15-A)"
+        "pattern": "Net-(LD*-ISENSE)"
       },
       {
         "netclass": "LED_Switching",
@@ -904,143 +880,75 @@
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L7-Pad2)"
+        "pattern": "Net-(D10-A)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L1-Pad2)"
+        "pattern": "Net-(D11-A)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L10-Pad2)"
+        "pattern": "Net-(D12-A)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L11-Pad2)"
+        "pattern": "Net-(D13-A)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L12-Pad2)"
+        "pattern": "Net-(D14-A)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L2-Pad2)"
+        "pattern": "Net-(D15-A)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L3-Pad2)"
+        "pattern": "Net-(C43-Pad2)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L4-Pad2)"
+        "pattern": "Net-(C46-Pad2)"
       },
       {
         "netclass": "LED_Switching",
-        "pattern": "Net-(L5-Pad2)"
+        "pattern": "Net-(C49-Pad2)"
       },
       {
-        "netclass": "Power_24V",
-        "pattern": "+24V_ISO"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C52-Pad2)"
       },
       {
-        "netclass": "Power_24V",
-        "pattern": "+24V_LED"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C55-Pad2)"
       },
       {
-        "netclass": "Power_24V",
-        "pattern": "+24V_N2K"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C58-Pad2)"
       },
       {
-        "netclass": "Power_24V",
-        "pattern": "Net-(PS1-+VIN)"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C61-Pad2)"
       },
       {
-        "netclass": "Power_24V",
-        "pattern": "Net-(NFET*)"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C64-Pad2)"
       },
       {
-        "netclass": "Power_24V",
-        "pattern": "Net-(D1-A)"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C67-Pad2)"
       },
       {
-        "netclass": "Power_24V",
-        "pattern": "Net-(D1-K)"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C70-Pad2)"
       },
       {
-        "netclass": "Power_3V3",
-        "pattern": "+12V_N2K"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C73-Pad2)"
       },
       {
-        "netclass": "Power_3V3",
-        "pattern": "Net-(FST3-Pin_2)"
-      },
-      {
-        "netclass": "Power_3V3",
-        "pattern": "+3.3V"
-      },
-      {
-        "netclass": "Power_3V3",
-        "pattern": "Net-(VR1-VCC)"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "Net-(ADC1-AIN*)"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/TC_STERN_SEC_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/TC_STERN_PRI_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/TC_STBD_SEC_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/TC_STBD_PRI_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/TC_PORT_SEC_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/TC_PORT_PRI_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/STEAMING_SEC_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/STEAMING_PRI_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/EFUSE_N2K_IMON"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/EFUSE_LED_IMON"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/DECK_SEC_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/DECK_PRI_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/ANCHOR_SEC_VSET"
-      },
-      {
-        "netclass": "Signal_Analog",
-        "pattern": "/ANCHOR_PRI_VSET"
+        "netclass": "LED_Switching",
+        "pattern": "Net-(C76-Pad2)"
       }
     ]
   },
