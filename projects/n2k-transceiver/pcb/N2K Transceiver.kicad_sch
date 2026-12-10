@@ -3322,7 +3322,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+			(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
 				(at 0 -18.796 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3346,17 +3346,6 @@
 			)
 			(property "Part" "Kyocera 08051C105K4Z2A"
 				(at 0 -11.938 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-				(at 0 -21.082 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -9003,7 +8992,7 @@
 		)
 		(uuid "c6ddc48e-1be6-4b44-94de-28b9ed45a755")
 	)
-	(text "Populate R3 _or_ R4, not both!\nR3: Forced PWM; 2.2 MHz with spread spectrum active at every load, including no load.\n    Noisier, but consistently so; VHF may be quieter.\nR4: Auto mode; below ~1/10 rated load (~60 mA) drops to PFM/DCM, frequency falls \n    toward zero at no load and spread spectrum turns off; VOUT ~1% high unloaded. \n    This board likely lives near that boundary (frequent PWM <-> PFM transitions). \nBench testing required."
+	(text "Populate R3 _or_ R4, not both!\nR3: Forced PWM; 2.2 MHz with spread spectrum active at every load, including no load.\n    Noisier, but consistently so; VHF may be quieter.\nR4: Auto mode; below ~1/10 rated load (~60 mA) drops to PFM/DCM, frequency falls \n    toward zero at no load and spread spectrum turns off; VOUT ~1% high unloaded. \n    This board likely lives near that boundary (frequent PWM <-> PFM transitions). \nBench testing required.\n- Decide the final config and remove the unused option for production"
 		(exclude_from_sim no)
 		(at 187.198 17.526 0)
 		(effects
@@ -16655,17 +16644,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 71.12 247.142 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "037df93c-859d-4f45-8321-9d2bcc5b6b03")
 		)
@@ -18523,17 +18501,6 @@
 		)
 		(property "Part" "Kyocera 08051C105K4Z2A"
 			(at 50.8 109.728 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 50.8 118.872 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24901,17 +24868,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 180.34 59.182 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "f2ce4068-f8dd-4c67-a2e6-3a3aaebb848c")
 		)
@@ -25966,17 +25922,6 @@
 		)
 		(property "Part" "Kyocera 08051C105K4Z2A"
 			(at 57.15 98.298 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 57.15 107.442 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
