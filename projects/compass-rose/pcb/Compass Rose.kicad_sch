@@ -2716,321 +2716,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:DMN6075S"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "DMN6075S"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.diodes.com/assets/Datasheets/DMN6075S.pdf"
-				(at 5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "2.5A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "N-Channel MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DMN6075S_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381) (xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "DMN6075S_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Amphenol L77SDE09SA4CH4F"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7646,6 +7331,319 @@
 						)
 					)
 					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Nexperia BSS138P,215"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at -1.524 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BSS138P,215"
+				(at 0 -14.224 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:Nexperia BSS138P,215"
+				(at 11.43 -98.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf"
+				(at 11.43 -198.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "BSS138P,215 N-Channel MOSFET, 360 mA, 60 V, 3-Pin SOT-23 Nexperia"
+				(at 0 -17.018 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Nexperia BSS138P,215"
+				(at 11.43 -498.73 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "Nexperia BSS138P,215_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -1.018 0.0028)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.905) (xy -1.016 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.286) (xy -0.508 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0.508) (xy -0.508 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.508 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.778) (xy 2.032 -1.778) (xy 2.032 1.778) (xy -0.508 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 0) (xy 0.762 0.381) (xy 0.762 -0.381) (xy -0.254 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.27 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 0.381) (xy 2.413 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0.381) (xy 1.651 -0.254) (xy 2.413 -0.254) (xy 2.032 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Nexperia BSS138P,215_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.381 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -13885,6 +13883,12 @@
 		(uuid "142e314c-7874-4c3a-9eb4-b2b03fa4f47b")
 	)
 	(junction
+		(at 163.83 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17ba2972-1df6-4294-9f6a-370641413b8a")
+	)
+	(junction
 		(at 195.58 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13991,6 +13995,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "25b700a6-1d70-458f-99e4-c417d132b91f")
+	)
+	(junction
+		(at 144.78 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2601e78e-2f5a-4f40-90b1-1a6a20f0d145")
 	)
 	(junction
 		(at 284.48 81.28)
@@ -14389,22 +14399,10 @@
 		(uuid "6c6de855-4424-44ea-8a22-d73e4ca10d70")
 	)
 	(junction
-		(at 125.73 194.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "714ca296-23fd-47fd-b417-3820ece11b3c")
-	)
-	(junction
 		(at 355.6 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72627a29-d979-465f-8d9a-1ec362c24042")
-	)
-	(junction
-		(at 144.78 194.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "729e6916-7dbb-44a0-954a-dd5ee1aaa369")
 	)
 	(junction
 		(at 458.47 189.23)
@@ -14525,6 +14523,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f333ddc-7a26-474e-bb4c-5e9610f2bc51")
+	)
+	(junction
+		(at 125.73 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90bbe152-6a84-4b5c-beb3-449295249748")
 	)
 	(junction
 		(at 153.67 78.74)
@@ -15089,12 +15093,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7870b99-ea95-4041-9fb1-ba8d58fc5d00")
-	)
-	(junction
-		(at 163.83 194.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f8c5d0dd-58ba-4786-a78a-5e802cebb8d9")
 	)
 	(junction
 		(at 36.83 90.17)
@@ -16470,6 +16468,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 187.96) (xy 144.78 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "244cbc43-bd38-4b7b-8cd3-2d40c49c9438")
+	)
+	(wire
+		(pts
 			(xy 152.4 151.13) (xy 160.02 151.13)
 		)
 		(stroke
@@ -17290,16 +17298,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 187.96) (xy 163.83 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b08b7b0-a9cc-4d85-b7ab-699a88c9641e")
-	)
-	(wire
-		(pts
 			(xy 478.79 148.59) (xy 478.79 140.97)
 		)
 		(stroke
@@ -17347,16 +17345,6 @@
 			(type default)
 		)
 		(uuid "3bb194a0-8d82-41ea-8e68-57ae72d0fb41")
-	)
-	(wire
-		(pts
-			(xy 125.73 187.96) (xy 125.73 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bbc2b79-8e76-41d1-bbcd-f23f3c17028f")
 	)
 	(wire
 		(pts
@@ -20240,6 +20228,26 @@
 	)
 	(wire
 		(pts
+			(xy 127 187.96) (xy 125.73 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83a2725b-8d16-4abe-8b9b-d9d5a9b90386")
+	)
+	(wire
+		(pts
+			(xy 144.78 187.96) (xy 144.78 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "842dba2b-6b03-4608-a83a-c741953bc5ba")
+	)
+	(wire
+		(pts
 			(xy 196.85 153.67) (xy 200.66 153.67)
 		)
 		(stroke
@@ -21620,6 +21628,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 187.96) (xy 125.73 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7cec9f5-08ca-46d4-b0a9-70d8a9fe3042")
+	)
+	(wire
+		(pts
 			(xy 238.76 81.28) (xy 236.22 81.28)
 		)
 		(stroke
@@ -22130,6 +22148,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 187.96) (xy 163.83 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b55f346b-f8ae-410e-ac34-5126a8c0f7bb")
+	)
+	(wire
+		(pts
 			(xy 195.58 39.37) (xy 195.58 40.64)
 		)
 		(stroke
@@ -22500,16 +22528,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 187.96) (xy 144.78 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bece493a-c80a-484f-8cec-738911d24609")
-	)
-	(wire
-		(pts
 			(xy 467.36 87.63) (xy 467.36 86.36)
 		)
 		(stroke
@@ -22587,6 +22605,16 @@
 			(type default)
 		)
 		(uuid "c12d7903-06f0-4217-a9da-3ef3645ec981")
+	)
+	(wire
+		(pts
+			(xy 165.1 187.96) (xy 163.83 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1409692-4bb9-421e-a2a2-5ccd3f24c281")
 	)
 	(wire
 		(pts
@@ -30191,8 +30219,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:DMN6075S")
-		(at 130.81 187.96 0)
+		(lib_id "mr-parts:Nexperia BSS138P,215")
+		(at 132.08 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30202,7 +30230,7 @@
 		(dnp no)
 		(uuid "12a45a5d-7574-4b10-abd2-96f7cb1900ee")
 		(property "Reference" "Q2"
-			(at 130.81 182.372 0)
+			(at 132.08 182.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30211,8 +30239,8 @@
 				)
 			)
 		)
-		(property "Value" "DMN6075S"
-			(at 136.652 187.96 90)
+		(property "Value" "BSS138P,215"
+			(at 136.398 187.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30221,21 +30249,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 135.89 189.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN6075SQ.pdf"
-			(at 135.89 191.77 0)
+		(property "Footprint" "mr-stuff:Nexperia BSS138P,215"
+			(at 137.16 189.865 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30243,11 +30258,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left top)
 			)
 		)
-		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
-			(at 130.81 187.96 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf"
+			(at 137.16 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "BSS138P,215 N-Channel MOSFET, 360 mA, 60 V, 3-Pin SOT-23 Nexperia"
+			(at 132.08 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30257,8 +30284,8 @@
 				)
 			)
 		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 130.81 187.96 90)
+		(property "Part" "Nexperia BSS138P,215"
+			(at 132.08 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30266,6 +30293,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
 		(pin "1"
@@ -42486,8 +42514,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:DMN6075S")
-		(at 168.91 187.96 0)
+		(lib_id "mr-parts:Nexperia BSS138P,215")
+		(at 170.18 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42497,7 +42525,7 @@
 		(dnp no)
 		(uuid "79a37e61-c902-4438-8a02-8e90e661bfc0")
 		(property "Reference" "Q6"
-			(at 168.91 182.372 0)
+			(at 170.18 182.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42506,8 +42534,8 @@
 				)
 			)
 		)
-		(property "Value" "DMN6075S"
-			(at 174.752 187.96 90)
+		(property "Value" "BSS138P,215"
+			(at 174.498 187.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42516,21 +42544,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 173.99 189.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN6075SQ.pdf"
-			(at 173.99 191.77 0)
+		(property "Footprint" "mr-stuff:Nexperia BSS138P,215"
+			(at 175.26 189.865 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42538,11 +42553,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left top)
 			)
 		)
-		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
-			(at 168.91 187.96 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf"
+			(at 175.26 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "BSS138P,215 N-Channel MOSFET, 360 mA, 60 V, 3-Pin SOT-23 Nexperia"
+			(at 170.18 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42552,8 +42579,8 @@
 				)
 			)
 		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 168.91 187.96 90)
+		(property "Part" "Nexperia BSS138P,215"
+			(at 170.18 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42561,6 +42588,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
 		(pin "1"
@@ -51967,8 +51995,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:DMN6075S")
-		(at 149.86 187.96 0)
+		(lib_id "mr-parts:Nexperia BSS138P,215")
+		(at 151.13 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51978,7 +52006,7 @@
 		(dnp no)
 		(uuid "d38cc40a-d961-47de-89b6-9eb13f076e0a")
 		(property "Reference" "Q4"
-			(at 149.86 182.372 0)
+			(at 151.13 182.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51987,8 +52015,8 @@
 				)
 			)
 		)
-		(property "Value" "DMN6075S"
-			(at 155.702 187.96 90)
+		(property "Value" "BSS138P,215"
+			(at 155.448 187.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51997,21 +52025,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 154.94 189.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN6075SQ.pdf"
-			(at 154.94 191.77 0)
+		(property "Footprint" "mr-stuff:Nexperia BSS138P,215"
+			(at 156.21 189.865 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52019,11 +52034,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left top)
 			)
 		)
-		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
-			(at 149.86 187.96 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf"
+			(at 156.21 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "BSS138P,215 N-Channel MOSFET, 360 mA, 60 V, 3-Pin SOT-23 Nexperia"
+			(at 151.13 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52033,8 +52060,8 @@
 				)
 			)
 		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 149.86 187.96 90)
+		(property "Part" "Nexperia BSS138P,215"
+			(at 151.13 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52042,6 +52069,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
 		(pin "1"
