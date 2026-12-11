@@ -7160,6 +7160,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Murata GCJ32ER71C226KE01L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "22uF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:Murata GCJ32ER71C"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ32ER71C226KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
+				(at 0 -18.796 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "22 µF ±10% 16V Ceramic Capacitor X7R 1210 (3225 Metric)"
+				(at 0 -14.224 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Murata GCJ32ER71C226KE01L"
+				(at 0 -11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Murata GCJ32ER71C226KE01L_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Murata GCJ32ER71C226KE01L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Newhaven Display NHD-0216K3Z-FS(RGB)-FBW-V3"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -13977,12 +14143,6 @@
 		(uuid "3eb83b97-e3c0-4d19-bd94-b24b6ac9823f")
 	)
 	(junction
-		(at 143.51 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "41db02b4-8e92-4a03-adf0-13e6f21b8b2c")
-	)
-	(junction
 		(at 240.03 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14541,6 +14701,12 @@
 		(uuid "bd747c97-d88c-46d6-918d-5acc7cbfc65a")
 	)
 	(junction
+		(at 140.97 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd90347f-48ca-49bd-a4f8-d51f5e3e96e2")
+	)
+	(junction
 		(at 33.02 262.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14683,12 +14849,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5638f9d-ec9a-4c44-98a2-c2a830eada70")
-	)
-	(junction
-		(at 137.16 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5b845af-5424-46a7-95b5-710bfecc4ec2")
 	)
 	(junction
 		(at 389.89 43.18)
@@ -14899,6 +15059,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2a74dcf-426e-4cd4-a11c-963710c21bb8")
+	)
+	(junction
+		(at 134.62 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2c64847-9d1a-496b-a148-6b78bec2765e")
 	)
 	(junction
 		(at 166.37 27.94)
@@ -17584,7 +17750,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 69.85) (xy 143.51 69.85)
+			(xy 134.62 69.85) (xy 140.97 69.85)
 		)
 		(stroke
 			(width 0)
@@ -18024,6 +18190,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 77.47) (xy 140.97 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fe30bd6-33fc-4473-866c-05b2b5469acd")
+	)
+	(wire
+		(pts
 			(xy 133.35 180.34) (xy 133.35 182.88)
 		)
 		(stroke
@@ -18161,16 +18337,6 @@
 			(type default)
 		)
 		(uuid "5475ecfe-46d2-42ca-af13-e88339c7a41a")
-	)
-	(wire
-		(pts
-			(xy 143.51 69.85) (xy 160.02 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "547734e2-4f14-4419-8cc7-a15493366f97")
 	)
 	(wire
 		(pts
@@ -22104,7 +22270,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 78.74) (xy 137.16 77.47)
+			(xy 134.62 78.74) (xy 134.62 77.47)
 		)
 		(stroke
 			(width 0)
@@ -22544,6 +22710,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 69.85) (xy 160.02 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3af1015-5c4d-4ba8-93a4-8158d9d3c2d7")
+	)
+	(wire
+		(pts
 			(xy 53.34 151.13) (xy 53.34 157.48)
 		)
 		(stroke
@@ -22751,16 +22927,6 @@
 			(type default)
 		)
 		(uuid "c829f406-3be9-4a64-8637-c46ec70c4ffd")
-	)
-	(wire
-		(pts
-			(xy 137.16 77.47) (xy 143.51 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c85d50aa-01f2-401e-9212-1e02d4bcfa3c")
 	)
 	(wire
 		(pts
@@ -32864,8 +33030,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 137.16 73.66 0)
+		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
+		(at 134.62 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32875,7 +33041,7 @@
 		(dnp no)
 		(uuid "2eba5768-0466-47ce-956e-fcc1736c15dc")
 		(property "Reference" "C14"
-			(at 132.842 71.628 0)
+			(at 134.874 71.374 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32885,8 +33051,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
-			(at 131.064 75.946 0)
+		(property "Value" "10uF"
+			(at 134.874 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32896,8 +33062,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:Kyocera AVX 1206"
-			(at 138.1252 77.47 0)
+		(property "Footprint" "mr-stuff:TDK CGA5"
+			(at 135.5852 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32907,8 +33073,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
-			(at 137.16 73.66 0)
+		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
+			(at 134.62 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32918,8 +33084,8 @@
 				)
 			)
 		)
-		(property "Description" "4.7 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 137.16 73.66 0)
+		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+			(at 134.62 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32929,8 +33095,8 @@
 				)
 			)
 		)
-		(property "Part" "Kyocera 12065C475K4Z2A"
-			(at 137.16 73.66 0)
+		(property "Part" "TDK CGA5L1X7R1H106K160AE"
+			(at 134.62 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37526,7 +37692,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Murata GCJ32ER71C226KE01L")
 		(at 166.37 31.75 180)
 		(unit 1)
 		(body_style 1)
@@ -37558,7 +37724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:Murata GCJ31CR71A"
+		(property "Footprint" "mr-stuff:Murata GCJ32ER71C"
 			(at 165.4048 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -37569,7 +37735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-sg/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GCJ31CR71A226KE01%23"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ32ER71C226KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 166.37 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -37580,7 +37746,7 @@
 				)
 			)
 		)
-		(property "Description" "22 µF ±10% 10V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "22 µF ±10% 16V Ceramic Capacitor X7R 1210 (3225 Metric)"
 			(at 166.37 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -37591,8 +37757,8 @@
 				)
 			)
 		)
-		(property "Part" "Murata GCJ31CR71A226KE01L"
-			(at 166.37 31.75 90)
+		(property "Part" "Murata GCJ32ER71C226KE01L"
+			(at 166.37 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49277,7 +49443,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
 		(at 260.35 29.21 180)
 		(unit 1)
 		(body_style 1)
@@ -49298,7 +49464,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "10uF"
 			(at 265.684 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49309,7 +49475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:Murata GCJ31CR71A"
+		(property "Footprint" "mr-stuff:TDK CGA5"
 			(at 259.3848 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -49320,7 +49486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-sg/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GCJ31CR71A226KE01%23"
+		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
 			(at 260.35 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -49331,7 +49497,7 @@
 				)
 			)
 		)
-		(property "Description" "22 µF ±10% 10V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
 			(at 260.35 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -49342,8 +49508,8 @@
 				)
 			)
 		)
-		(property "Part" "Murata GCJ31CR71A226KE01L"
-			(at 260.35 29.21 90)
+		(property "Part" "TDK CGA5L1X7R1H106K160AE"
+			(at 260.35 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53776,7 +53942,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 78.74 0)
+		(at 134.62 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -53786,7 +53952,7 @@
 		(dnp no)
 		(uuid "e8c2142f-1d3a-435d-a138-b5bfcc9829a5")
 		(property "Reference" "#PWR0132"
-			(at 137.16 85.09 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53797,7 +53963,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 82.296 0)
+			(at 134.62 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53807,7 +53973,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 78.74 0)
+			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53818,7 +53984,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 78.74 0)
+			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53829,7 +53995,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 78.74 0)
+			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54756,7 +54922,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 143.51 73.66 180)
+		(at 140.97 73.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54766,29 +54932,29 @@
 		(dnp no)
 		(uuid "edeeb6c4-2451-49c5-99ca-0dc616cfd6a3")
 		(property "Reference" "C15"
-			(at 143.256 71.374 0)
+			(at 141.478 71.628 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 143.256 76.2 0)
+			(at 141.478 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 142.5448 69.85 0)
+			(at 140.0048 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54799,7 +54965,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
-			(at 143.51 73.66 0)
+			(at 140.97 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54810,7 +54976,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 143.51 73.66 0)
+			(at 140.97 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54821,7 +54987,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 143.51 73.66 90)
+			(at 140.97 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
