@@ -17439,6 +17439,261 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:CTS 219-2MSTR"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CTS_219-2MSTR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:CTS 219-2MSTR"
+				(at 0 -14.224 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ctscorp.com/Files/DataSheets/Switches/DIP-Switches/CTS-Switches-DIP-219-Series-Datasheet.pdf"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dip Switch SPST 2 Position Surface Mount Slide (Standard) Actuator 100mA 20VDC"
+				(at -0.254 -9.906 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "CTS 219-2MSTR"
+				(at 0 -12.192 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "dip switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW?DIP?x2*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CTS 219-2MSTR_0_0"
+				(circle
+					(center -2.032 1.27)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -1.27)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 1.397) (xy 2.3622 2.4384)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -1.143) (xy 2.3622 -0.1016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 1.27)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -1.27)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CTS 219-2MSTR_0_1"
+				(rectangle
+					(start -3.81 3.81)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CTS 219-2MSTR_1_1"
+				(pin passive line
+					(at -7.62 1.27 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 1.27 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -1.27 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -1.27 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:CTS_219-2MSTR"
 			(pin_names
 				(offset 0)
@@ -18504,6 +18759,338 @@
 				)
 				(pin passive line
 					(at 3.81 0 180)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Kemet C0805X101J5GACAUTO"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100pF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:Kemet C0805X"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1062_C0G_FT-CAP_SMD"
+				(at 0 -18.796 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 pF ±5% 50V Ceramic Capacitor C0G, NP0 0805 (2012 Metric)"
+				(at 0 -14.224 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Kemet C0805X101J5GACAUTO"
+				(at 0 -11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Kemet C0805X101J5GACAUTO_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Kemet C0805X101J5GACAUTO_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Kemet C0805X103J1GECAUTO"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "0.01uF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:Kemet C0805X"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1062_C0G_FT-CAP_SMD"
+				(at 0 -18.796 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10,000 pF ±5% 100V Ceramic Capacitor C0G, NP0 0805 (2012 Metric)"
+				(at 0 -14.224 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Kemet C0805X103J1GECAUTO"
+				(at 0 -11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Kemet C0805X103J1GECAUTO_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Kemet C0805X103J1GECAUTO_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
 					(length 2.794)
 					(name ""
 						(effects
@@ -22529,6 +23116,157 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Stackpole RMCA0805FT100K-HP"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100kR"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+				(at 0 -9.398 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
+				(at 0 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+				(at 0 -7.112 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Stackpole RMCA0805FT100K-HP"
+				(at 0 -4.826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Stackpole RMCA0805FT100K-HP_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Stackpole RMCA0805FT100K-HP_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Stackpole RMCA0805FT10K0-HP"
 			(pin_numbers
 				(hide yes)
@@ -22813,6 +23551,776 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Stackpole RNCP0805FTD150R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "150R"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:Stackpole RNCP0805"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "150 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Stackpole RNCP0805FTD150R"
+				(at 0 -12.192 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD150R_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD150R_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Stackpole RNCP0805FTD1K00"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1kR"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:Stackpole RNCP0805"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Stackpole RNCP0805FTD1K00"
+				(at 0 -12.192 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD1K00_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD1K00_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Stackpole RNCP0805FTD475R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "475R"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:Stackpole RNCP0805"
+				(at 0 -9.398 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
+				(at 0 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "475 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
+				(at 0 -7.112 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Stackpole RNCP0805FTD475R"
+				(at 0 -4.826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD475R_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD475R_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Stackpole RNCP0805FTD68R1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "68.1R"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:Stackpole RNCP0805"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "68.1 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Stackpole RNCP0805FTD68R1"
+				(at 0 -12.192 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD68R1_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Stackpole RNCP0805FTD68R1_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:TDK CGA5L1X7R1H106K160AE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10uF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:TDK CGA5"
+				(at 0 -13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+				(at 0 -15.494 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "TDK CGA5L1X7R1H106K160AE"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TDK CGA5L1X7R1H106K160AE_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TDK CGA5L1X7R1H106K160AE_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
 					(name ""
 						(effects
 							(font
@@ -23391,6 +24899,381 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:TI TPD2E2U06QDBZRQ1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TVS"
+				(at 0 6.096 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPD2E2U06QDBZRQ1"
+				(at 0.254 -6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:TI TPD2E2U06"
+				(at 0 -16.256 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftpd2e2u06-q1"
+				(at 0 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "12.4V (Typ) Clamp 5.5A (8/20µs) Ipp Tvs Diode Surface Mount SOT-23-3"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "TI TPD2E2U06QDBZRQ1"
+				(at -0.254 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TI TPD2E2U06QDBZRQ1_0_1"
+				(rectangle
+					(start -6.35 5.08)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -2.286 4.318)
+					(end 1.27 -4.318)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 3.81) (xy -2.794 3.048) (xy -1.778 3.048) (xy -2.286 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.286 2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 2.54) (xy -6.35 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 2.032) (xy -2.794 1.27) (xy -1.778 1.27) (xy -2.286 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 3.81) (xy -2.794 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.032) (xy -2.794 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.762 4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -1.27) (xy -1.27 -2.032) (xy -0.254 -2.032) (xy -0.762 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.762 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -2.54) (xy -6.35 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -3.048) (xy -1.27 -3.81) (xy -0.254 -3.81) (xy -0.762 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.762 -4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -4.318) (xy -0.762 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -3.048) (xy -1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.556) (xy 2.286 1.524) (xy 0.254 1.524) (xy 1.27 3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 3.556) (xy 0.254 3.556) (xy 0.254 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TI TPD2E2U06QDBZRQ1_1_1"
+				(pin passive line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "IO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "IO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -41308,8 +43191,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 129.54 194.31 270)
+		(lib_id "mr-parts:Stackpole RMCA0805FT100K-HP")
+		(at 129.54 194.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41319,29 +43202,27 @@
 		(dnp no)
 		(uuid "10d9d599-5d85-4d81-b56d-230d9d0ba341")
 		(property "Reference" "R12"
-			(at 127.508 194.31 90)
+			(at 129.54 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 127 196.596 90)
+		(property "Value" "100kR"
+			(at 129.54 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 129.54 192.532 90)
+			(at 129.54 192.532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41352,7 +43233,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 129.54 194.31 0)
+			(at 129.54 194.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41362,8 +43243,8 @@
 				)
 			)
 		)
-		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 129.54 194.31 0)
+		(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 129.54 194.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41374,7 +43255,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT100K-HP"
-			(at 129.54 194.31 90)
+			(at 129.54 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42340,8 +44221,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 173.99 283.21 90)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD475R")
+		(at 173.99 283.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42351,29 +44232,27 @@
 		(dnp no)
 		(uuid "18cb2b59-3d87-44dd-82c0-a72ecfeb135b")
 		(property "Reference" "R30"
-			(at 176.022 283.21 90)
+			(at 174.244 283.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "475"
-			(at 176.022 281.178 90)
+		(property "Value" "475R"
+			(at 173.99 281.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 173.99 284.988 90)
+			(at 173.99 284.988 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42384,7 +44263,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 173.99 283.21 0)
+			(at 173.99 283.21 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42395,7 +44274,7 @@
 			)
 		)
 		(property "Description" "475 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 173.99 283.21 0)
+			(at 173.99 283.21 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42406,7 +44285,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD475R"
-			(at 173.99 283.21 90)
+			(at 173.99 283.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43264,7 +45143,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
 		(at 182.88 31.75 0)
 		(unit 1)
 		(body_style 1)
@@ -43296,7 +45175,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:Kyocera AVX 1206"
+		(property "Footprint" "mr-stuff:TDK CGA5"
 			(at 183.8452 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -43307,7 +45186,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
 			(at 182.88 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -43318,7 +45197,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1210 (3225 Metric)"
+		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
 			(at 182.88 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -43329,7 +45208,7 @@
 				)
 			)
 		)
-		(property "Part" "Kyocera 12105C106K4Z2A"
+		(property "Part" "TDK CGA5L1X7R1H106K160AE"
 			(at 182.88 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -43447,7 +45326,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 193.04 271.78 0)
 		(unit 1)
 		(body_style 1)
@@ -43490,7 +45369,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 193.04 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -45333,7 +47212,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 82.55 88.9 180)
 		(unit 1)
 		(body_style 1)
@@ -45376,7 +47255,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 82.55 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -46349,7 +48228,7 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:TVS TPD2E2U06QDBZRQ1")
+		(lib_id "mr-parts:TI TPD2E2U06QDBZRQ1")
 		(at 180.34 266.7 0)
 		(unit 1)
 		(body_style 1)
@@ -46442,7 +48321,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 191.77 287.02 180)
 		(unit 1)
 		(body_style 1)
@@ -46485,7 +48364,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 191.77 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -46961,7 +48840,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 133.35 33.02 180)
 		(unit 1)
 		(body_style 1)
@@ -47004,7 +48883,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 133.35 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -47688,7 +49567,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 38.1 111.76 180)
 		(unit 1)
 		(body_style 1)
@@ -47731,7 +49610,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 38.1 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -47780,8 +49659,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 173.99 257.81 90)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD475R")
+		(at 173.99 257.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47791,29 +49670,27 @@
 		(dnp no)
 		(uuid "45e5ea92-504d-4e3b-b25a-3b10a883e07e")
 		(property "Reference" "R26"
-			(at 176.022 257.81 90)
+			(at 174.244 257.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "475"
-			(at 176.022 255.778 90)
+		(property "Value" "475R"
+			(at 173.99 255.778 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 173.99 259.588 90)
+			(at 173.99 259.588 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47824,7 +49701,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 173.99 257.81 0)
+			(at 173.99 257.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47835,7 +49712,7 @@
 			)
 		)
 		(property "Description" "475 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 173.99 257.81 0)
+			(at 173.99 257.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47846,7 +49723,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD475R"
-			(at 173.99 257.81 90)
+			(at 173.99 257.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48302,8 +50179,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 97.79 139.7 180)
+		(lib_id "mr-parts:Stackpole RMCA0805FT4K70-HP")
+		(at 97.79 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -48313,38 +50190,27 @@
 		(dnp no)
 		(uuid "4b11b30b-2bfa-4073-bd9d-a66316c1ca3c")
 		(property "Reference" "R5"
-			(at 97.79 139.7 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3k"
-			(at 95.504 139.446 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RNCF0805"
-			(at 99.568 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCF.pdf"
 			(at 97.79 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7kR"
+			(at 95.504 139.446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 99.568 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48354,19 +50220,30 @@
 				)
 			)
 		)
-		(property "Description" "3.3 kOhms ±0.5% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
-			(at 97.79 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RNCF0805DTE3K30"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
 			(at 97.79 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 97.79 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT4K70-HP"
+			(at 97.79 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48791,8 +50668,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 125.73 200.66 180)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD1K00")
+		(at 125.73 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -48802,29 +50679,27 @@
 		(dnp no)
 		(uuid "4e578c40-5d82-4dbb-b286-87258f109432")
 		(property "Reference" "R11"
-			(at 125.73 198.628 90)
+			(at 125.73 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 128.016 199.39 90)
+		(property "Value" "1kR"
+			(at 128.016 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 127.508 200.66 90)
+			(at 127.508 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48835,7 +50710,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 125.73 200.66 0)
+			(at 125.73 200.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48846,7 +50721,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 125.73 200.66 0)
+			(at 125.73 200.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48857,7 +50732,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD1K00"
-			(at 125.73 200.66 90)
+			(at 125.73 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49196,8 +51071,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 163.83 200.66 180)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD1K00")
+		(at 163.83 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -49207,29 +51082,27 @@
 		(dnp no)
 		(uuid "5049af48-cdaa-4328-956c-d367ceee6882")
 		(property "Reference" "R19"
-			(at 163.83 198.882 90)
+			(at 163.83 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 166.116 199.39 90)
+		(property "Value" "1kR"
+			(at 166.116 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 165.608 200.66 90)
+			(at 165.608 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49240,7 +51113,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 163.83 200.66 0)
+			(at 163.83 200.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49251,7 +51124,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 163.83 200.66 0)
+			(at 163.83 200.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49262,7 +51135,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD1K00"
-			(at 163.83 200.66 90)
+			(at 163.83 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49625,8 +51498,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 173.99 275.59 90)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD475R")
+		(at 173.99 275.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -49636,29 +51509,27 @@
 		(dnp no)
 		(uuid "52b0b9f7-0024-44df-bdaf-c8b5941a44f5")
 		(property "Reference" "R28"
-			(at 176.022 275.59 90)
+			(at 173.99 275.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "475"
-			(at 176.022 277.622 90)
+		(property "Value" "475R"
+			(at 173.99 277.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 173.99 277.368 90)
+			(at 173.99 277.368 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49669,7 +51540,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 173.99 275.59 0)
+			(at 173.99 275.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49680,7 +51551,7 @@
 			)
 		)
 		(property "Description" "475 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 173.99 275.59 0)
+			(at 173.99 275.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49691,7 +51562,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD475R"
-			(at 173.99 275.59 90)
+			(at 173.99 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50001,8 +51872,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 148.59 194.31 270)
+		(lib_id "mr-parts:Stackpole RMCA0805FT100K-HP")
+		(at 148.59 194.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -50012,29 +51883,27 @@
 		(dnp no)
 		(uuid "54c949ab-eeab-4534-9aee-0b0f36641971")
 		(property "Reference" "R16"
-			(at 146.558 194.31 90)
+			(at 148.59 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 146.05 196.596 90)
+		(property "Value" "100kR"
+			(at 148.59 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 148.59 192.532 90)
+			(at 148.59 192.532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50045,7 +51914,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 148.59 194.31 0)
+			(at 148.59 194.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50055,8 +51924,8 @@
 				)
 			)
 		)
-		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 148.59 194.31 0)
+		(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 148.59 194.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50067,7 +51936,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT100K-HP"
-			(at 148.59 194.31 90)
+			(at 148.59 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50170,7 +52039,7 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:CTS_219-2MSTR")
+		(lib_id "mr-parts:CTS 219-2MSTR")
 		(at 220.98 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -50266,7 +52135,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 149.86 82.55 180)
 		(unit 1)
 		(body_style 1)
@@ -50309,7 +52178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 149.86 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -51696,7 +53565,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kemet C0805X101J5GACAUTO")
 		(at 196.85 172.72 180)
 		(unit 1)
 		(body_style 1)
@@ -52531,7 +54400,7 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:TVS TPD2E2U06QDBZRQ1")
+		(lib_id "mr-parts:TI TPD2E2U06QDBZRQ1")
 		(at 180.34 292.1 0)
 		(unit 1)
 		(body_style 1)
@@ -53646,8 +55515,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 144.78 200.66 180)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD1K00")
+		(at 144.78 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -53657,29 +55526,27 @@
 		(dnp no)
 		(uuid "74fb23f1-fc86-4148-89a2-6beac3a35c86")
 		(property "Reference" "R15"
-			(at 144.78 198.882 90)
+			(at 144.78 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 147.066 199.39 90)
+		(property "Value" "1kR"
+			(at 146.812 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 146.558 200.66 90)
+			(at 146.558 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53690,7 +55557,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 144.78 200.66 0)
+			(at 144.78 200.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53701,7 +55568,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 144.78 200.66 0)
+			(at 144.78 200.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53712,7 +55579,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD1K00"
-			(at 144.78 200.66 90)
+			(at 144.78 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53815,7 +55682,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 22.86 90.17 180)
 		(unit 1)
 		(body_style 1)
@@ -53858,7 +55725,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 22.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -54011,8 +55878,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 102.87 237.49 180)
+		(lib_id "mr-parts:Stackpole RMCA0805FT4K70-HP")
+		(at 102.87 237.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54022,38 +55889,27 @@
 		(dnp no)
 		(uuid "78569589-929d-4c86-a634-1b876bb77c49")
 		(property "Reference" "R8"
-			(at 102.87 237.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3k"
-			(at 100.584 237.236 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RNCF0805"
-			(at 104.648 237.49 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCF.pdf"
 			(at 102.87 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7kR"
+			(at 100.584 237.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 104.648 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54063,19 +55919,30 @@
 				)
 			)
 		)
-		(property "Description" "3.3 kOhms ±0.5% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
-			(at 102.87 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RNCF0805DTE3K30"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
 			(at 102.87 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 102.87 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT4K70-HP"
+			(at 102.87 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54678,8 +56545,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 234.95 106.68 270)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD1K00")
+		(at 234.95 106.68 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54689,29 +56556,27 @@
 		(dnp no)
 		(uuid "7c59a7f6-81d3-47c0-a275-c0240ed8883d")
 		(property "Reference" "R1"
-			(at 233.68 106.68 90)
+			(at 235.204 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 233.68 104.394 90)
+		(property "Value" "1kR"
+			(at 234.95 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 234.95 104.902 90)
+			(at 234.95 104.902 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54722,7 +56587,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 234.95 106.68 0)
+			(at 234.95 106.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54733,7 +56598,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 234.95 106.68 0)
+			(at 234.95 106.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54744,7 +56609,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD1K00"
-			(at 234.95 106.68 90)
+			(at 234.95 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55455,7 +57320,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 30.48 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -55498,7 +57363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 30.48 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -55547,7 +57412,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
 		(at 229.87 29.21 180)
 		(unit 1)
 		(body_style 1)
@@ -55590,7 +57455,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
 			(at 229.87 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -55601,7 +57466,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±10% 25V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
 			(at 229.87 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -55612,7 +57477,7 @@
 				)
 			)
 		)
-		(property "Part" "TDK CGA5L1X7R1E106K160DC"
+		(property "Part" "TDK CGA5L1X7R1H106K160AE"
 			(at 229.87 29.21 90)
 			(hide yes)
 			(show_name no)
@@ -57128,7 +58993,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 40.64 177.8 180)
 		(unit 1)
 		(body_style 1)
@@ -57171,7 +59036,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 40.64 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -58363,8 +60228,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 167.64 194.31 270)
+		(lib_id "mr-parts:Stackpole RMCA0805FT100K-HP")
+		(at 167.64 194.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -58374,29 +60239,27 @@
 		(dnp no)
 		(uuid "9f9ea4b2-4613-4f6d-84c1-a85b231d7268")
 		(property "Reference" "R20"
-			(at 165.608 194.31 90)
+			(at 167.64 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 165.1 196.596 90)
+		(property "Value" "100kR"
+			(at 167.64 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 167.64 192.532 90)
+			(at 167.64 192.532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58407,7 +60270,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 167.64 194.31 0)
+			(at 167.64 194.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58417,8 +60280,8 @@
 				)
 			)
 		)
-		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 167.64 194.31 0)
+		(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 167.64 194.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58429,7 +60292,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT100K-HP"
-			(at 167.64 194.31 90)
+			(at 167.64 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58456,7 +60319,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 104.14 287.02 0)
+		(at 104.14 287.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -58466,18 +60329,17 @@
 		(dnp no)
 		(uuid "9ffe8a04-013d-499d-b70f-6fba3208a903")
 		(property "Reference" "R25"
-			(at 104.14 288.798 90)
+			(at 104.14 287.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "10kR"
-			(at 106.426 288.544 0)
+			(at 106.172 287.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -58487,7 +60349,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 102.362 287.02 0)
+			(at 104.14 288.798 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59587,7 +61449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 193.04 261.62 180)
 		(unit 1)
 		(body_style 1)
@@ -59630,7 +61492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 193.04 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -61300,8 +63162,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 140.97 193.04 0)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD68R1")
+		(at 140.97 193.04 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -61311,29 +63173,27 @@
 		(dnp no)
 		(uuid "bc619a28-caa8-4f15-a196-fb80a54e527c")
 		(property "Reference" "R14"
-			(at 140.97 194.818 90)
+			(at 140.97 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "68.1"
-			(at 138.938 195.326 90)
+		(property "Value" "68.1R"
+			(at 138.938 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 139.192 193.04 90)
+			(at 139.192 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61344,7 +63204,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 140.97 193.04 0)
+			(at 140.97 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61355,7 +63215,7 @@
 			)
 		)
 		(property "Description" "68.1 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 140.97 193.04 0)
+			(at 140.97 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61366,7 +63226,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD68R1"
-			(at 140.97 193.04 90)
+			(at 140.97 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61392,8 +63252,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 121.92 193.04 0)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD150R")
+		(at 121.92 193.04 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -61403,29 +63263,27 @@
 		(dnp no)
 		(uuid "bcf5fbae-09cf-438c-80c9-6e7e1fb61a7c")
 		(property "Reference" "R10"
-			(at 121.92 194.818 90)
+			(at 121.92 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "147"
-			(at 119.888 194.818 90)
+		(property "Value" "150R"
+			(at 119.888 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 120.142 193.04 90)
+			(at 120.142 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61436,7 +63294,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 121.92 193.04 0)
+			(at 121.92 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61447,7 +63305,7 @@
 			)
 		)
 		(property "Description" "150 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 121.92 193.04 0)
+			(at 121.92 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61458,7 +63316,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD150R"
-			(at 121.92 193.04 90)
+			(at 121.92 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63579,25 +65437,23 @@
 		(dnp no)
 		(uuid "cd704d32-f0e7-445b-aa20-8a86bf662672")
 		(property "Reference" "R21"
-			(at 185.42 159.258 90)
+			(at 185.42 161.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "200K"
-			(at 183.134 158.75 90)
+			(at 183.134 161.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Yageo AE0805"
@@ -63932,8 +65788,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 97.79 237.49 180)
+		(lib_id "mr-parts:Stackpole RMCA0805FT4K70-HP")
+		(at 97.79 237.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -63943,38 +65799,27 @@
 		(dnp no)
 		(uuid "d0e74c04-4639-410e-b4d8-8ecc2e7c2ad9")
 		(property "Reference" "R7"
-			(at 97.79 237.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3k"
-			(at 95.504 237.236 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RNCF0805"
-			(at 99.568 237.49 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCF.pdf"
 			(at 97.79 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7kR"
+			(at 95.504 237.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 99.568 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63984,19 +65829,30 @@
 				)
 			)
 		)
-		(property "Description" "3.3 kOhms ±0.5% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
-			(at 97.79 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RNCF0805DTE3K30"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
 			(at 97.79 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 97.79 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT4K70-HP"
+			(at 97.79 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65698,7 +67554,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 33.02 90.17 270)
 		(unit 1)
 		(body_style 1)
@@ -65741,7 +67597,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 33.02 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -65790,8 +67646,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 160.02 193.04 0)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD68R1")
+		(at 160.02 193.04 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -65801,29 +67657,27 @@
 		(dnp no)
 		(uuid "e37e0bec-27dd-43db-9e9d-d1cddf4f4bb4")
 		(property "Reference" "R18"
-			(at 160.02 194.818 90)
+			(at 160.02 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "68.1"
-			(at 157.988 195.326 90)
+		(property "Value" "68.1R"
+			(at 157.988 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 158.242 193.04 90)
+			(at 158.242 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65834,7 +67688,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 160.02 193.04 0)
+			(at 160.02 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65845,7 +67699,7 @@
 			)
 		)
 		(property "Description" "68.1 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 160.02 193.04 0)
+			(at 160.02 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65856,7 +67710,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD68R1"
-			(at 160.02 193.04 90)
+			(at 160.02 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66693,8 +68547,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 234.95 111.76 270)
+		(lib_id "mr-parts:Stackpole RNCP0805FTD1K00")
+		(at 234.95 111.76 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -66704,29 +68558,27 @@
 		(dnp no)
 		(uuid "eb7a2a34-3bdb-494c-b9a0-94ddd8a4bc44")
 		(property "Reference" "R2"
-			(at 233.68 111.76 90)
+			(at 234.95 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 233.68 109.474 90)
+		(property "Value" "1kR"
+			(at 234.95 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RNCP0805"
-			(at 234.95 109.982 90)
+			(at 234.95 109.982 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66737,7 +68589,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
-			(at 234.95 111.76 0)
+			(at 234.95 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66748,7 +68600,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film"
-			(at 234.95 111.76 0)
+			(at 234.95 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66759,7 +68611,7 @@
 			)
 		)
 		(property "Part" "Stackpole RNCP0805FTD1K00"
-			(at 234.95 111.76 90)
+			(at 234.95 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67226,7 +69078,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 143.51 73.66 180)
 		(unit 1)
 		(body_style 1)
@@ -67269,7 +69121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -67822,8 +69674,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 102.87 139.7 180)
+		(lib_id "mr-parts:Stackpole RMCA0805FT4K70-HP")
+		(at 102.87 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -67833,38 +69685,27 @@
 		(dnp no)
 		(uuid "f20686fc-0b19-49a6-a446-d60a53723232")
 		(property "Reference" "R6"
-			(at 102.87 139.7 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3k"
-			(at 100.584 139.446 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RNCF0805"
-			(at 104.648 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCF.pdf"
 			(at 102.87 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7kR"
+			(at 100.584 139.446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 104.648 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67874,19 +69715,30 @@
 				)
 			)
 		)
-		(property "Description" "3.3 kOhms ±0.5% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
-			(at 102.87 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RNCF0805DTE3K30"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
 			(at 102.87 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 102.87 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT4K70-HP"
+			(at 102.87 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68120,7 +69972,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 48.26 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -68163,7 +70015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/FlexitermMLCC.pdf"
+		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
 			(at 48.26 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -68535,7 +70387,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "mr-parts:Kemet C0805X103J1GECAUTO")
 		(at 189.23 172.72 0)
 		(mirror x)
 		(unit 1)
@@ -68579,7 +70431,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1091_C0G_ESD"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1062_C0G_FT-CAP_SMD"
 			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -68590,7 +70442,7 @@
 				)
 			)
 		)
-		(property "Description" "0.01 uF ±5% 100V Ceramic Capacitor C0G, NP0 0805 (2012 Metric)"
+		(property "Description" "10,000 pF ±5% 100V Ceramic Capacitor C0G, NP0 0805 (2012 Metric)"
 			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -68601,7 +70453,7 @@
 				)
 			)
 		)
-		(property "Part" "Kemet FA18NP01H103JNU06"
+		(property "Part" "Kemet C0805X103J1GECAUTO"
 			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
