@@ -4358,6 +4358,12 @@
 		(uuid "5125f701-3138-4738-be26-bc676aec3920")
 	)
 	(junction
+		(at 142.24 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "522a7d48-c557-40bc-af11-5187f6d0be36")
+	)
+	(junction
 		(at 35.56 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4368,6 +4374,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5849139a-0b9f-4904-a123-76c827fb38a3")
+	)
+	(junction
+		(at 142.24 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b84d757-1ee0-4ad0-b9d1-4ec90f7f509e")
 	)
 	(junction
 		(at 118.11 104.14)
@@ -4382,22 +4394,10 @@
 		(uuid "6c4ec7e7-e71d-4531-87eb-327724f39474")
 	)
 	(junction
-		(at 142.24 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7987505d-4f55-4ae5-9c8e-e808cfd2e4ba")
-	)
-	(junction
 		(at 129.54 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d0d1a1b-ea1b-441b-96b8-ce8a859deeff")
-	)
-	(junction
-		(at 140.97 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f001647-7a77-4f7e-a3f7-894cba1f73b5")
 	)
 	(junction
 		(at 118.11 121.92)
@@ -4412,10 +4412,16 @@
 		(uuid "a788e636-96bd-46d2-bbf9-d5c554f05c2e")
 	)
 	(junction
+		(at 142.24 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab9c158c-5a04-4e94-95e7-6b64c65fbab3")
+	)
+	(junction
 		(at 142.24 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bf82ba92-8526-4b04-8e41-df6881e6973f")
+		(uuid "b1d3341e-da3c-41b0-b03d-9be8644bd59a")
 	)
 	(junction
 		(at 113.03 63.5)
@@ -4428,12 +4434,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce488972-e159-4b42-95e8-f776f519ee19")
-	)
-	(junction
-		(at 140.97 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e56d3c82-c11a-4bc8-9e5c-04cdf8497204")
 	)
 	(junction
 		(at 152.4 129.54)
@@ -4593,7 +4593,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 129.54) (xy 140.97 129.54)
+			(xy 127 129.54) (xy 142.24 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4730,16 +4730,6 @@
 			(type default)
 		)
 		(uuid "44656cfa-8277-41e6-a8a4-5b630a05bbb3")
-	)
-	(wire
-		(pts
-			(xy 142.24 104.14) (xy 152.4 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "538b15c6-4496-4777-ad41-4402d9f0bcfd")
 	)
 	(wire
 		(pts
@@ -4903,6 +4893,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 138.43) (xy 148.59 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ed49ca2-eab6-4c7e-991f-c9d900a92946")
+	)
+	(wire
+		(pts
 			(xy 82.55 57.15) (xy 82.55 58.42)
 		)
 		(stroke
@@ -4930,16 +4930,6 @@
 			(type default)
 		)
 		(uuid "717c0e62-1caa-41e0-9987-d74755b9e204")
-	)
-	(wire
-		(pts
-			(xy 140.97 129.54) (xy 152.4 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73554af6-0ca5-4a9d-b1f0-8f0f280929a4")
 	)
 	(wire
 		(pts
@@ -5000,16 +4990,6 @@
 			(type default)
 		)
 		(uuid "796edb8b-970a-46fc-b804-19e2f4d51b48")
-	)
-	(wire
-		(pts
-			(xy 140.97 138.43) (xy 148.59 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b8a0faa-b844-4557-8bac-f07e610cdb42")
 	)
 	(wire
 		(pts
@@ -5213,7 +5193,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 137.16) (xy 140.97 138.43)
+			(xy 142.24 137.16) (xy 142.24 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5323,7 +5303,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 138.43) (xy 140.97 138.43)
+			(xy 138.43 138.43) (xy 142.24 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5430,6 +5410,16 @@
 			(type default)
 		)
 		(uuid "c3c01862-5c58-4131-ace3-4304f28d3d92")
+	)
+	(wire
+		(pts
+			(xy 142.24 129.54) (xy 152.4 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d4aab1-ed54-4652-bfe7-0993d7d7c6ac")
 	)
 	(wire
 		(pts
@@ -5670,6 +5660,16 @@
 			(type default)
 		)
 		(uuid "f39c3ac2-40c1-4070-a2f6-1a11316d6fb9")
+	)
+	(wire
+		(pts
+			(xy 142.24 104.14) (xy 152.4 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5f31ff2-0b3f-4593-beaa-d4ec65f114ce")
 	)
 	(wire
 		(pts
@@ -6112,7 +6112,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0173bb22-47ca-497e-8fb3-e127951c978f")
-		(property "Reference" "R1"
+		(property "Reference" "R6"
 			(at 120.65 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6185,7 +6185,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R1")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -6202,7 +6202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02deebb8-5c56-40c2-9374-96c9c753627d")
-		(property "Reference" "R36"
+		(property "Reference" "R1"
 			(at 76.2 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,7 +6275,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R36")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6445,8 +6445,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f04de35-9ba4-4724-b1fa-cf632820cbad")
-		(property "Reference" "R32"
-			(at 123.444 129.54 0)
+		(property "Reference" "R16"
+			(at 123.19 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6518,7 +6518,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R32")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -6612,7 +6612,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ad1d98d-0a73-450d-b96f-b019b44d7e92")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 96.52 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6685,7 +6685,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -6702,8 +6702,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c765dd7-98cb-412b-9d95-28249fadd774")
-		(property "Reference" "R30"
-			(at 123.444 104.14 0)
+		(property "Reference" "R12"
+			(at 123.19 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6775,7 +6775,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R30")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -7023,7 +7023,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "287ad52e-3835-43a5-a5e4-ada761425b51")
-		(property "Reference" "R2"
+		(property "Reference" "R9"
 			(at 137.16 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7096,7 +7096,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R2")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -7113,8 +7113,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2899149b-2e4c-4d9b-b669-9bb070f7f6d7")
-		(property "Reference" "Q4"
-			(at 119.38 51.562 0)
+		(property "Reference" "Q2"
+			(at 116.586 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7192,7 +7192,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "Q4")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -7296,7 +7296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30f159ad-2930-4220-8ca9-1a0c794e302b")
-		(property "Reference" "R25"
+		(property "Reference" "R10"
 			(at 133.35 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7369,7 +7369,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R25")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -7386,7 +7386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "341e3c2b-e0c4-4108-bd12-4ac78778c6f2")
-		(property "Reference" "C30"
+		(property "Reference" "C5"
 			(at 142.494 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7461,7 +7461,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C30")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -7931,7 +7931,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 140.97 133.35 180)
+		(at 142.24 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7940,8 +7940,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e2703b4-e122-4515-b90b-c220ade3ceb9")
-		(property "Reference" "C31"
-			(at 145.288 131.064 0)
+		(property "Reference" "C6"
+			(at 142.494 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7952,7 +7952,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 146.812 135.89 0)
+			(at 142.494 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7963,7 +7963,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 140.0048 129.54 0)
+			(at 143.2052 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7974,7 +7974,7 @@
 			)
 		)
 		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 140.97 133.35 0)
+			(at 142.24 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7985,7 +7985,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 140.97 133.35 0)
+			(at 142.24 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7996,7 +7996,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 140.97 133.35 90)
+			(at 142.24 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8015,7 +8015,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C31")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -8279,8 +8279,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56aa9c88-a953-4a1a-8382-b56d33a8193c")
-		(property "Reference" "Q6"
-			(at 102.87 51.562 0)
+		(property "Reference" "Q1"
+			(at 100.076 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8358,7 +8358,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "Q6")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -8375,7 +8375,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57dd7d9f-da1b-4e98-a80b-d22c397bdde3")
-		(property "Reference" "R5"
+		(property "Reference" "R8"
 			(at 113.03 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8448,7 +8448,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R5")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8772,7 +8772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "769a1236-43de-400d-acee-f7072c8de43f")
-		(property "Reference" "R6"
+		(property "Reference" "R11"
 			(at 129.54 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,7 +8845,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R6")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -9274,7 +9274,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 142.24 107.95 180)
+		(at 142.24 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9283,8 +9283,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e5016c8-11d8-405f-b46b-f6d4b8efe7da")
-		(property "Reference" "C29"
-			(at 146.558 105.664 0)
+		(property "Reference" "C4"
+			(at 142.748 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9295,7 +9295,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 148.082 110.49 0)
+			(at 142.748 110.236 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9306,7 +9306,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 141.2748 104.14 0)
+			(at 143.2052 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,7 +9358,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C29")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -9375,7 +9375,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f509ce3-5fbb-4de2-a1a3-2c37c16f7745")
-		(property "Reference" "C3"
+		(property "Reference" "C1"
 			(at 30.988 28.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9450,7 +9450,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C3")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -9543,7 +9543,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94dba190-4d8b-4654-b1d4-3516c1e91e95")
-		(property "Reference" "C2"
+		(property "Reference" "C3"
 			(at 83.058 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9618,7 +9618,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C2")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -9939,7 +9939,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab3d60d0-3fe1-40e3-a576-26eef000ca16")
-		(property "Reference" "R37"
+		(property "Reference" "R2"
 			(at 76.2 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10012,7 +10012,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R37")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -10029,7 +10029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adebe68d-db59-4071-9cc5-4384664eae39")
-		(property "Reference" "R34"
+		(property "Reference" "R15"
 			(at 163.83 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10102,7 +10102,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R34")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -10426,7 +10426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3b27bf2-38ab-4230-a6f0-9085157595f3")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 65.278 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10501,7 +10501,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -10970,7 +10970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc954c99-0a2b-43ff-b65f-0eeb30c05e9e")
-		(property "Reference" "R26"
+		(property "Reference" "R4"
 			(at 100.33 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11043,7 +11043,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R26")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -11060,7 +11060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cca2b9a3-af73-4322-ab12-832936f39227")
-		(property "Reference" "R33"
+		(property "Reference" "R13"
 			(at 163.83 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11133,7 +11133,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R33")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -11150,7 +11150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cde5d683-d02a-49ea-bf3e-9ea53818334c")
-		(property "Reference" "R35"
+		(property "Reference" "R17"
 			(at 163.83 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11223,7 +11223,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R35")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -11240,8 +11240,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d70be115-2ff0-4906-9b54-56ab0c35851b")
-		(property "Reference" "Q5"
-			(at 135.89 51.562 0)
+		(property "Reference" "Q3"
+			(at 133.096 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11319,7 +11319,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "Q5")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -11654,7 +11654,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e282153c-b21b-4350-af59-b886f962838f")
-		(property "Reference" "R31"
+		(property "Reference" "R14"
 			(at 123.19 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11727,7 +11727,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R31")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -12081,7 +12081,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecf698ce-ea75-4d23-a742-f3b4a6d09b11")
-		(property "Reference" "R24"
+		(property "Reference" "R7"
 			(at 116.84 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12154,7 +12154,7 @@
 		(instances
 			(project "LCD Sub Boards"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R24")
+					(reference "R7")
 					(unit 1)
 				)
 			)

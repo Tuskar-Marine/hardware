@@ -274,7 +274,16 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "isolated_pin_label|393700|1028700|983bb082-2cba-420b-8c89-88a96b11ac6a|00000000-0000-0000-0000-000000000000|/66b9b57f-ad5a-4774-9c04-72011a45113c||",
+        "Not used on this board"
+      ],
+      [
+        "isolated_pin_label|571500|1104900|921878e5-4891-43ff-8f17-d9a7311a7bc1|00000000-0000-0000-0000-000000000000|/66b9b57f-ad5a-4774-9c04-72011a45113c||",
+        "Not used on this board"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -713,7 +722,7 @@
         "uuid": "66b9b57f-ad5a-4774-9c04-72011a45113c"
       }
     ],
-    "used_designators": "BL1,#PWR250,#PWR252-255,#PWR275-276,IDC1",
+    "used_designators": "#FLG1-3,H1-4,HDR2,#PWR250,#PWR252-261,#PWR271,#PWR273,#PWR275-279,C2-3,R1-6,BL1,IDC1",
     "variants": []
   },
   "sheets": [
