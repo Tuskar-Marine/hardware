@@ -6110,14 +6110,13 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "mr-stuff:Vishay RCA e3 0805"
+	(footprint "mr-stuff:Stackpole RMCA0805"
 		(layer "F.Cu")
 		(uuid "6596c611-e7fc-4768-9aa1-5a2423b13298")
 		(at 108.9 111.5 90)
-		(descr "RCA0805_2020")
-		(tags "Resistor")
 		(property "Reference" "R3"
-			(at 2.6 0 270)
+			(at 0 -1.5 90)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "1575bd7e-54e9-4b09-8f3c-f16f42e3680d")
 			(effects
@@ -6127,46 +6126,50 @@
 				)
 			)
 		)
-		(property "Value" "150R"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
+		(property "Value" "100R"
+			(at 0 2.2 90)
+			(unlocked yes)
+			(layer "F.Fab")
 			(uuid "9f20055e-8082-422c-895b-695c6d94f0ed")
 			(effects
 				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20037/rcae3.pdf"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
 			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c08fe10e-11fb-4db4-9ffb-874d3882c872")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" "150 Ohms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+		(property "Description" "100 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
 			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "70f1d366-66d7-4aae-8646-2e1fa9759278")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Part" "Vishay RCA0805150RFKEA"
+		(property "Part" "Stackpole RMCA0805FT100R-HP"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba8a2f04-949f-4e53-b092-2ad0433bf003")
+			(uuid "59338902-ea5e-4709-a9f9-b7d95471a01a")
 			(effects
 				(font
 					(size 1 1)
@@ -6175,7 +6178,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/e88912c5-7c2e-4be8-8be6-2302caf75f8c")
+		(path "/2ebb080e-e676-4e9a-b520-9f844f4d4c9a")
 		(sheetname "/")
 		(sheetfile "LCD Sub Boards.kicad_sch")
 		(units
@@ -6187,18 +6190,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.4 -0.6)
-			(end 0.4 -0.6)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "eeed21a7-b601-4b26-aa6c-2edaeda32622")
-		)
-		(fp_line
-			(start -0.4 0.6)
-			(end 0.4 0.6)
+			(start -0.225 -0.65)
+			(end 0.2 -0.65)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -6207,87 +6200,189 @@
 			(uuid "3aa476c9-df65-4978-af55-e133a0af0dbd")
 		)
 		(fp_line
-			(start 1.725 -1)
-			(end 1.725 1)
+			(start -0.225 0.65)
+			(end 0.2 0.65)
 			(stroke
-				(width 0.05)
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eeed21a7-b601-4b26-aa6c-2edaeda32622")
+		)
+		(fp_line
+			(start 1.7 -0.9779)
+			(end 1.7 0.9779)
+			(stroke
+				(width 0.1524)
 				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "28c2b8f7-77d3-4aad-a981-dc4584da7503")
 		)
 		(fp_line
-			(start -1.725 -1)
-			(end 1.725 -1)
+			(start -1.729 -0.9779)
+			(end 1.7 -0.9779)
 			(stroke
-				(width 0.05)
+				(width 0.1524)
 				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "952d6f5f-f611-490b-8737-4daf33ba6d5a")
 		)
 		(fp_line
-			(start 1.725 1)
-			(end -1.725 1)
+			(start 1.7 0.9779)
+			(end -1.729 0.9779)
 			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "50d82d76-107c-45d5-b464-f392de54910d")
-		)
-		(fp_line
-			(start -1.725 1)
-			(end -1.725 -1)
-			(stroke
-				(width 0.05)
+				(width 0.1524)
 				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "040ed12f-0bdc-4072-9cd8-6545ca15580e")
 		)
 		(fp_line
-			(start 1.025 -0.625)
-			(end 1.025 0.625)
+			(start -1.729 0.9779)
+			(end -1.729 -0.9779)
 			(stroke
-				(width 0.1)
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "50d82d76-107c-45d5-b464-f392de54910d")
+		)
+		(fp_line
+			(start 1.0904 -0.7239)
+			(end 0.3284 -0.7239)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8e1e2218-f71e-4da8-9390-59e4377e2249")
+		)
+		(fp_line
+			(start 1.0904 -0.7239)
+			(end -1.1194 -0.7239)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "33404d21-eda8-4baa-a13e-187d8ea0239f")
+		)
+		(fp_line
+			(start 0.3284 -0.7239)
+			(end 0.3284 0.7239)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3b887228-87ac-4fb2-b78a-6061e624eea8")
+		)
+		(fp_line
+			(start -0.3574 -0.7239)
+			(end -1.1194 -0.7239)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b3c28fd9-50db-46a3-b50a-184087297b74")
+		)
+		(fp_line
+			(start -1.1194 -0.7239)
+			(end -1.1194 0.7239)
+			(stroke
+				(width 0.0254)
 				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "5b1b221f-87b3-4ebd-94e4-d2362de5790b")
 		)
 		(fp_line
-			(start -1.025 -0.625)
-			(end 1.025 -0.625)
+			(start -1.1194 -0.7239)
+			(end -1.1194 0.7239)
 			(stroke
-				(width 0.1)
+				(width 0.0254)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "22bd2ba0-9901-4969-b3ed-280c51557451")
+			(uuid "614fba95-81c9-4945-a9a3-1c28004b96fc")
 		)
 		(fp_line
-			(start 1.025 0.625)
-			(end -1.025 0.625)
+			(start 1.0904 0.7239)
+			(end 1.0904 -0.7239)
 			(stroke
-				(width 0.1)
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ac40ac65-22e8-40d9-8db0-168147d3f278")
+		)
+		(fp_line
+			(start 1.0904 0.7239)
+			(end 1.0904 -0.7239)
+			(stroke
+				(width 0.0254)
 				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "b6ec117e-253a-466e-803a-d9b247f61f46")
 		)
 		(fp_line
-			(start -1.025 0.625)
-			(end -1.025 -0.625)
+			(start 0.3284 0.7239)
+			(end 1.0904 0.7239)
 			(stroke
-				(width 0.1)
+				(width 0.0254)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "ac40ac65-22e8-40d9-8db0-168147d3f278")
+			(uuid "2ad6f677-97d5-4825-a50d-d8bcbe2623a0")
+		)
+		(fp_line
+			(start -0.3574 0.7239)
+			(end -0.3574 -0.7239)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "22bd2ba0-9901-4969-b3ed-280c51557451")
+		)
+		(fp_line
+			(start -1.1194 0.7239)
+			(end 1.0904 0.7239)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "130311ed-62ca-4a4b-83c8-b3f42f37fe0b")
+		)
+		(fp_line
+			(start -1.1194 0.7239)
+			(end -0.3574 0.7239)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "34121039-3e11-44f7-829c-bcc7aef97da8")
+		)
+		(fp_circle
+			(center -0.7892 0)
+			(end -0.7892 0)
+			(stroke
+				(width 0.0254)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "e1e9c2ed-aebe-4b09-b1e9-2b450a4696b3")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.8 90)
+			(at 0 3.7 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "75c5ab56-9dcc-4c30-8c9d-f1761bc17c47")
 			(effects
@@ -6298,31 +6393,61 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -1 0 90)
-			(size 0.95 1.45)
+			(at -0.9162 0 90)
+			(size 1.1176 1.4478)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/LCD_BL_RED_OUT")
 			(pintype "passive")
 			(uuid "8e764b1e-d751-4b25-b326-66c2577b86fa")
 		)
 		(pad "2" smd rect
-			(at 1 0 90)
-			(size 0.95 1.45)
+			(at 0.8872 0 90)
+			(size 1.1176 1.4478)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(Q1-D)")
 			(pintype "passive")
 			(uuid "e37c28ec-7769-4ae6-83db-0ec6a933eedd")
 		)
+		(zone
+			(layer "F.Cu")
+			(uuid "c2361db0-8d2a-4a17-ab4b-540f230473b0")
+			(hatch full 0.508)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.254)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.508)
+				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 108.2269 111.8066) (xy 108.2269 111.2224) (xy 109.5731 111.2224) (xy 109.5731 111.8066)
+				)
+			)
+		)
 		(embedded_fonts no)
-		(model "${MY_3DMODELS}/Vishay RCA e3 0805/RCA0805150RFKEA.stp"
+		(model "${MY_3DMODELS}/Stackpole RMCA0805/738_rmca0805.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1 0.6 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
