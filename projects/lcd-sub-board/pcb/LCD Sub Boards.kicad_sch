@@ -4412,16 +4412,16 @@
 		(uuid "a788e636-96bd-46d2-bbf9-d5c554f05c2e")
 	)
 	(junction
-		(at 142.24 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ab9c158c-5a04-4e94-95e7-6b64c65fbab3")
-	)
-	(junction
 		(at 142.24 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b1d3341e-da3c-41b0-b03d-9be8644bd59a")
+	)
+	(junction
+		(at 142.24 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2a3b6f6-fc69-49b7-93d6-1c7416c7945f")
 	)
 	(junction
 		(at 113.03 63.5)
@@ -5243,6 +5243,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 129.54) (xy 152.4 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a313f8d0-31c1-424a-8dc4-02fc1c2d6073")
+	)
+	(wire
+		(pts
 			(xy 60.96 64.77) (xy 64.77 64.77)
 		)
 		(stroke
@@ -5410,16 +5420,6 @@
 			(type default)
 		)
 		(uuid "c3c01862-5c58-4131-ace3-4304f28d3d92")
-	)
-	(wire
-		(pts
-			(xy 142.24 129.54) (xy 152.4 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3d4aab1-ed54-4652-bfe7-0993d7d7c6ac")
 	)
 	(wire
 		(pts
@@ -6315,7 +6315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
 			(at 149.86 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7931,7 +7931,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 142.24 133.35 0)
+		(at 142.24 133.35 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7941,7 +7941,7 @@
 		(dnp no)
 		(uuid "3e2703b4-e122-4515-b90b-c220ade3ceb9")
 		(property "Reference" "C6"
-			(at 142.494 131.064 0)
+			(at 145.288 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7952,7 +7952,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 142.494 135.636 0)
+			(at 148.082 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7963,7 +7963,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 143.2052 137.16 0)
+			(at 141.2748 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8488,7 +8488,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
 			(at 149.86 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9182,8 +9182,8 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "837eadaa-2e34-455c-a81b-1b3190491087")
 		(property "Reference" "BL1"
@@ -9490,7 +9490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
 			(at 149.86 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -10142,7 +10142,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
 			(at 149.86 22.86 0)
 			(hide yes)
 			(show_name no)
