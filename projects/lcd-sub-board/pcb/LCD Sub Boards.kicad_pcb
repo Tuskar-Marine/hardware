@@ -8632,7 +8632,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b814d07e-aeb9-4421-adb0-a9cd0864dd99")
+			(uuid "bcbe12c2-69f3-47c4-8572-fc3f93fda85c")
 			(effects
 				(font
 					(size 1 1)
@@ -8654,26 +8654,6 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -4.565 16.635)
-			(end -4.565 -16.645)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "867b6d0d-8846-42c7-90e1-3f5e0a1ec8f6")
-		)
-		(fp_line
-			(start 4.555 16.635)
-			(end -4.565 16.635)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0709909d-4adf-490f-b758-ea4f6f734bf2")
-		)
 		(fp_line
 			(start -3.255 15.335)
 			(end -3.255 2.045)
@@ -8774,25 +8754,16 @@
 			(layer "F.SilkS")
 			(uuid "07962893-71b3-4a50-9353-100df1dde8eb")
 		)
-		(fp_line
-			(start -4.565 -16.645)
-			(end 4.555 -16.645)
+		(fp_rect
+			(start -4.6 -22.35)
+			(end 4.6 22.35)
 			(stroke
-				(width 0.12)
+				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.SilkS")
-			(uuid "eab876ea-7e7b-46e9-8269-12532dec1704")
-		)
-		(fp_line
-			(start 4.555 -16.645)
-			(end 4.555 16.635)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "63ad1d40-c84d-427c-8a23-93d196a36f9a")
+			(uuid "b4fe4135-1a81-46b1-b4c4-1b65526c6597")
 		)
 		(fp_rect
 			(start -5.005 -28.355)
@@ -13893,6 +13864,14 @@
 		(uuid "0e5c202f-ec54-4af2-b622-2c6f404102d3")
 	)
 	(segment
+		(start 119.1 105.8)
+		(end 119.1 105.8983)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "19c03e85-fa7f-4e51-a9f6-a52d08eea15b")
+	)
+	(segment
 		(start 103.4 110.5838)
 		(end 101.7838 110.5838)
 		(width 0.254)
@@ -14005,6 +13984,14 @@
 		(uuid "9bf90195-8dae-4d8c-9e75-d3b0dfde009e")
 	)
 	(segment
+		(start 118.2 104.9)
+		(end 119.1 105.8)
+		(width 0.254)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "ab421ca2-1602-4b24-a85b-ff963aeda6e5")
+	)
+	(segment
 		(start 100.1 110.55)
 		(end 101.65 110.55)
 		(width 0.254)
@@ -14053,14 +14040,6 @@
 		(uuid "df23d272-5de4-4654-b956-a5fd8b2e06c7")
 	)
 	(segment
-		(start 119.1 104.4)
-		(end 119.1 105.8983)
-		(width 0.254)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "f61bbce9-beca-4727-9447-cc95e7fba526")
-	)
-	(segment
 		(start 89.0983 89.1)
 		(end 89.9983 88.2)
 		(width 0.254)
@@ -14085,7 +14064,7 @@
 		(uuid "1e7ed8d3-d443-4cde-b6a6-da017c06f603")
 	)
 	(via
-		(at 119.1 104.4)
+		(at 118.2 104.9)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
