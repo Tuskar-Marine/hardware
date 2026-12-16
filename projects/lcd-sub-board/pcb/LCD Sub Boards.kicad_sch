@@ -5192,8 +5192,8 @@
 		)
 	)
 	(rectangle
-		(start 186.055 59.055)
-		(end 258.445 91.44)
+		(start 210.185 18.415)
+		(end 281.94 50.8)
 		(stroke
 			(width 0)
 			(type default)
@@ -5333,7 +5333,7 @@
 	)
 	(text "LCD Switches"
 		(exclude_from_sim no)
-		(at 186.182 58.928 0)
+		(at 210.312 18.288 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5363,6 +5363,17 @@
 			(justify left bottom)
 		)
 		(uuid "c869866e-4c06-4481-838e-1a01ba306f09")
+	)
+	(text "Notes:\n* A reversed ribbon cable must not cause damage. Do not change the\n  header pinout: pin k and pin 21-k are safe to swap.\n* Parent board: 100k pull-up on SPI_CIPO, 100R in series with SPI_COPI\n  and SPI_SCLK at the MCU. Switch pins must always be inputs.\n* I^{2}C pins are for future displays. Do not share the EEPROM's I^{2}C bus.\n* Backlights: high = on, PWM to dim. Switches: low = closed.\n* Connect and disconnect the ribbon with the power off. ESD TVS on board,\n  not parent.\n\nHarness:\n* HDR1: 1 = Page Up (blue), 2 = GND (black), 3 = Page Down (green)\n* HDR2: 1 = Display On (white), 2 = GND (black), 3 = not used\n* Switch common is the centre terminal.\n\nAssembly:\n* Fit the display last. Clip the backlight to it first, insert from\n  the back, and solder all 14 pins on the front.\n* Then solder pins 1, 2, 9 and 10 on the back as well.\n* Hand solder only: above 80C can damage the display.\n* Plastic spacers and washers only, 9 mm diameter or less.\n"
+		(exclude_from_sim no)
+		(at 186.69 58.674 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ea50dc72-52c6-4fa9-9d08-2b3385427d92")
 	)
 	(text "Backlight Switching"
 		(exclude_from_sim no)
@@ -7139,7 +7150,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
-		(at 229.87 73.66 0)
+		(at 254 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7149,7 +7160,7 @@
 		(dnp no)
 		(uuid "00217b35-b927-4a44-87cb-c1b76bf18049")
 		(property "Reference" "PIN4"
-			(at 229.87 72.136 0)
+			(at 254 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7159,7 +7170,7 @@
 			)
 		)
 		(property "Value" "0008550102"
-			(at 229.87 75.692 0)
+			(at 254 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7169,7 +7180,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 92.202 0)
+			(at 254 51.562 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7180,7 +7191,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
-			(at 229.87 84.836 0)
+			(at 254 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7191,7 +7202,7 @@
 			)
 		)
 		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
-			(at 229.87 80.01 0)
+			(at 254 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7202,7 +7213,7 @@
 			)
 		)
 		(property "Part" "Molex 0008550102"
-			(at 229.87 87.376 0)
+			(at 254 46.736 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7213,7 +7224,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
-			(at 229.87 82.55 0)
+			(at 254 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7657,7 +7668,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0022013037")
-		(at 194.31 66.04 0)
+		(at 218.44 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7667,7 +7678,7 @@
 		(dnp no)
 		(uuid "0fe53055-a9b0-4dc1-9d5c-7159cdd2a09f")
 		(property "Reference" "PLG1"
-			(at 194.31 64.262 0)
+			(at 218.44 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7677,7 +7688,7 @@
 			)
 		)
 		(property "Value" "0022013037"
-			(at 194.31 68.58 0)
+			(at 218.44 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7687,7 +7698,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 84.582 0)
+			(at 218.44 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7698,7 +7709,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022013037_sd.pdf"
-			(at 194.31 77.216 0)
+			(at 218.44 36.576 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7709,7 +7720,7 @@
 			)
 		)
 		(property "Description" "3 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
-			(at 194.31 72.39 0)
+			(at 218.44 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7720,7 +7731,7 @@
 			)
 		)
 		(property "Part" "Molex 0022013037"
-			(at 194.31 79.756 0)
+			(at 218.44 39.116 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7731,7 +7742,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022112032"
-			(at 194.31 74.93 0)
+			(at 218.44 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8426,7 +8437,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
-		(at 194.31 80.01 0)
+		(at 218.44 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8436,7 +8447,7 @@
 		(dnp no)
 		(uuid "2a419486-d288-43e0-baab-e01cd2f3a55d")
 		(property "Reference" "PIN2"
-			(at 194.31 78.486 0)
+			(at 218.44 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8446,7 +8457,7 @@
 			)
 		)
 		(property "Value" "0008550102"
-			(at 194.31 82.042 0)
+			(at 218.44 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8456,7 +8467,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 98.552 0)
+			(at 218.44 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8467,7 +8478,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
-			(at 194.31 91.186 0)
+			(at 218.44 50.546 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8478,7 +8489,7 @@
 			)
 		)
 		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
-			(at 194.31 86.36 0)
+			(at 218.44 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8489,7 +8500,7 @@
 			)
 		)
 		(property "Part" "Molex 0008550102"
-			(at 194.31 93.726 0)
+			(at 218.44 53.086 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8500,7 +8511,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
-			(at 194.31 88.9 0)
+			(at 218.44 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8608,7 +8619,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 BL005")
-		(at 210.82 73.66 0)
+		(at 234.95 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8618,7 +8629,7 @@
 		(dnp no)
 		(uuid "2e3ea64a-a996-4103-9e25-28fdf5a84aa9")
 		(property "Reference" "WR3"
-			(at 210.82 72.136 0)
+			(at 234.95 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8628,7 +8639,7 @@
 			)
 		)
 		(property "Value" "AZ221934 BL005"
-			(at 210.82 75.692 0)
+			(at 234.95 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8638,7 +8649,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 92.202 0)
+			(at 234.95 51.562 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8649,7 +8660,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
-			(at 210.82 80.01 0)
+			(at 234.95 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8660,7 +8671,7 @@
 			)
 		)
 		(property "Description" "22 AWG Hook-Up Wire 19/34 Blue 600V 100.0' (30.5m)"
-			(at 210.82 77.724 0)
+			(at 234.95 37.084 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8671,7 +8682,7 @@
 			)
 		)
 		(property "Part" "Alpha Wire AZ221934 BL005"
-			(at 210.82 82.55 0)
+			(at 234.95 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8682,7 +8693,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 210.82 84.582 0)
+			(at 234.95 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10780,7 +10791,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
-		(at 194.31 73.66 0)
+		(at 218.44 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10790,7 +10801,7 @@
 		(dnp no)
 		(uuid "8adb7eba-ff7f-47c4-916d-67129a16ceed")
 		(property "Reference" "PIN1"
-			(at 194.31 72.136 0)
+			(at 218.44 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10800,7 +10811,7 @@
 			)
 		)
 		(property "Value" "0008550102"
-			(at 194.31 75.692 0)
+			(at 218.44 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10810,7 +10821,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 92.202 0)
+			(at 218.44 51.562 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10821,7 +10832,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
-			(at 194.31 84.836 0)
+			(at 218.44 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10832,7 +10843,7 @@
 			)
 		)
 		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
-			(at 194.31 80.01 0)
+			(at 218.44 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10843,7 +10854,7 @@
 			)
 		)
 		(property "Part" "Molex 0008550102"
-			(at 194.31 87.376 0)
+			(at 218.44 46.736 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10854,7 +10865,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
-			(at 194.31 82.55 0)
+			(at 218.44 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11322,7 +11333,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 BK005")
-		(at 247.65 80.01 0)
+		(at 271.78 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11332,7 +11343,7 @@
 		(dnp no)
 		(uuid "9abdbc6d-8319-4b09-ba41-291e78c2fc90")
 		(property "Reference" "WR2"
-			(at 247.65 78.486 0)
+			(at 271.78 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11342,7 +11353,7 @@
 			)
 		)
 		(property "Value" "AZ221934 BK005"
-			(at 247.65 82.042 0)
+			(at 271.78 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11352,7 +11363,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 98.552 0)
+			(at 271.78 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11363,7 +11374,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
-			(at 247.65 86.36 0)
+			(at 271.78 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11374,7 +11385,7 @@
 			)
 		)
 		(property "Description" "22 AWG Hook-Up Wire 19/34 Black 600V 100.0' (30.5m)"
-			(at 247.65 84.074 0)
+			(at 271.78 43.434 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11385,7 +11396,7 @@
 			)
 		)
 		(property "Part" "Alpha Wire AZ221934 BK005"
-			(at 247.65 88.9 0)
+			(at 271.78 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11396,7 +11407,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 247.65 90.932 0)
+			(at 271.78 50.292 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11417,7 +11428,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 WH005")
-		(at 247.65 73.66 0)
+		(at 271.78 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11427,7 +11438,7 @@
 		(dnp no)
 		(uuid "9ad1492b-e7fc-4a96-9928-212c69383fba")
 		(property "Reference" "WR5"
-			(at 247.65 72.136 0)
+			(at 271.78 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11437,7 +11448,7 @@
 			)
 		)
 		(property "Value" "AZ221934 WH005"
-			(at 247.65 75.692 0)
+			(at 271.78 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11447,7 +11458,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 92.202 0)
+			(at 271.78 51.562 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11458,7 +11469,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
-			(at 247.65 80.01 0)
+			(at 271.78 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11469,7 +11480,7 @@
 			)
 		)
 		(property "Description" "22 AWG Hook-Up Wire 19/34 White 600V 100.0' (30.5m)"
-			(at 247.65 77.724 0)
+			(at 271.78 37.084 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11480,7 +11491,7 @@
 			)
 		)
 		(property "Part" "Alpha Wire AZ221934 WH005"
-			(at 247.65 82.55 0)
+			(at 271.78 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11491,7 +11502,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 247.65 84.582 0)
+			(at 271.78 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11652,7 +11663,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
-		(at 229.87 80.01 0)
+		(at 254 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11662,7 +11673,7 @@
 		(dnp no)
 		(uuid "9e3359e9-4d91-4c29-ace1-06a39db5ca1b")
 		(property "Reference" "PIN5"
-			(at 229.87 78.486 0)
+			(at 254 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11672,7 +11683,7 @@
 			)
 		)
 		(property "Value" "0008550102"
-			(at 229.87 82.042 0)
+			(at 254 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11682,7 +11693,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 98.552 0)
+			(at 254 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11693,7 +11704,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
-			(at 229.87 91.186 0)
+			(at 254 50.546 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11704,7 +11715,7 @@
 			)
 		)
 		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
-			(at 229.87 86.36 0)
+			(at 254 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11715,7 +11726,7 @@
 			)
 		)
 		(property "Part" "Molex 0008550102"
-			(at 229.87 93.726 0)
+			(at 254 53.086 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11726,7 +11737,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
-			(at 229.87 88.9 0)
+			(at 254 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11911,7 +11922,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Carling Tech 2M1-SP4-T6-B1-M1QE")
-		(at 210.82 64.77 0)
+		(at 234.95 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11921,7 +11932,7 @@
 		(dnp no)
 		(uuid "a9ce3964-2141-4306-ab7b-e151c308512e")
 		(property "Reference" "SW1"
-			(at 211.074 61.214 0)
+			(at 235.204 20.574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11931,7 +11942,7 @@
 			)
 		)
 		(property "Value" "mom-off-mom"
-			(at 210.82 68.326 0)
+			(at 234.95 27.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11941,7 +11952,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 83.312 0)
+			(at 234.95 42.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11952,7 +11963,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.carlingtech.com/sites/default/files/documents/Carling-MTS-2M-Series.pdf"
-			(at 210.82 72.898 0)
+			(at 234.95 32.258 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11963,7 +11974,7 @@
 			)
 		)
 		(property "Description" "SPDT mom-off-mom IP67 1/4-40 flatted 12.1mm actuator solder lug switch"
-			(at 210.82 70.612 0)
+			(at 234.95 29.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11974,7 +11985,7 @@
 			)
 		)
 		(property "Part" "Carling Tech 2M1-SP4-T6-B1-M1QE"
-			(at 210.82 75.438 0)
+			(at 234.95 34.798 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12085,7 +12096,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 BK005")
-		(at 210.82 80.01 0)
+		(at 234.95 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12095,7 +12106,7 @@
 		(dnp no)
 		(uuid "acba5581-8c0f-4505-8bfe-7055e7eabdd9")
 		(property "Reference" "WR1"
-			(at 210.82 78.486 0)
+			(at 234.95 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12105,7 +12116,7 @@
 			)
 		)
 		(property "Value" "AZ221934 BK005"
-			(at 210.82 82.042 0)
+			(at 234.95 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12115,7 +12126,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 98.552 0)
+			(at 234.95 57.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12126,7 +12137,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
-			(at 210.82 86.36 0)
+			(at 234.95 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12137,7 +12148,7 @@
 			)
 		)
 		(property "Description" "22 AWG Hook-Up Wire 19/34 Black 600V 100.0' (30.5m)"
-			(at 210.82 84.074 0)
+			(at 234.95 43.434 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12148,7 +12159,7 @@
 			)
 		)
 		(property "Part" "Alpha Wire AZ221934 BK005"
-			(at 210.82 88.9 0)
+			(at 234.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12159,7 +12170,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 210.82 90.932 0)
+			(at 234.95 50.292 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12967,7 +12978,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
-		(at 194.31 86.36 0)
+		(at 218.44 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12977,7 +12988,7 @@
 		(dnp no)
 		(uuid "c80a5904-422d-4826-b21f-bcd1785b747c")
 		(property "Reference" "PIN3"
-			(at 194.31 84.836 0)
+			(at 218.44 44.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12987,7 +12998,7 @@
 			)
 		)
 		(property "Value" "0008550102"
-			(at 194.31 88.392 0)
+			(at 218.44 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12997,7 +13008,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 104.902 0)
+			(at 218.44 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13008,7 +13019,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
-			(at 194.31 97.536 0)
+			(at 218.44 56.896 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13019,7 +13030,7 @@
 			)
 		)
 		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
-			(at 194.31 92.71 0)
+			(at 218.44 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13030,7 +13041,7 @@
 			)
 		)
 		(property "Part" "Molex 0008550102"
-			(at 194.31 100.076 0)
+			(at 218.44 59.436 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13041,7 +13052,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
-			(at 194.31 95.25 0)
+			(at 218.44 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13062,7 +13073,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0022013037")
-		(at 229.87 66.04 0)
+		(at 254 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13072,7 +13083,7 @@
 		(dnp no)
 		(uuid "c97086c4-f5c4-43e5-b7ed-e5f51454f3d6")
 		(property "Reference" "PLG2"
-			(at 229.87 64.262 0)
+			(at 254 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13082,7 +13093,7 @@
 			)
 		)
 		(property "Value" "0022013037"
-			(at 229.87 68.58 0)
+			(at 254 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13092,7 +13103,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 84.582 0)
+			(at 254 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13103,7 +13114,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022013037_sd.pdf"
-			(at 229.87 77.216 0)
+			(at 254 36.576 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13114,7 +13125,7 @@
 			)
 		)
 		(property "Description" "3 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
-			(at 229.87 72.39 0)
+			(at 254 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13125,7 +13136,7 @@
 			)
 		)
 		(property "Part" "Molex 0022013037"
-			(at 229.87 79.756 0)
+			(at 254 39.116 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13136,7 +13147,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022112032"
-			(at 229.87 74.93 0)
+			(at 254 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13491,7 +13502,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 GR005")
-		(at 210.82 86.36 0)
+		(at 234.95 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13501,7 +13512,7 @@
 		(dnp no)
 		(uuid "cd55cb20-6f07-4f19-a94b-9c149055dbc2")
 		(property "Reference" "WR4"
-			(at 211.074 84.836 0)
+			(at 235.204 44.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13511,7 +13522,7 @@
 			)
 		)
 		(property "Value" "AZ221934 GR005"
-			(at 210.82 88.392 0)
+			(at 234.95 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13521,7 +13532,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 104.902 0)
+			(at 234.95 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13532,7 +13543,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
-			(at 210.82 92.71 0)
+			(at 234.95 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13543,7 +13554,7 @@
 			)
 		)
 		(property "Description" "22 AWG Hook-Up Wire 19/34 Blue 600V 100.0' (30.5m)"
-			(at 210.82 90.424 0)
+			(at 234.95 49.784 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13554,7 +13565,7 @@
 			)
 		)
 		(property "Part" "Alpha Wire AZ221934 GR005"
-			(at 210.82 95.25 0)
+			(at 234.95 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13565,7 +13576,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 210.82 97.282 0)
+			(at 234.95 56.642 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14623,7 +14634,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Carling Tech 2M1-SP1-T6-B1-M1QE")
-		(at 247.65 64.77 0)
+		(at 271.78 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14633,7 +14644,7 @@
 		(dnp no)
 		(uuid "f3d62440-7158-457e-a8fb-8507b9775939")
 		(property "Reference" "SW2"
-			(at 247.65 61.468 0)
+			(at 271.78 20.828 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14643,7 +14654,7 @@
 			)
 		)
 		(property "Value" "on-on"
-			(at 247.65 68.326 0)
+			(at 271.78 27.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14653,7 +14664,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 83.312 0)
+			(at 271.78 42.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14664,7 +14675,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.carlingtech.com/sites/default/files/documents/Carling-MTS-2M-Series.pdf"
-			(at 247.65 72.136 0)
+			(at 271.78 31.496 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14675,7 +14686,7 @@
 			)
 		)
 		(property "Description" "SPDT on-on IP67 1/4-40 flatted 12.1mm actuator solder lug switch"
-			(at 247.65 69.85 0)
+			(at 271.78 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14686,7 +14697,7 @@
 			)
 		)
 		(property "Part" "Carling Tech 2M1-SP1-T6-B1-M1QE"
-			(at 247.65 74.676 0)
+			(at 271.78 34.036 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
