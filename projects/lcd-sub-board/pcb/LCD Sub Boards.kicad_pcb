@@ -4552,7 +4552,7 @@
 	(footprint "mr-stuff:Mermaid Silkscreen - 10mm"
 		(layer "F.Cu")
 		(uuid "657057cc-c0e8-4327-a21c-22246c9353db")
-		(at 96.8 93.9)
+		(at 97.994377 93.916477)
 		(property "Reference" "REF**"
 			(at 0 -0.5 0)
 			(unlocked yes)
@@ -13740,6 +13740,17 @@
 		(at 74.5 105.7 0)
 		(layer "F.SilkS")
 		(uuid "dc4687cb-7ad4-4cba-a63c-fd8286115405")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Temp: -20°C ~ 70°C"
+		(at 100 86.5 0)
+		(layer "F.SilkS")
+		(uuid "0c0393bb-3870-4d51-afa5-7115ec197331")
 		(effects
 			(font
 				(size 1 1)
