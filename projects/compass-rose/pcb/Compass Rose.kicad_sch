@@ -11,6 +11,187 @@
 		(company "Tuskar Marine")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
 				(offset 1.016)
@@ -8498,231 +8679,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Same Sky TS03-66-50-BK-160-LCR-D-67"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TS03-66-50-BK-160-LCR-D-67"
-				(at 0 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Same Sky TS03-66"
-				(at 0 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-				(at 0 -5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-				(at 0 -7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-				(at 0 -9.906 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SW*MEC*5G*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Same Sky TS03-66-50-BK-160-LCR-D-67_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "Same Sky TS03-66-50-BK-160-LCR-D-67_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(hide yes)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Stackpole RMCA0805FT100K-HP"
 			(pin_numbers
 				(hide yes)
@@ -13147,7 +13103,7 @@
 	)
 	(rectangle
 		(start 120.65 188.595)
-		(end 171.45 232.41)
+		(end 171.45 234.315)
 		(stroke
 			(width 0)
 			(type default)
@@ -13603,7 +13559,7 @@
 		(uuid "0f901691-6e53-4fbf-88a5-352dc1367ebb")
 	)
 	(junction
-		(at 143.51 224.79)
+		(at 143.51 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "109ca699-46bc-4311-9726-eb3ed5ee2f6f")
@@ -14041,7 +13997,7 @@
 		(uuid "5e953e2f-75d5-4549-85de-eb6eec8c9460")
 	)
 	(junction
-		(at 148.59 207.01)
+		(at 148.59 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f874286-5c7c-433d-9a1a-1b4d7116ec04")
@@ -14257,12 +14213,6 @@
 		(uuid "a8c48403-1d19-4a3e-9b95-18e9cde37936")
 	)
 	(junction
-		(at 158.75 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9b87a59-9689-4c17-b187-5422bd30498b")
-	)
-	(junction
 		(at 34.29 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14303,6 +14253,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b03504df-e6cb-4ef0-a5cb-777789866df6")
+	)
+	(junction
+		(at 158.75 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b12b405c-678a-4eb1-8319-910159d48c13")
 	)
 	(junction
 		(at 292.1 191.77)
@@ -14605,7 +14561,7 @@
 		(uuid "e88c24e8-c115-4c1d-92e7-5cd50e10f0b2")
 	)
 	(junction
-		(at 158.75 214.63)
+		(at 158.75 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eab426c3-cbba-4664-bba8-43ec5a6599e3")
@@ -14955,16 +14911,6 @@
 			(type default)
 		)
 		(uuid "060c5f84-fdb2-49af-89ce-164935c304ac")
-	)
-	(wire
-		(pts
-			(xy 148.59 207.01) (xy 153.67 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06536926-704a-4931-bc50-4c151f11542b")
 	)
 	(wire
 		(pts
@@ -16448,16 +16394,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 210.82) (xy 166.37 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "324c2a1c-8575-4d70-87df-ebf8c8b1c4a7")
-	)
-	(wire
-		(pts
 			(xy 316.23 93.98) (xy 316.23 92.71)
 		)
 		(stroke
@@ -16628,7 +16564,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 224.79) (xy 143.51 226.06)
+			(xy 143.51 226.06) (xy 143.51 227.33)
 		)
 		(stroke
 			(width 0)
@@ -16938,7 +16874,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 209.55) (xy 143.51 196.85)
+			(xy 143.51 210.82) (xy 143.51 196.85)
 		)
 		(stroke
 			(width 0)
@@ -17468,7 +17404,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 217.17) (xy 143.51 224.79)
+			(xy 143.51 218.44) (xy 143.51 226.06)
 		)
 		(stroke
 			(width 0)
@@ -18078,7 +18014,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 201.93) (xy 168.91 214.63)
+			(xy 168.91 196.85) (xy 168.91 215.9)
 		)
 		(stroke
 			(width 0)
@@ -18118,7 +18054,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 223.52) (xy 158.75 224.79)
+			(xy 158.75 224.79) (xy 158.75 226.06)
 		)
 		(stroke
 			(width 0)
@@ -18355,6 +18291,16 @@
 			(type default)
 		)
 		(uuid "656feb62-7c28-4337-99c0-b12f6a61e901")
+	)
+	(wire
+		(pts
+			(xy 160.02 196.85) (xy 168.91 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6592f6c5-12b1-4253-82d2-6f2c6ada04a1")
 	)
 	(wire
 		(pts
@@ -18618,7 +18564,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 207.01) (xy 148.59 207.01)
+			(xy 130.81 208.28) (xy 148.59 208.28)
 		)
 		(stroke
 			(width 0)
@@ -19018,7 +18964,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 196.85) (xy 153.67 196.85)
+			(xy 148.59 196.85) (xy 157.48 196.85)
 		)
 		(stroke
 			(width 0)
@@ -19035,6 +18981,16 @@
 			(type default)
 		)
 		(uuid "75873ded-af63-48f7-a098-bac71bd0758a")
+	)
+	(wire
+		(pts
+			(xy 160.02 208.28) (xy 165.1 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "762663c6-46f7-42a8-9a46-b81702aab153")
 	)
 	(wire
 		(pts
@@ -19758,7 +19714,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 214.63) (xy 158.75 214.63)
+			(xy 168.91 215.9) (xy 158.75 215.9)
 		)
 		(stroke
 			(width 0)
@@ -19768,7 +19724,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 214.63) (xy 158.75 215.9)
+			(xy 158.75 215.9) (xy 158.75 217.17)
 		)
 		(stroke
 			(width 0)
@@ -19968,7 +19924,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 209.55) (xy 143.51 209.55)
+			(xy 130.81 210.82) (xy 143.51 210.82)
 		)
 		(stroke
 			(width 0)
@@ -20038,23 +19994,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 212.09) (xy 130.81 212.09)
+			(xy 133.35 213.36) (xy 130.81 213.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "94f1e5a5-35d5-4437-bc7e-8b719605d463")
-	)
-	(wire
-		(pts
-			(xy 154.94 201.93) (xy 153.67 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9505f67a-6c4d-4390-ad85-265dd956b13b")
 	)
 	(wire
 		(pts
@@ -20538,7 +20484,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 196.85) (xy 148.59 198.12)
+			(xy 148.59 196.85) (xy 148.59 199.39)
 		)
 		(stroke
 			(width 0)
@@ -21268,16 +21214,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 210.82) (xy 153.67 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2b5c370-8d52-4f75-9004-a8be1d06fa8e")
-	)
-	(wire
-		(pts
 			(xy 102.87 246.38) (xy 106.68 246.38)
 		)
 		(stroke
@@ -21518,16 +21454,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 207.01) (xy 153.67 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb9f5758-25a6-4bae-afe6-edc344050f6c")
-	)
-	(wire
-		(pts
 			(xy 468.63 209.55) (xy 474.98 209.55)
 		)
 		(stroke
@@ -21708,7 +21634,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 224.79) (xy 158.75 224.79)
+			(xy 143.51 226.06) (xy 158.75 226.06)
 		)
 		(stroke
 			(width 0)
@@ -21945,16 +21871,6 @@
 			(type default)
 		)
 		(uuid "c6bb17d5-f54b-41cb-91d2-578905fc5dfd")
-	)
-	(wire
-		(pts
-			(xy 153.67 201.93) (xy 153.67 196.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c70cf8e0-672d-4188-9976-0e84e18e264d")
 	)
 	(wire
 		(pts
@@ -23028,7 +22944,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 217.17) (xy 143.51 217.17)
+			(xy 130.81 218.44) (xy 143.51 218.44)
 		)
 		(stroke
 			(width 0)
@@ -23148,16 +23064,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 210.82) (xy 166.37 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8882b6e-ae02-4a45-8443-d8e1787377b1")
-	)
-	(wire
-		(pts
 			(xy 325.12 72.39) (xy 318.77 72.39)
 		)
 		(stroke
@@ -23185,6 +23091,16 @@
 			(type default)
 		)
 		(uuid "e8ddb975-6e70-4c58-8c4d-f23ffb9ce959")
+	)
+	(wire
+		(pts
+			(xy 165.1 208.28) (xy 165.1 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9274b8a-8a03-4aa8-a195-4f965e3e6176")
 	)
 	(wire
 		(pts
@@ -23458,7 +23374,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 214.63) (xy 158.75 214.63)
+			(xy 130.81 215.9) (xy 158.75 215.9)
 		)
 		(stroke
 			(width 0)
@@ -23498,7 +23414,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 224.79) (xy 158.75 224.79)
+			(xy 165.1 226.06) (xy 158.75 226.06)
 		)
 		(stroke
 			(width 0)
@@ -23668,7 +23584,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 205.74) (xy 148.59 207.01)
+			(xy 148.59 207.01) (xy 148.59 208.28)
 		)
 		(stroke
 			(width 0)
@@ -23725,6 +23641,16 @@
 			(type default)
 		)
 		(uuid "f7e11faf-dfb8-4a5e-b56f-b36bfa88c647")
+	)
+	(wire
+		(pts
+			(xy 148.59 208.28) (xy 157.48 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7ec1455-a330-4d9e-93c5-4b334a7323f9")
 	)
 	(wire
 		(pts
@@ -23935,16 +23861,6 @@
 			(type default)
 		)
 		(uuid "fd92a441-9c64-4b64-9dcf-a2978803a30e")
-	)
-	(wire
-		(pts
-			(xy 165.1 201.93) (xy 168.91 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe00d94a-7634-4cb5-814e-1730d4990923")
 	)
 	(wire
 		(pts
@@ -26527,7 +26443,7 @@
 		(uuid "e04ddcbb-ff06-46e8-a7dd-fe9e88caaa2e")
 	)
 	(label "DEBUG_SWCLK"
-		(at 133.35 214.63 0)
+		(at 133.35 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26757,7 +26673,7 @@
 		(uuid "f7721e7f-a1a7-4add-b567-09cf607fb351")
 	)
 	(label "DEBUG_SWDIO"
-		(at 133.35 212.09 0)
+		(at 133.35 213.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26857,7 +26773,7 @@
 		(uuid "fe292919-2168-46e5-aa0c-d48dcb11ba64")
 	)
 	(label "NRST"
-		(at 133.35 207.01 0)
+		(at 133.35 208.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28022,102 +27938,6 @@
 			(project "Compass Rose"
 				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
 					(reference "LED6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Same Sky TS03-66-50-BK-160-LCR-D-67")
-		(at 160.02 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0ab4063f-3168-4307-95e1-892ae11a5a62")
-		(property "Reference" "SW2"
-			(at 160.02 206.756 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Reset"
-			(at 160.02 212.852 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Same Sky TS03-66"
-			(at 160.02 222.504 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-			(at 160.02 216.154 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-			(at 160.02 218.694 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-			(at 160.02 220.726 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "a60cece5-5d9e-4236-a99c-8aa731ee1f4d")
-		)
-		(pin "4"
-			(uuid "ea7655f2-d870-4cfd-8259-1beb09a6cb80")
-		)
-		(pin "1"
-			(uuid "fb1e3980-e277-49a7-b58f-c70801748892")
-		)
-		(pin "2"
-			(uuid "b3e89aa8-792a-48a2-85e0-3061c1b97dcd")
-		)
-		(instances
-			(project "Compass Rose"
-				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
-					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -32449,7 +32269,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 143.51 226.06 0)
+		(at 143.51 227.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32459,7 +32279,7 @@
 		(dnp no)
 		(uuid "32324bf8-ff6f-46d2-a7dd-48d23f1b4912")
 		(property "Reference" "#PWR024"
-			(at 143.51 232.41 0)
+			(at 143.51 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32470,7 +32290,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 143.51 229.87 0)
+			(at 143.51 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32480,7 +32300,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 226.06 0)
+			(at 143.51 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32491,7 +32311,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 226.06 0)
+			(at 143.51 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32502,7 +32322,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 143.51 226.06 0)
+			(at 143.51 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36286,102 +36106,6 @@
 			(project "Compass Rose"
 				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
 					(reference "LED83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Same Sky TS03-66-50-BK-160-LCR-D-67")
-		(at 160.02 201.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4e3a08d8-9a4d-44b8-bcad-c569255a921b")
-		(property "Reference" "SW1"
-			(at 160.02 197.866 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Boot"
-			(at 160.02 203.962 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Same Sky TS03-66"
-			(at 160.02 213.614 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-			(at 160.02 207.264 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-			(at 160.02 209.804 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-			(at 160.02 211.836 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "8d3296f4-5760-4cdd-8adc-f166b6848d2b")
-		)
-		(pin "4"
-			(uuid "d170d722-2029-43d2-ab2e-1ebfaf54161b")
-		)
-		(pin "1"
-			(uuid "5c24c865-84ff-4c48-822f-329e591af1e4")
-		)
-		(pin "2"
-			(uuid "1c224aab-04f4-48d8-b973-8403736b4d20")
-		)
-		(instances
-			(project "Compass Rose"
-				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -44249,7 +43973,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x05_Pin")
-		(at 125.73 212.09 0)
+		(at 125.73 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -44259,7 +43983,7 @@
 		(dnp yes)
 		(uuid "9e83422d-8bf3-4bce-9135-dd9179f0997c")
 		(property "Reference" "J1"
-			(at 126.746 203.2 0)
+			(at 126.746 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44269,7 +43993,7 @@
 			)
 		)
 		(property "Value" "Program Header"
-			(at 123.952 212.344 90)
+			(at 123.952 213.614 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44279,7 +44003,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Horizontal"
-			(at 125.73 212.09 0)
+			(at 125.73 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44290,7 +44014,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 212.09 0)
+			(at 125.73 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44301,7 +44025,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 125.73 212.09 0)
+			(at 125.73 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44312,7 +44036,7 @@
 			)
 		)
 		(property "Part" "Amphenol 68001-416HLF"
-			(at 125.73 212.09 0)
+			(at 125.73 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44502,7 +44226,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 158.75 219.71 90)
+		(at 158.75 220.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -44512,7 +44236,7 @@
 		(dnp no)
 		(uuid "9ffe8a04-013d-499d-b70f-6fba3208a903")
 		(property "Reference" "R12"
-			(at 158.75 219.71 0)
+			(at 158.75 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44522,7 +44246,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 160.782 219.71 0)
+			(at 160.782 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44532,7 +44256,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 158.75 221.488 0)
+			(at 158.75 222.758 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44543,7 +44267,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 158.75 219.71 0)
+			(at 158.75 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44554,7 +44278,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 158.75 219.71 0)
+			(at 158.75 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44565,7 +44289,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 158.75 219.71 0)
+			(at 158.75 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44950,6 +44674,87 @@
 			(project "Compass Rose"
 				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
 					(reference "LED25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 160.02 191.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5209056-dd0a-45c6-8310-9a3834e0d594")
+		(property "Reference" "SW1"
+			(at 156.718 190.246 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Boot"
+			(at 156.464 198.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 160.02 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 160.02 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f2e9744d-d1a5-4ec0-b430-2180f54cd62a")
+		)
+		(pin "1"
+			(uuid "ac6d98e1-b453-45f8-bdd1-09b9c4adffcd")
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -51004,6 +50809,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 160.02 203.2 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc115b4b-cf27-4fd1-8178-7aae54935ac7")
+		(property "Reference" "SW2"
+			(at 156.718 201.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Reset"
+			(at 156.718 209.804 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 160.02 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 160.02 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "705fedc0-df2d-41b4-b751-1fc99128f70e")
+		)
+		(pin "1"
+			(uuid "32a5b7e1-a1e4-4b72-8923-a5b353f2c433")
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 106.68 251.46 180)
 		(unit 1)
@@ -52545,7 +52431,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 148.59 201.93 270)
+		(at 148.59 203.2 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -52555,7 +52441,7 @@
 		(dnp no)
 		(uuid "ed5c603e-9614-4449-8643-ac97513f290a")
 		(property "Reference" "R11"
-			(at 148.59 201.93 0)
+			(at 148.59 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52565,7 +52451,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 146.558 201.93 0)
+			(at 146.558 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52575,7 +52461,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 148.59 200.152 0)
+			(at 148.59 201.422 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52586,7 +52472,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 148.59 201.93 0)
+			(at 148.59 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52597,7 +52483,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 148.59 201.93 0)
+			(at 148.59 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52608,7 +52494,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 148.59 201.93 0)
+			(at 148.59 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
