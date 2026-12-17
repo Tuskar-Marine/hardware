@@ -277,7 +277,16 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "isolated_pin_label|1447800|1549400|45ef00df-c4a0-4b7f-a585-dac6cc71b3c9|00000000-0000-0000-0000-000000000000|/e4671408-3e04-42c4-aa2c-7576ad4f645e||",
+        "Not used, but left to document the pin"
+      ],
+      [
+        "isolated_pin_label|1625600|1625600|d013dd65-8e83-4a4d-a2c4-a980904244e7|00000000-0000-0000-0000-000000000000|/e4671408-3e04-42c4-aa2c-7576ad4f645e||",
+        "Not used, but left to document the pin"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -869,7 +878,7 @@
         "uuid": "e4671408-3e04-42c4-aa2c-7576ad4f645e"
       }
     ],
-    "used_designators": "R36,#FLG13-14,E3,C37-38,#PWR16,#PWR68,#PWR70-71,#PWR74-83,DI1-2",
+    "used_designators": "J2,R1,R6,R9-10,R15-20,R39,TP3-5,OI1-2,ICT1,F1,E1-2,#PWR2-6,#PWR25,#PWR27-31,#PWR36-37,#PWR72-73,#PWR76,#PWR84,#PWR184-185,#PWR250,#PWR254-258,#PWR276-277,SW2,C1-3,C18,#FLG10-12,#FLG14-15,BW1,IDC1",
     "variants": []
   },
   "sheets": [
