@@ -13164,7 +13164,7 @@
 	)
 	(rectangle
 		(start 120.65 15.875)
-		(end 165.735 47.625)
+		(end 165.735 53.34)
 		(stroke
 			(width 0)
 			(type default)
@@ -13228,14 +13228,14 @@
 		)
 		(uuid "27974c2b-2144-419f-b18e-28bdaa128152")
 	)
-	(text "Pin 4 tied to GND for thermal dissipation"
+	(text "Pin 4 tied to GND for thermal dissipation.\n250mm^2 GND_SHIP copper on both sides, \njoined with ordinary vias beside the tab."
 		(exclude_from_sim no)
-		(at 121.158 46.482 0)
+		(at 122.428 46.736 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left top)
 		)
 		(uuid "2f5d0945-61cc-40bc-9d97-587109eed34d")
 	)
@@ -13444,17 +13444,6 @@
 			(justify left top)
 		)
 		(uuid "edf630dc-8b24-4447-8e48-e4bc704b0ef5")
-	)
-	(text "250mm^2 thermal area, both sides,\nconnected with 1mm solder filled vias."
-		(exclude_from_sim no)
-		(at 120.904 48.768 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "ffcbee56-bc73-4e7f-809c-61f1fe240698")
 	)
 	(junction
 		(at 33.02 219.71)
@@ -13781,12 +13770,6 @@
 		(uuid "43891dbd-2ee5-4c13-9961-cb02d9b23fbd")
 	)
 	(junction
-		(at 125.73 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "448646bc-8f94-4901-a0ca-501ef0b9aeca")
-	)
-	(junction
 		(at 468.63 209.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14069,6 +14052,12 @@
 		(uuid "7fc531c1-d27d-4ba3-b3e8-37c60a321333")
 	)
 	(junction
+		(at 127 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80bd7c1b-04a5-4e20-a44d-4a5272ec3578")
+	)
+	(junction
 		(at 335.28 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14121,12 +14110,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "91850419-8cde-457b-98cd-c75452cd15c3")
-	)
-	(junction
-		(at 125.73 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94b7f5af-b1e8-4ee8-b293-1ebb60c9aa38")
 	)
 	(junction
 		(at 499.11 151.13)
@@ -14655,6 +14638,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe7137eb-12ad-4fa0-87e1-044d3d5bbc30")
+	)
+	(junction
+		(at 127 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff4d757d-7366-405a-8a55-ede171fe8750")
 	)
 	(no_connect
 		(at 115.57 287.02)
@@ -15754,7 +15743,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 29.21) (xy 125.73 27.94)
+			(xy 127 29.21) (xy 127 27.94)
 		)
 		(stroke
 			(width 0)
@@ -19844,7 +19833,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 26.67) (xy 125.73 27.94)
+			(xy 127 26.67) (xy 127 27.94)
 		)
 		(stroke
 			(width 0)
@@ -20204,6 +20193,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 38.1) (xy 134.62 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "981aa014-5c4e-4162-94ea-07e9356b79be")
+	)
+	(wire
+		(pts
 			(xy 102.87 304.8) (xy 102.87 307.34)
 		)
 		(stroke
@@ -20461,16 +20460,6 @@
 			(type default)
 		)
 		(uuid "9dfa547d-aea5-464e-9d46-f795025cdb3b")
-	)
-	(wire
-		(pts
-			(xy 125.73 38.1) (xy 134.62 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e0400e7-6dcb-4eb7-b603-6a725cff5aac")
 	)
 	(wire
 		(pts
@@ -22204,16 +22193,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 27.94) (xy 138.43 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbac6ccc-f50a-4db3-ab91-885be7eb14bd")
-	)
-	(wire
-		(pts
 			(xy 461.01 204.47) (xy 461.01 203.2)
 		)
 		(stroke
@@ -22754,7 +22733,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 36.83) (xy 125.73 38.1)
+			(xy 127 36.83) (xy 127 38.1)
 		)
 		(stroke
 			(width 0)
@@ -23034,7 +23013,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 38.1) (xy 125.73 39.37)
+			(xy 127 38.1) (xy 127 39.37)
 		)
 		(stroke
 			(width 0)
@@ -24061,6 +24040,16 @@
 			(type default)
 		)
 		(uuid "fe902e53-dc20-400e-9369-9a5dce311207")
+	)
+	(wire
+		(pts
+			(xy 127 27.94) (xy 138.43 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fee4a16f-a063-43bb-bd91-c271e0fa18b1")
 	)
 	(wire
 		(pts
@@ -27472,7 +27461,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 125.73 26.67 0)
+		(at 127 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27482,7 +27471,7 @@
 		(dnp no)
 		(uuid "040e21d7-3629-4ca8-9918-66d3521bdcaa")
 		(property "Reference" "#PWR0153"
-			(at 125.73 30.48 0)
+			(at 127 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27493,7 +27482,7 @@
 			)
 		)
 		(property "Value" "V_RAW"
-			(at 125.73 22.606 0)
+			(at 127 22.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27503,7 +27492,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 26.67 0)
+			(at 127 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27514,7 +27503,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 26.67 0)
+			(at 127 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27525,7 +27514,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 125.73 26.67 0)
+			(at 127 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34768,7 +34757,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 125.73 33.02 0)
+		(at 127 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34778,7 +34767,7 @@
 		(dnp no)
 		(uuid "41b7f2ab-ac44-498c-ae66-f6d313d2ee88")
 		(property "Reference" "C16"
-			(at 126.238 30.734 0)
+			(at 127.508 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34789,7 +34778,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 126.238 35.306 0)
+			(at 127.508 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34800,7 +34789,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 126.6952 36.83 0)
+			(at 127.9652 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34811,7 +34800,7 @@
 			)
 		)
 		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 125.73 33.02 0)
+			(at 127 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34822,7 +34811,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 125.73 33.02 0)
+			(at 127 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34833,7 +34822,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 125.73 33.02 90)
+			(at 127 33.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39396,7 +39385,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 125.73 39.37 0)
+		(at 127 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39406,7 +39395,7 @@
 		(dnp no)
 		(uuid "7095cc9a-13bf-49f5-aa09-dab18d3499d2")
 		(property "Reference" "#PWR0154"
-			(at 125.73 45.72 0)
+			(at 127 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39417,7 +39406,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 125.73 43.18 0)
+			(at 127 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39427,7 +39416,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 39.37 0)
+			(at 127 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39438,7 +39427,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 39.37 0)
+			(at 127 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39449,7 +39438,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 39.37 0)
+			(at 127 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
