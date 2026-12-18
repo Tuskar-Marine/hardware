@@ -1233,6 +1233,174 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Kemet A7C0KS107M1HAAS031_3"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at -0.762 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "100uF"
+				(at -3.048 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:Kemet A7C0"
+				(at 0 -6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4144_A7C0"
+				(at 0 -12.954 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 µF 50 V Aluminum - Polymer Capacitors Radial, Can 31mOhm 4000 Hrs @ 125°C"
+				(at 0 -10.668 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Kemet A7C0KS107M1HAAS031"
+				(at 0 -9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "Kemet A7C0KS107M1HAAS031_3_0_1"
+				(polyline
+					(pts
+						(xy -2.794 -1.27) (xy -1.778 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 -1.778) (xy -2.286 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 -2.286)
+					(end -1.016 2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.508 2.286)
+					(end 1.016 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Kemet A7C0KS107M1HAAS031_3_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:Fiducial"
 			(exclude_from_sim no)
 			(in_bom no)
@@ -1746,7 +1914,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Amphenol 86130202114345E1LF"
+		(symbol "mr-parts:Amphenol 86130202113345E1LF"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1766,7 +1934,7 @@
 					)
 				)
 			)
-			(property "Value" "86130202114345E1LF"
+			(property "Value" "86130202113345E1LF"
 				(at 0 -13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1776,7 +1944,7 @@
 					)
 				)
 			)
-			(property "Footprint" "mr-stuff:Amphenol 86130202114345E1LF"
+			(property "Footprint" "mr-stuff:Amphenol 86130202113345E1LF"
 				(at 0 -22.606 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1798,7 +1966,7 @@
 					)
 				)
 			)
-			(property "Description" "Connector Header Through Hole 20 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long"
+			(property "Description" "Connector Header Through Hole 20 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long, right-angle"
 				(at 0 -24.892 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1809,7 +1977,7 @@
 					)
 				)
 			)
-			(property "Part" "Amphenol 86130202114345E1LF"
+			(property "Part" "Amphenol 86130202113345E1LF"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1842,7 +2010,7 @@
 					)
 				)
 			)
-			(symbol "Amphenol 86130202114345E1LF_1_1"
+			(symbol "Amphenol 86130202113345E1LF_1_1"
 				(rectangle
 					(start -2.54 12.7)
 					(end 2.54 -12.7)
@@ -2821,6 +2989,172 @@
 					(at 3.81 0 180)
 					(length 1.27)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Bourns SMBJ20A-Q"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TVS"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMBJ20A-Q"
+				(at 0.508 -2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mr-stuff:Bourns SMBJ20"
+				(at 0 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SMBJ-Q.pdf"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "32.4V Clamp 18.6A Ipp Tvs Diode Surface Mount DO-214AA (SMB)"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Bourns SMBJ20A-Q"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Bourns SMBJ20A-Q_0_1"
+				(polyline
+					(pts
+						(xy -1.2711 0.842) (xy -1.6958 1.1937)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0.8422) (xy -1.2721 -0.8357)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.8435 -1.1979) (xy -1.2682 -0.8462)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Bourns SMBJ20A-Q_1_1"
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -13019,7 +13353,7 @@
 	)
 	(rectangle
 		(start 120.65 140.335)
-		(end 222.885 182.88)
+		(end 246.38 182.88)
 		(stroke
 			(width 0)
 			(type default)
@@ -13052,6 +13386,18 @@
 			(type none)
 		)
 		(uuid "293292c3-535a-4b0b-a584-5637f3b4c10d")
+	)
+	(rectangle
+		(start 187.96 241.9407)
+		(end 233.68 266.7)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2fbc3bcd-3487-4a8b-bbb3-97c637d2f1c7")
 	)
 	(rectangle
 		(start 224.155 15.875)
@@ -13304,6 +13650,17 @@
 			)
 		)
 		(uuid "85574101-f624-4e3f-978d-ded557f89b51")
+	)
+	(text "BW Surge Suppression"
+		(exclude_from_sim no)
+		(at 187.96 241.808 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "965bb183-e289-4f97-866a-9a142052cc91")
 	)
 	(text "USB-C to USART"
 		(exclude_from_sim no)
@@ -15451,6 +15808,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 246.38) (xy 194.31 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "156c8311-6ea9-4976-bb70-0bed6faf94c8")
+	)
+	(wire
+		(pts
 			(xy 184.15 24.13) (xy 186.69 24.13)
 		)
 		(stroke
@@ -15861,6 +16228,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 251.46) (xy 214.63 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24024c7e-569b-4333-b19b-e789316ce689")
+	)
+	(wire
+		(pts
 			(xy 391.16 210.82) (xy 391.16 213.36)
 		)
 		(stroke
@@ -16188,6 +16565,16 @@
 			(type default)
 		)
 		(uuid "2c592e18-1e0a-448d-afbd-7ef97b05e0d3")
+	)
+	(wire
+		(pts
+			(xy 194.31 256.54) (xy 194.31 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cdb4cef-b6bc-4567-9ed8-ff2419f5f7ab")
 	)
 	(wire
 		(pts
@@ -17438,6 +17825,16 @@
 			(type default)
 		)
 		(uuid "4de503b6-1de4-436b-b80d-f5194dbd3e91")
+	)
+	(wire
+		(pts
+			(xy 227.33 254) (xy 227.33 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eb56158-985b-4ceb-bddf-18bea7e698b9")
 	)
 	(wire
 		(pts
@@ -21108,6 +21505,16 @@
 			(type default)
 		)
 		(uuid "afae42b7-3601-4ae4-b8a7-fdecef76769a")
+	)
+	(wire
+		(pts
+			(xy 227.33 251.46) (xy 222.25 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afcf184d-9c7d-439c-91c3-3bd120c54d4f")
 	)
 	(wire
 		(pts
@@ -25259,6 +25666,16 @@
 		)
 		(uuid "5fcf9ec9-fa88-4324-9dda-d53a746de481")
 	)
+	(label "V_IN_ISO"
+		(at 212.09 251.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "609db7c7-250b-44a6-9843-f770f5b639d8")
+	)
 	(label "CA8"
 		(at 370.84 35.56 0)
 		(effects
@@ -26658,6 +27075,16 @@
 			(justify left bottom)
 		)
 		(uuid "e04ddcbb-ff06-46e8-a7dd-fe9e88caaa2e")
+	)
+	(label "V_BW"
+		(at 194.31 246.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e170f148-a784-45a4-894a-172497b150a4")
 	)
 	(label "DEBUG_SWCLK"
 		(at 133.35 215.9 0)
@@ -31512,6 +31939,96 @@
 			(project "Compass Rose"
 				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
 					(reference "LED88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Bourns SMBJ20A-Q")
+		(at 218.44 251.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "297cd52a-8081-4baf-b943-7fe323b5a952")
+		(property "Reference" "TVS2"
+			(at 218.44 248.666 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMBJ20A-Q"
+			(at 218.44 253.746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Bourns SMBJ20"
+			(at 218.44 263.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SMBJ-Q.pdf"
+			(at 218.44 258.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "32.4V Clamp 18.6A Ipp Tvs Diode Surface Mount DO-214AA (SMB)"
+			(at 218.44 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Bourns SMBJ20A-Q"
+			(at 218.44 261.112 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "640207aa-f595-4dec-ad36-0f544d0074b4")
+		)
+		(pin "2"
+			(uuid "bc74a88c-4682-421b-afbb-d03d28834be4")
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "TVS2")
 					(unit 1)
 				)
 			)
@@ -41606,6 +42123,178 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 227.33 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "867908d8-1ea4-46e3-becb-04efa6be836a")
+		(property "Reference" "#PWR033"
+			(at 227.33 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_SHIP"
+			(at 227.33 257.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 227.33 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d1347cd-ecc7-4e4d-aa5e-8b4d3b048402")
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Kemet A7C0KS107M1HAAS031_3")
+		(lib_id "mr-parts:Kemet A7C0KS107M1HAAS031")
+		(at 194.31 252.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86fd8aab-52f8-4479-a9bd-5717f34a0607")
+		(property "Reference" "C29"
+			(at 194.564 250.444 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 194.818 255.016 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kemet A7C0"
+			(at 187.452 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4144_A7C0"
+			(at 181.356 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 µF 50 V Aluminum - Polymer Capacitors Radial, Can 31mOhm 4000 Hrs @ 125°C"
+			(at 183.642 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kemet A7C0KS107M1HAAS031"
+			(at 185.166 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "03df8018-955a-4b06-be19-d379185ee80c")
+		)
+		(pin "1"
+			(uuid "9c809cb0-4dda-4176-b1dd-b5f8dc66c784")
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 162.56 130.81 0)
 		(unit 1)
 		(body_style 1)
@@ -42369,7 +43058,7 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Amphenol 86130202114345E1LF")
+		(lib_id "mr-parts:Amphenol 86130202113345E1LF")
 		(at 153.67 158.75 0)
 		(unit 1)
 		(body_style 1)
@@ -42389,7 +43078,7 @@
 				)
 			)
 		)
-		(property "Value" "86130202114345E1LF"
+		(property "Value" "86130202113345E1LF"
 			(at 153.67 172.974 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42399,7 +43088,7 @@
 				)
 			)
 		)
-		(property "Footprint" "mr-stuff:Amphenol 86130202114345E1LF"
+		(property "Footprint" "mr-stuff:Amphenol 86130202113345E1LF"
 			(at 153.67 172.974 0)
 			(hide yes)
 			(show_name no)
@@ -42421,7 +43110,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Header Through Hole 20 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long"
+		(property "Description" "Connector Header Through Hole 20 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long, right-angle"
 			(at 153.67 175.006 0)
 			(hide yes)
 			(show_name no)
@@ -42432,7 +43121,7 @@
 				)
 			)
 		)
-		(property "Part" "Amphenol 86130202114345E1LF"
+		(property "Part" "Amphenol 86130202113345E1LF"
 			(at 153.67 170.688 0)
 			(hide yes)
 			(show_name no)
@@ -44641,7 +45330,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 125.73 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -48137,6 +48826,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 227.33 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bee5b837-b449-4e81-a5cc-47ffc0c54a99")
+		(property "Reference" "H6"
+			(at 229.87 149.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 229.87 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
+			(at 227.33 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 227.33 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
 		(at 257.81 29.21 0)
 		(unit 1)
@@ -49877,6 +50642,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 227.33 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd865675-8707-45cb-8899-0361268ffce2")
+		(property "Reference" "H5"
+			(at 229.87 143.5099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 229.87 146.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
+			(at 227.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 227.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 64.77 200.66 0)
 		(unit 1)
@@ -50299,6 +51140,83 @@
 			(project "Compass Rose"
 				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
 					(reference "#PWR0184")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 194.31 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d139603b-ca42-40f1-963b-202fadf6cb8c")
+		(property "Reference" "#PWR032"
+			(at 194.31 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_SHIP"
+			(at 194.31 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 194.31 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27547b11-d7ce-4da9-84df-d542ea9644e9")
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -50910,6 +51828,82 @@
 			(project "Compass Rose"
 				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
 					(reference "LED28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 227.33 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7d0d4d9-71d6-46f7-a92c-84d334c83b18")
+		(property "Reference" "H8"
+			(at 229.87 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 229.87 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
+			(at 227.33 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 227.33 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "H8")
 					(unit 1)
 				)
 			)
@@ -53035,6 +54029,82 @@
 			(project "Compass Rose"
 				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
 					(reference "LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 227.33 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec9052d2-9009-4b51-94ca-8fde527c8721")
+		(property "Reference" "H7"
+			(at 229.87 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 229.87 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:MountingHole_4mm_M4"
+			(at 227.33 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 227.33 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Compass Rose"
+				(path "/e4671408-3e04-42c4-aa2c-7576ad4f645e"
+					(reference "H7")
 					(unit 1)
 				)
 			)
