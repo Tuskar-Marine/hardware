@@ -5,7 +5,12 @@
 #   USB   (net class "USB"):  everything referenced to USB_GND (USB-C connector side).
 #   Logic (no class needed):  everything else, referenced to GND.
 # A net with no class counts as Logic, so a new net that is forgotten is kept
-# 4 mm away from the Ship and USB sides and shows up in DRC.
+# 2.5 mm away from the Ship and USB sides and shows up in DRC.
+#
+# Barrier 2.5 mm (same as the helm controller and compass rose Rev. A): the need is
+# a 1.5 kV impulse (about 1 mm of air) and a few tens of volts steady; the rest is
+# margin against salt film. No part needs an exception at 2.5 mm (smallest
+# cross-barrier pad gaps: C21 3.50 mm, IDCB1 3.74 mm).
 #
 # Later rules override earlier ones.
 
@@ -16,20 +21,10 @@
 
 # Barrier 1: Ship to everything that is not Ship (Logic and USB).
 (rule "Barrier: Ship"
-  (constraint clearance (min 4.0mm))
+  (constraint clearance (min 2.5mm))
   (condition "A.hasNetclass('Ship') && !B.hasNetclass('Ship')"))
 
 # Barrier 2: USB to everything that is not USB (Logic and Ship).
 (rule "Barrier: USB"
-  (constraint clearance (min 4.0mm))
+  (constraint clearance (min 2.5mm))
   (condition "A.hasNetclass('USB') && !B.hasNetclass('USB')"))
-
-# The only two parts whose own pads are closer than 4 mm across the barrier.
-# The exception covers pad to pad inside the part only. Tracks and zones stay at 4 mm.
-(rule "Barrier exception: C21 pads (3.50 mm)"
-  (constraint clearance (min 3.4mm))
-  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('C21') && B.memberOfFootprint('C21') && A.hasNetclass('Ship') && !B.hasNetclass('Ship')"))
-
-(rule "Barrier exception: IDCB1 pads (3.74 mm)"
-  (constraint clearance (min 3.7mm))
-  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('IDCB1') && B.memberOfFootprint('IDCB1') && A.hasNetclass('Ship') && !B.hasNetclass('Ship')"))
