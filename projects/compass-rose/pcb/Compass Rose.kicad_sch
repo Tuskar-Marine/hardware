@@ -13731,6 +13731,16 @@
 		)
 		(uuid "2f5d0945-61cc-40bc-9d97-587109eed34d")
 	)
+	(text "I2C_SCL"
+		(exclude_from_sim no)
+		(at 166.624 165.608 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4109a545-8f8f-4113-86d2-ee45ddf64c42")
+	)
 	(text "Test Points"
 		(exclude_from_sim no)
 		(at 174.752 192.024 0)
@@ -13753,6 +13763,16 @@
 			(justify left top)
 		)
 		(uuid "59219fd7-c004-4b7e-9e7b-7c118de287a5")
+	)
+	(text "I2C_SDA"
+		(exclude_from_sim no)
+		(at 140.97 157.988 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6257fcd4-5336-456b-981a-c952dc3d1d59")
 	)
 	(text "Program Header"
 		(exclude_from_sim no)
@@ -15191,6 +15211,10 @@
 		(uuid "691f3adf-fcde-4e43-a204-4ed80322315f")
 	)
 	(no_connect
+		(at 160.02 166.37)
+		(uuid "7cf4eb07-83ce-4cda-ad0d-bebb9682b09f")
+	)
+	(no_connect
 		(at 161.29 261.62)
 		(uuid "80f0e9f3-a095-4c41-978a-b6054db1d9b4")
 	)
@@ -15213,6 +15237,10 @@
 	(no_connect
 		(at 118.11 281.94)
 		(uuid "cdb19027-f17f-47db-b25f-471c7659d3fe")
+	)
+	(no_connect
+		(at 147.32 158.75)
+		(uuid "d5ebe29d-00b6-466c-8382-b820924d583c")
 	)
 	(no_connect
 		(at 118.11 279.4)
@@ -21164,16 +21192,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 158.75) (xy 147.32 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1f60923-897d-4794-a17c-fda1a422efd9")
-	)
-	(wire
-		(pts
 			(xy 483.87 196.85) (xy 483.87 193.04)
 		)
 		(stroke
@@ -24614,16 +24632,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 166.37) (xy 162.56 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff9685bd-dd85-4b61-af49-55a60e5a396d")
-	)
-	(wire
-		(pts
 			(xy 204.47 156.21) (xy 207.01 156.21)
 		)
 		(stroke
@@ -25391,16 +25399,6 @@
 			(justify right bottom)
 		)
 		(uuid "4477dcc0-7af0-47a0-b14e-60fbc44150c3")
-	)
-	(label "I2C_SDA"
-		(at 144.78 158.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "45ef00df-c4a0-4b7f-a585-dac6cc71b3c9")
 	)
 	(label "CA4"
 		(at 342.9 40.64 0)
@@ -27031,16 +27029,6 @@
 			(justify right bottom)
 		)
 		(uuid "ceeddce2-08a2-4724-904b-a8e3b2dc3da4")
-	)
-	(label "I2C_SCL"
-		(at 162.56 166.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d013dd65-8e83-4a4d-a2c4-a980904244e7")
 	)
 	(label "CA2"
 		(at 389.89 35.56 0)
