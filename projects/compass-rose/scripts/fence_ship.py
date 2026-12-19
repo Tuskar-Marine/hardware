@@ -12,9 +12,11 @@
 # rule areas it made last time (zone name FENCE_NAME) and builds new ones.
 #
 # The report at the end must read "planes too close 0, cross-layer near
-# items 0". A CROSS-LAYER line means logic copper on one outer layer sits
-# closer than FENCE_MM to isolated copper on the other outer layer, which DRC
-# cannot see; move one of the two.
+# items 0, logic over fence 0". A CROSS-LAYER line means logic copper on one
+# outer layer sits closer than FENCE_MM to isolated copper on the other outer
+# layer, which DRC cannot see; move one of the two. A LOGIC OVER FENCE line is
+# a logic via or through-hole pad that lost its plane, or a logic track with
+# no plane under it; move it out, or pull the isolated copper back.
 #
 # Use, in the KiCad PCB editor scripting console (commit first, KiCad has no
 # undo for script changes), then save:
@@ -197,13 +199,45 @@ def report(board, nets):
             it.TransformShapeToPolygon(p, l, 0, ERR, pcbnew.ERROR_INSIDE)
             p.BooleanIntersection(g)
             if p.Area() > 1e6:
-                pos = it.GetPosition()
+                bb = p.BBox()   # where the overlap is (an arc's position is its centre)
+                pos = pcbnew.VECTOR2I(int(bb.GetCenter().x), int(bb.GetCenter().y))
                 ref = it.GetParentFootprint().GetReference() + " " if it.GetClass() == "PAD" else ""
                 key = (ref, n, board.GetLayerName(l), round(TM(pos.x), 1), round(TM(pos.y), 1))
                 near[key] = board.GetLayerName(other)
     for (ref, n, lname, x, y), other in sorted(near.items()):
         print(f"  CROSS-LAYER < {FENCE_MM} mm: {ref}{n} on {lname} at ({x},{y}) vs isolated copper on {other}")
-    print(f"fence_ship: planes too close {bad}, cross-layer near items {len(near)}")
+    # Logic vias and through-hole pads inside a fence have lost the plane they
+    # were meant to reach; logic tracks over a fence have no reference plane.
+    fences = pcbnew.SHAPE_POLY_SET()
+    for z in board.Zones():
+        if z.GetIsRuleArea() and z.GetZoneName() == FENCE_NAME:
+            fences.BooleanAdd(z.Outline())
+    over = []
+    items = [t for t in board.GetTracks()]
+    for fp in board.GetFootprints():
+        items.extend(p for p in fp.Pads() if p.GetAttribute() == pcbnew.PAD_ATTRIB_PTH)
+    for it in items:
+        n = it.GetNetname()
+        if n in nets or n == "":
+            continue
+        layer = pcbnew.F_Cu if it.GetClass() in ("PCB_VIA", "PAD") else it.GetLayer()
+        p = pcbnew.SHAPE_POLY_SET()
+        it.TransformShapeToPolygon(p, layer, 0, ERR, pcbnew.ERROR_INSIDE)
+        p.BooleanIntersection(fences)
+        if p.Area() > 1e6:
+            bb = p.BBox()
+            pos = pcbnew.VECTOR2I(int(bb.GetCenter().x), int(bb.GetCenter().y))
+            if it.GetClass() == "PCB_VIA":
+                kind = "via"
+            elif it.GetClass() == "PAD":
+                kind = "pad " + it.GetParentFootprint().GetReference() + "." + it.GetNumber()
+            else:
+                kind = "track on " + board.GetLayerName(it.GetLayer())
+            over.append(f"  LOGIC OVER FENCE: {kind} {n} at ({TM(pos.x):.1f},{TM(pos.y):.1f}), "
+                        f"{TM(max(bb.GetWidth(), bb.GetHeight())):.1f} mm")
+    for line in sorted(set(over)):
+        print(line)
+    print(f"fence_ship: planes too close {bad}, cross-layer near items {len(near)}, logic over fence {len(set(over))}")
 
 
 if __name__ == "__main__" and len(sys.argv) == 3:
