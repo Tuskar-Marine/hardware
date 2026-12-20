@@ -7873,7 +7873,7 @@
 				(pins)
 			)
 		)
-		(attr board_only)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.25 -1)
@@ -29799,9 +29799,30 @@
 				)
 			)
 		)
+		(property "Part" "GCT USB4145-03-0170-C"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7146665e-3dfc-4220-b59c-3ae02fa795de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/491309e9-d3fc-485c-a162-44fabac296ad")
 		(sheetname "/")
 		(sheetfile "Compass Rose.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "S3" "B12" "B9" "B8" "B7" "B6" "B5" "B4" "B1" "S4" "S1" "A1" "A4"
+					"A5" "A6" "A7" "A8" "A9" "A12" "S2"
+				)
+			)
+		)
 		(solder_mask_margin -0.01)
 		(clearance 0.18)
 		(attr smd allow_soldermask_bridges)
@@ -42699,7 +42720,7 @@
 				(pins)
 			)
 		)
-		(attr board_only)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.25 -1)
@@ -48543,7 +48564,7 @@
 				(pins)
 			)
 		)
-		(attr board_only)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.25 -1)
@@ -58357,7 +58378,7 @@
 				(pins)
 			)
 		)
-		(attr board_only)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.25 -1)
