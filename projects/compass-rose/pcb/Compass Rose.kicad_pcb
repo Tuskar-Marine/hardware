@@ -49566,7 +49566,7 @@
 		(at 99.05 223.8 180)
 		(descr "Wire to board solder points")
 		(property "Reference" "BW3"
-			(at 7 0 90)
+			(at -7.15 0 90)
 			(layer "F.SilkS")
 			(uuid "fa3163e5-7de1-47c5-85db-78da25110ba2")
 			(effects
@@ -62022,6 +62022,7 @@
 		(property "Reference" "TP3"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "880cdf5d-8557-4595-be20-c0dc3a3e9d36")
 			(effects
 				(font
@@ -68991,7 +68992,7 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "ff34397c-88bf-4c7e-aa62-3efedfab8a0f")
-		(at 193 84.4)
+		(at 174.5 86)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID1"
@@ -69454,6 +69455,18 @@
 			(justify left top)
 		)
 	)
+	(gr_text "Temp: -25 ~ 85°C"
+		(at 76 110.9 0)
+		(layer "F.SilkS")
+		(uuid "da1deb93-f2ed-46bc-b14f-46c537747b1c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left top)
+		)
+	)
 	(gr_text "Support \nQR Code \nSticker"
 		(at 88.1 87.9 0)
 		(layer "F.SilkS")
@@ -69502,6 +69515,18 @@
 			(justify left)
 		)
 	)
+	(gr_text "TP1 is USART access.\nIt is not isolated!"
+		(at 185.8 83.3 0)
+		(layer "F.SilkS")
+		(uuid "4e3ab59a-c872-4a95-89d6-4c528e7708ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify top)
+		)
+	)
 	(gr_text "Boot"
 		(at 219.4 199 0)
 		(layer "F.SilkS")
@@ -69530,6 +69555,17 @@
 		(at 86.1 98 0)
 		(layer "F.SilkS")
 		(uuid "cd7c360a-b823-4af7-9e40-d5ccd451a281")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Ship\nGND"
+		(at 90.44 226.5 0)
+		(layer "F.SilkS")
+		(uuid "3d33d243-41e6-4c2c-a726-2c8efceffac8")
 		(effects
 			(font
 				(size 1 1)
@@ -69630,6 +69666,42 @@
 			(justify right)
 		)
 	)
+	(gr_text "Rx"
+		(at 221.1 97.6 0)
+		(layer "F.SilkS")
+		(uuid "5b3c7f21-ebfa-4671-8de0-fac12e0dc073")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "Tx"
+		(at 221.1 100.2 0)
+		(layer "F.SilkS")
+		(uuid "748d4c94-ece2-45e7-8c5b-80800030b56a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "GND"
+		(at 221.12 95.1 0)
+		(layer "F.SilkS")
+		(uuid "a7e5d480-7e09-42f9-bf26-7296462d95f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
 	(gr_text "  1  |  2  | Task\n---+---+---\n  0  |  1  | Heading Mode\n  1  |  0  | Wind Instrument\n"
 		(at 216.8 161.8 90)
 		(layer "F.SilkS")
@@ -69676,6 +69748,28 @@
 				(thickness 0.15)
 			)
 			(justify top)
+		)
+	)
+	(gr_text "5V"
+		(at 85.7 229.5 90)
+		(layer "F.SilkS")
+		(uuid "0366e065-45a7-476c-8f7e-1db3a6d34a00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "V_RAW"
+		(at 95.3 229.6 90)
+		(layer "F.SilkS")
+		(uuid "4808f26a-3df7-47d6-94d8-c14b60eb49b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(gr_text "Ziptie"
