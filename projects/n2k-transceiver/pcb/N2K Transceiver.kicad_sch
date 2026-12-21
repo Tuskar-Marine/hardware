@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "N2K Transceiver")
-		(date "2026-12-10")
+		(date "2026-12-21")
 		(rev "Rev A")
 		(company "Tuskar Marine")
 	)
@@ -949,231 +949,6 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Same Sky TS03-66-50-BK-160-LCR-D-67_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TS03-66-50-BK-160-LCR-D-67"
-				(at 0 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Same Sky TS03-66"
-				(at 0 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-				(at 0 -5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-				(at 0 -7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-				(at 0 -9.906 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SW*MEC*5G*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Same Sky TS03-66-50-BK-160-LCR-D-67_1_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "Same Sky TS03-66-50-BK-160-LCR-D-67_1_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(hide yes)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -3145,7 +2920,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+			(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3169,17 +2944,6 @@
 			)
 			(property "Part" "Kyocera 08051C104K4Z2A"
 				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-				(at 0 -20.066 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3807,6 +3571,174 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Nichicon PCA1J470MCL1GS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at -0.762 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "47uF"
+				(at -2.54 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:Nichicon PCA"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pcm.pdf"
+				(at 0 -13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "47 µF 35 V Aluminum - Polymer Capacitors Radial, Can - SMD 48mOhm 6000 Hrs @ 125°C"
+				(at 0 -11.176 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Nichicon PCA1J470MCL1GS"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "Nichicon PCA1J470MCL1GS_0_1"
+				(polyline
+					(pts
+						(xy -2.794 -1.27) (xy -1.778 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 -1.778) (xy -2.286 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 -2.286)
+					(end -1.016 2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.508 2.286)
+					(end 1.016 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Nichicon PCA1J470MCL1GS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:STM M24512-DRMN8TP/K"
 			(pin_names
 				(offset 1.016)
@@ -4035,231 +3967,6 @@
 						(effects
 							(font
 								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:Same Sky TS03-66-50-BK-160-LCR-D-67"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TS03-66-50-BK-160-LCR-D-67"
-				(at 0 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Same Sky TS03-66"
-				(at 0 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-				(at 0 -5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-				(at 0 -7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-				(at 0 -9.906 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SW*MEC*5G*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Same Sky TS03-66-50-BK-160-LCR-D-67_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "Same Sky TS03-66-50-BK-160-LCR-D-67_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(hide yes)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
 							)
 						)
 					)
@@ -8782,8 +8489,8 @@
 		(uuid "536f031b-31c7-44ac-9e14-453f102365ba")
 	)
 	(rectangle
-		(start 15.24 253.365)
-		(end 54.61 280.67)
+		(start 15.24 252.73)
+		(end 54.61 279.4)
 		(stroke
 			(width 0)
 			(type default)
@@ -8792,6 +8499,18 @@
 			(type none)
 		)
 		(uuid "5a56e573-4707-48cc-860e-65cc546f3a63")
+	)
+	(rectangle
+		(start 58.42 252.73)
+		(end 92.71 279.4)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "71cf6c16-e678-406c-8840-59ed8e1b2058")
 	)
 	(rectangle
 		(start 140.97 166.37)
@@ -8841,7 +8560,7 @@
 		)
 		(uuid "b94fdbcf-7f37-4840-812e-96f26a63352f")
 	)
-	(text "Notes:\n* E1, E2 and E3 are fed by \"Breakwater\" MRGN-0020 Rev. A\n* V_OUT can be 9~16 VDC when powered from NMEA2000 bus.\n* /BW_OK (Breakwater OK) low is healthy, high is shorted BW MOSFET,\n  broken wire or failed detection circuit.\n  * Watch for high longer than 2000ms before triggering fault PGN.\n* /POWER_CYCLE, set high to trigger hard power cycle to reboot.\n  * Low or floating is supply on.\n  * Do NOT add a pull-up (including the ESP32's internal pull-up)!\n    It can bias Breakwater's Q7 and cause boot loops.\n* Both /BW_OK and /POWER_CYCLE are 3.3V logic levels."
+	(text "Notes:\n* BW1, BW2 and BW3 are fed by \"Breakwater\" MRGN-0020 Rev. A\n* V_OUT can be 9~16 VDC when powered from NMEA2000 bus.\n* /BW_OK (Breakwater OK) low is healthy, high is shorted BW MOSFET,\n  broken wire or failed detection circuit.\n  * Watch for high longer than 2000ms before triggering fault PGN.\n* /POWER_CYCLE, set high to trigger hard power cycle to reboot.\n  * Low or floating is supply on.\n  * Do NOT add a pull-up (including the ESP32's internal pull-up)!\n    It can bias Breakwater's Q7 and cause boot loops.\n* Both /BW_OK and /POWER_CYCLE are 3.3V logic levels."
 		(exclude_from_sim no)
 		(at 43.688 17.272 0)
 		(effects
@@ -8873,6 +8592,17 @@
 			(justify left)
 		)
 		(uuid "14b9d166-0716-47f0-8f51-49af9c866c38")
+	)
+	(text "Bulk Capacitance"
+		(exclude_from_sim no)
+		(at 58.166 251.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "245d927c-48b6-4089-a2dd-f20342463d62")
 	)
 	(text "Silver switches allowed, TI's TIC12400QDCPRQ1 is\nspecifically designed to address silver oxide buildup. \n\nSwitches:\n* on-off-on: Carlingtech 2M1-SP3-T6-B1-M1QE\n * Anchor Light\n * Tricolour Light\n * Steaming Light\n * Deck Light\n * Beacon Mode\n * Locate Mode\n  * Tie 2x 475 Ohm resistors (KOA Speer MF1/4CCT52R4750F)\n    between common and each leg at the switch body. This \n    allows the MCU to determine 'auto' (center) from a \n    broken wire.\n\n* on-on: Carlingtech 2M1-SP1-T6-B1-M1QE\n * Status LEDs\n  * Do not use resistors, 'on' and 'off' each go to a pin\n\nCables:\n* Molex 0022013037 housing\n* Molex 0008550102 contact pins\n\nWire:\n* Alpha Wire AZ221934 family\n* TE Connectivity 55A0111-22 family\nIf Substituting - ETFE jacket, 22AWG, 19/34+ fine strand, tinned"
 		(exclude_from_sim no)
@@ -8909,7 +8639,7 @@
 	)
 	(text "Test Points"
 		(exclude_from_sim no)
-		(at 15.24 252.476 0)
+		(at 15.24 251.714 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8917,16 +8647,6 @@
 			(justify left)
 		)
 		(uuid "4414aee3-6617-4c37-9608-4ce6390a8562")
-	)
-	(text "Boot"
-		(exclude_from_sim no)
-		(at 24.13 112.522 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6074e84d-6b23-4368-b844-e363f19d7338")
 	)
 	(text "Light Override Switches"
 		(exclude_from_sim no)
@@ -8960,6 +8680,17 @@
 		)
 		(uuid "943c2e85-b544-470d-9b1c-35cc29ef71b9")
 	)
+	(text "C34 absorbes BW\nlet-through tranients\nup to 800V."
+		(exclude_from_sim no)
+		(at 69.596 271.018 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a01504ae-1577-4e75-9226-7abdc1589f71")
+	)
 	(text "I2C Address (Ax = Ex)\n+----+----+----++------+\n| E2 | E1 | E0 || Hex  |\n+----+----+----++------+\n|  0 |  0 |  0 || 0x50 |\n|  0 |  0 |  1 || 0x51 |\n|  0 |  1 |  0 || 0x52 |\n|  0 |  1 |  1 || 0x53 |\n|  1 |  0 |  0 || 0x54 |\n|  1 |  0 |  1 || 0x55 |\n|  1 |  1 |  0 || 0x56 |\n|  1 |  1 |  1 || 0x57 |\n+----+----+----++------+"
 		(exclude_from_sim no)
 		(at 251.714 81.28 0)
@@ -8971,26 +8702,6 @@
 			(justify left top)
 		)
 		(uuid "aa4a882a-8a85-406c-8c59-bf7b1a065385")
-	)
-	(text "Config"
-		(exclude_from_sim no)
-		(at 189.23 177.292 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "bb513ab0-9ced-43f4-a10e-b58e2bdc4bf9")
-	)
-	(text "Reset"
-		(exclude_from_sim no)
-		(at 24.13 96.012 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c6ddc48e-1be6-4b44-94de-28b9ed45a755")
 	)
 	(text "Populate R3 _or_ R4, not both!\nR3: Forced PWM; 2.2 MHz with spread spectrum active at every load, including no load.\n    Noisier, but consistently so; VHF may be quieter.\nR4: Auto mode; below ~1/10 rated load (~60 mA) drops to PFM/DCM, frequency falls \n    toward zero at no load and spread spectrum turns off; VOUT ~1% high unloaded. \n    This board likely lives near that boundary (frequent PWM <-> PFM transitions). \nBench testing required.\n- Decide the final config and remove the unused option for production"
 		(exclude_from_sim no)
@@ -9035,12 +8746,6 @@
 			(justify left)
 		)
 		(uuid "fce5477e-7379-4a0b-a3fe-33524193efd5")
-	)
-	(junction
-		(at 313.69 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "011ed68c-c68c-4d2f-8a99-0eafe25b9169")
 	)
 	(junction
 		(at 207.01 85.09)
@@ -9115,10 +8820,22 @@
 		(uuid "225aab93-c1cc-40f5-9268-cfc8d4876ee3")
 	)
 	(junction
+		(at 373.38 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23d3446d-0605-416b-b631-bc374ff0b2ee")
+	)
+	(junction
 		(at 25.4 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24ca4ff0-68e4-4d05-98a8-ae911dc00774")
+	)
+	(junction
+		(at 167.64 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d94c140-3d1d-469f-961e-fd8d10ad22c7")
 	)
 	(junction
 		(at 175.26 66.04)
@@ -9145,18 +8862,6 @@
 		(uuid "2ffe2aa7-b71f-4559-91a8-8faab7e56fb3")
 	)
 	(junction
-		(at 373.38 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30356737-b888-475d-a4af-ef22fd590297")
-	)
-	(junction
-		(at 313.69 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30a54205-569a-4a20-b45c-c81d83d40676")
-	)
-	(junction
 		(at 148.59 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9181,16 +8886,22 @@
 		(uuid "401e5b73-b287-4082-a1df-032e6dabe940")
 	)
 	(junction
-		(at 240.03 85.09)
+		(at 373.38 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4141b6f6-b53b-48ee-a251-f5996b44723b")
+		(uuid "43fea3cd-1b13-4f6c-a50a-b8fd41322fea")
 	)
 	(junction
 		(at 134.62 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "441051a4-d45a-4bbd-8b87-2316007d6ec9")
+	)
+	(junction
+		(at 313.69 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4559b28f-6d0a-402e-9595-6a722f181552")
 	)
 	(junction
 		(at 50.8 93.98)
@@ -9205,6 +8916,18 @@
 		(uuid "4725b710-151d-42cf-92ec-f6029f8fb3c4")
 	)
 	(junction
+		(at 313.69 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "474f128e-e1d9-4e7f-9656-13ae91e095c3")
+	)
+	(junction
+		(at 313.69 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49664686-3814-4ab9-970a-2586ae4de70a")
+	)
+	(junction
 		(at 72.39 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9217,18 +8940,6 @@
 		(uuid "4af7fd29-2942-4dec-810a-c795d0fb915e")
 	)
 	(junction
-		(at 167.64 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4bbfc737-6faa-40c9-b11b-898eb7aa9bfc")
-	)
-	(junction
-		(at 313.69 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c06f8fd-2faa-41ab-9c94-d512ca0ec160")
-	)
-	(junction
 		(at 71.12 236.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9239,12 +8950,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5014a19b-9b33-4786-b18a-0f0780f45ec8")
-	)
-	(junction
-		(at 373.38 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "510b1ff0-a46b-44cb-ba70-17e9f2f5dc37")
 	)
 	(junction
 		(at 135.89 58.42)
@@ -9277,16 +8982,22 @@
 		(uuid "5ac7a44d-5b84-43dd-b1d3-e9e52fced94c")
 	)
 	(junction
-		(at 313.69 38.1)
+		(at 175.26 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5f884d36-0c36-4f72-b274-2e17232769b9")
+		(uuid "5cfcf2e3-f692-4b24-acc2-ec3cf82551d7")
 	)
 	(junction
 		(at 269.24 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60b82748-8c5f-4a30-8994-db30a73bdeaf")
+	)
+	(junction
+		(at 373.38 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "617310e6-2805-4377-be85-069d6dab7588")
 	)
 	(junction
 		(at 66.04 176.53)
@@ -9301,12 +9012,6 @@
 		(uuid "64e35224-35a2-432a-9ea3-ce526deebc64")
 	)
 	(junction
-		(at 24.13 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6631f379-83ad-4a8c-b4f3-9b27aad40603")
-	)
-	(junction
 		(at 64.77 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9319,16 +9024,22 @@
 		(uuid "6b001e1a-686c-4966-9678-682f588aca5c")
 	)
 	(junction
-		(at 240.03 115.57)
+		(at 30.48 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6fe9835f-ebba-4a84-a66b-807b7942a580")
+		(uuid "71184b30-0e2f-47f8-b6f9-45cbbbc45de9")
 	)
 	(junction
 		(at 43.18 236.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7245cfd1-7529-4e63-8e5b-b08b78207105")
+	)
+	(junction
+		(at 373.38 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73c77b1a-38e8-455d-ba1f-ab8dcba8e134")
 	)
 	(junction
 		(at 148.59 35.56)
@@ -9355,10 +9066,10 @@
 		(uuid "7b0b1891-75e4-4441-abe9-f8851c47d6c2")
 	)
 	(junction
-		(at 373.38 90.17)
+		(at 20.32 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7f80bdd1-b629-4e3f-8ef5-748c1a015962")
+		(uuid "82a5cb32-096c-49fc-a941-245e585e98b1")
 	)
 	(junction
 		(at 144.78 109.22)
@@ -9379,40 +9090,16 @@
 		(uuid "8651c96e-cc7d-4817-9e5d-a6b8c8059e29")
 	)
 	(junction
-		(at 240.03 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "886ef2c9-722b-4c0f-9169-4282d580b17f")
-	)
-	(junction
 		(at 175.26 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8ea57250-b3f0-47d6-808d-89466e162375")
 	)
 	(junction
-		(at 175.26 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8ec00b0d-ef08-4d6f-9cdd-a370fb0af8f3")
-	)
-	(junction
 		(at 71.12 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90e0eb30-4b62-4b7e-9056-1b2108d3a2e0")
-	)
-	(junction
-		(at 373.38 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "90e29077-f2df-4b1c-abf7-355166c19761")
-	)
-	(junction
-		(at 240.03 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91f2ebbd-9e53-4d96-baed-67dec754f05d")
 	)
 	(junction
 		(at 17.78 100.33)
@@ -9433,10 +9120,28 @@
 		(uuid "947e6539-13db-4555-8dbf-26811da17e42")
 	)
 	(junction
+		(at 373.38 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b0f2d14-88cd-4aee-b316-10492ebf1a36")
+	)
+	(junction
+		(at 313.69 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f3cb36c-8415-4064-b9ea-414ec126ef15")
+	)
+	(junction
 		(at 160.02 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2e81491-1d31-4092-ae5e-0e5a71ec4aa6")
+	)
+	(junction
+		(at 313.69 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a851ce36-744a-4dfd-81fc-4851db2381da")
 	)
 	(junction
 		(at 34.29 27.94)
@@ -9469,16 +9174,10 @@
 		(uuid "aef8fa61-9c47-466e-a350-1e4c50fc27f8")
 	)
 	(junction
-		(at 17.78 110.49)
+		(at 373.38 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b111116c-5905-43f1-9690-9da00ae73a24")
-	)
-	(junction
-		(at 373.38 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3b659dd-550c-4dae-bbf4-c96c1f93a518")
+		(uuid "b1605173-2974-48d0-8508-a94fe62e2a4a")
 	)
 	(junction
 		(at 45.72 93.98)
@@ -9487,10 +9186,28 @@
 		(uuid "b59f20a0-7b38-4a20-8739-0ad1b587cac5")
 	)
 	(junction
+		(at 313.69 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba01f533-151f-4a4d-b90a-cf187dbe2149")
+	)
+	(junction
 		(at 129.54 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "baeb85c1-87a6-4062-9285-b66819efdb00")
+	)
+	(junction
+		(at 17.78 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0e1fb6e-0d28-415d-b382-d7f698842f1d")
+	)
+	(junction
+		(at 313.69 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3db7a57-50c1-438f-b103-bf8b38ac11f3")
 	)
 	(junction
 		(at 72.39 97.79)
@@ -9499,10 +9216,10 @@
 		(uuid "c66fe677-d376-4cc2-ac0e-e021e9acdb0f")
 	)
 	(junction
-		(at 19.05 119.38)
+		(at 373.38 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ca69484e-c06f-4964-aa6d-da22987f6bc6")
+		(uuid "c69b2a78-d28a-48de-8475-5d22cbf78e26")
 	)
 	(junction
 		(at 31.75 135.89)
@@ -9517,22 +9234,10 @@
 		(uuid "cd872c05-41ba-4999-9f67-984fa8f267fc")
 	)
 	(junction
-		(at 313.69 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d11c09ec-0949-44f3-9724-b37c2694e933")
-	)
-	(junction
 		(at 138.43 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d74de94e-7cc0-4066-be9a-9eb1593fe714")
-	)
-	(junction
-		(at 373.38 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dc520c4b-d463-4f8e-9597-474881a40384")
 	)
 	(junction
 		(at 132.08 95.25)
@@ -9553,40 +9258,16 @@
 		(uuid "df5db1a8-5e29-4b9d-b69d-055517f549d4")
 	)
 	(junction
-		(at 30.48 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efc908cc-3b5f-4823-90f2-522664897f3e")
-	)
-	(junction
-		(at 373.38 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f28ad5e3-1d17-4b5a-87e1-544881fbd946")
-	)
-	(junction
 		(at 135.89 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6eef219-d767-4d79-8fff-8dab36e9f63d")
 	)
 	(junction
-		(at 313.69 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fafcdcb5-c9e4-4c85-83e5-eb9270e4819e")
-	)
-	(junction
 		(at 153.67 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb58468d-77ac-4a0c-ad89-decbdd50e778")
-	)
-	(junction
-		(at 313.69 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff8e3139-fe61-4a26-873a-3beded61e5b3")
 	)
 	(no_connect
 		(at 35.56 179.07)
@@ -9706,7 +9387,17 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 262.89) (xy 27.94 265.43)
+			(xy 190.5 175.26) (xy 196.85 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "017a5b4b-b52d-4e39-ad43-fb263ddb2372")
+	)
+	(wire
+		(pts
+			(xy 27.94 261.62) (xy 27.94 264.16)
 		)
 		(stroke
 			(width 0)
@@ -9936,16 +9627,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 110.49) (xy 29.21 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ecdf0c1-b57a-4ba1-a6cb-d71283cd32bd")
-	)
-	(wire
-		(pts
 			(xy 35.56 50.8) (xy 38.1 50.8)
 		)
 		(stroke
@@ -10016,6 +9697,16 @@
 	)
 	(wire
 		(pts
+			(xy 17.78 113.03) (xy 17.78 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14c58dd6-5ded-489a-8e27-36cce8209b6a")
+	)
+	(wire
+		(pts
 			(xy 19.05 50.8) (xy 29.21 50.8)
 		)
 		(stroke
@@ -10076,6 +9767,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 55.88) (xy 379.73 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18e95ef8-28f5-4882-9e01-98f5b3469eda")
+	)
+	(wire
+		(pts
 			(xy 265.43 156.21) (xy 265.43 153.67)
 		)
 		(stroke
@@ -10106,7 +9807,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 265.43) (xy 22.86 265.43)
+			(xy 19.05 264.16) (xy 22.86 264.16)
 		)
 		(stroke
 			(width 0)
@@ -10136,7 +9837,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 262.89) (xy 22.86 265.43)
+			(xy 22.86 261.62) (xy 22.86 264.16)
 		)
 		(stroke
 			(width 0)
@@ -10176,7 +9877,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 262.89) (xy 30.48 265.43)
+			(xy 30.48 261.62) (xy 30.48 264.16)
 		)
 		(stroke
 			(width 0)
@@ -10233,16 +9934,6 @@
 			(type default)
 		)
 		(uuid "2019363e-7a52-4522-969d-37c2f07b1396")
-	)
-	(wire
-		(pts
-			(xy 313.69 72.39) (xy 320.04 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "209d1f84-3663-40eb-ba32-2473d0b6316d")
 	)
 	(wire
 		(pts
@@ -10306,6 +9997,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 259.08) (xy 63.5 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "249ea6bf-8072-4391-83f1-a3c656e35d7c")
+	)
+	(wire
+		(pts
 			(xy 64.77 81.28) (xy 64.77 82.55)
 		)
 		(stroke
@@ -10366,7 +10067,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 110.49) (xy 30.48 109.22)
+			(xy 30.48 113.03) (xy 30.48 109.22)
 		)
 		(stroke
 			(width 0)
@@ -10423,6 +10124,16 @@
 			(type default)
 		)
 		(uuid "2951a595-178e-4497-81eb-0098a18750de")
+	)
+	(wire
+		(pts
+			(xy 313.69 20.32) (xy 320.04 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b3e28ec-c9a5-4970-aa55-c0503a2e71d3")
 	)
 	(wire
 		(pts
@@ -10496,7 +10207,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 262.89) (xy 25.4 271.78)
+			(xy 25.4 261.62) (xy 25.4 270.51)
 		)
 		(stroke
 			(width 0)
@@ -10533,16 +10244,6 @@
 			(type default)
 		)
 		(uuid "2ea04cb1-bf6b-4f6e-95f1-bc9cadf69203")
-	)
-	(wire
-		(pts
-			(xy 373.38 73.66) (xy 379.73 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f09fc2a-6472-4689-99cb-7f02b3be4127")
 	)
 	(wire
 		(pts
@@ -10616,16 +10317,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 171.45) (xy 175.26 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3297ca57-929e-45cf-837a-43b62083e9c1")
-	)
-	(wire
-		(pts
 			(xy 167.64 171.45) (xy 167.64 179.07)
 		)
 		(stroke
@@ -10663,6 +10354,16 @@
 			(type default)
 		)
 		(uuid "3415a295-0a26-439a-9789-8f4dfb8207a2")
+	)
+	(wire
+		(pts
+			(xy 373.38 90.17) (xy 379.73 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3468cdfd-a8e0-42f6-88f9-37569713ee51")
 	)
 	(wire
 		(pts
@@ -10713,6 +10414,16 @@
 			(type default)
 		)
 		(uuid "3836069b-392a-42fb-89ce-37573d9ebe0a")
+	)
+	(wire
+		(pts
+			(xy 184.15 175.26) (xy 187.96 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3906d236-3277-42d7-8ead-e0b387025118")
 	)
 	(wire
 		(pts
@@ -10873,16 +10584,6 @@
 			(type default)
 		)
 		(uuid "425706a3-cc18-4630-a840-8e46c6467db5")
-	)
-	(wire
-		(pts
-			(xy 373.38 55.88) (xy 379.73 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "432a3a40-2e5f-4552-a4bb-bc2c3ecd4296")
 	)
 	(wire
 		(pts
@@ -11086,6 +10787,26 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 73.66) (xy 379.73 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4be9b4a5-e15f-43ed-abb0-c13b6bbfdd8f")
+	)
+	(wire
+		(pts
+			(xy 175.26 171.45) (xy 184.15 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bed24aa-1a92-4668-b513-624dcf23f0f9")
+	)
+	(wire
+		(pts
 			(xy 265.43 147.32) (xy 265.43 153.67)
 		)
 		(stroke
@@ -11156,16 +10877,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 38.1) (xy 320.04 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50b0b764-9c3b-4f71-89b5-7f061a78657f")
-	)
-	(wire
-		(pts
 			(xy 373.38 133.35) (xy 373.38 132.08)
 		)
 		(stroke
@@ -11226,16 +10937,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 106.68) (xy 379.73 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "539bbd7c-9686-4da5-b8a7-34377ed4f44e")
-	)
-	(wire
-		(pts
 			(xy 39.37 27.94) (xy 34.29 27.94)
 		)
 		(stroke
@@ -11273,6 +10974,16 @@
 			(type default)
 		)
 		(uuid "566b77bd-6d63-47d5-81ad-a303ff7f6ea4")
+	)
+	(wire
+		(pts
+			(xy 25.4 93.98) (xy 41.91 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "567c489c-19c3-42e2-b97b-c8e426c94759")
 	)
 	(wire
 		(pts
@@ -11326,7 +11037,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 119.38) (xy 19.05 121.92)
+			(xy 20.32 119.38) (xy 20.32 121.92)
 		)
 		(stroke
 			(width 0)
@@ -11466,16 +11177,6 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 100.33) (xy 17.78 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c42ef72-bf50-4026-af4c-fb4c8fabb21c")
-	)
-	(wire
-		(pts
 			(xy 175.26 144.78) (xy 175.26 143.51)
 		)
 		(stroke
@@ -11496,7 +11197,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 262.89) (xy 50.8 265.43)
+			(xy 50.8 261.62) (xy 50.8 264.16)
 		)
 		(stroke
 			(width 0)
@@ -11536,16 +11237,6 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 119.38) (xy 21.59 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6164d1ba-b5d8-43c7-9ca3-480b00c64fb0")
-	)
-	(wire
-		(pts
 			(xy 175.26 33.02) (xy 180.34 33.02)
 		)
 		(stroke
@@ -11553,6 +11244,16 @@
 			(type default)
 		)
 		(uuid "61f5c9e5-808a-4480-89e3-3eb4bd0eb76e")
+	)
+	(wire
+		(pts
+			(xy 373.38 38.1) (xy 379.73 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62a89a7a-9afb-42b2-84e0-e2ff06646b50")
 	)
 	(wire
 		(pts
@@ -11626,7 +11327,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 171.45) (xy 167.64 171.45)
+			(xy 167.64 171.45) (xy 175.26 171.45)
 		)
 		(stroke
 			(width 0)
@@ -11796,16 +11497,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 20.32) (xy 379.73 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a2ec604-1067-422e-91c8-43ec5f5fd753")
-	)
-	(wire
-		(pts
 			(xy 129.54 55.88) (xy 129.54 58.42)
 		)
 		(stroke
@@ -11866,7 +11557,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 265.43) (xy 19.05 262.89)
+			(xy 19.05 264.16) (xy 19.05 261.62)
 		)
 		(stroke
 			(width 0)
@@ -11906,26 +11597,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 90.17) (xy 379.73 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70494d26-bbfc-4545-9a37-5c0d28fe3ac9")
-	)
-	(wire
-		(pts
-			(xy 194.31 175.26) (xy 196.85 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70635122-3dc2-4baf-a13a-84f34bf03adc")
-	)
-	(wire
-		(pts
 			(xy 165.1 179.07) (xy 167.64 179.07)
 		)
 		(stroke
@@ -11956,7 +11627,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 119.38) (xy 29.21 119.38)
+			(xy 44.45 119.38) (xy 35.56 119.38)
 		)
 		(stroke
 			(width 0)
@@ -11983,6 +11654,16 @@
 			(type default)
 		)
 		(uuid "72f167cd-c442-429a-b436-51df1a00a47f")
+	)
+	(wire
+		(pts
+			(xy 313.69 124.46) (xy 320.04 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "731a2e22-b552-4708-93df-c4e2c024b3ba")
 	)
 	(wire
 		(pts
@@ -12146,6 +11827,16 @@
 	)
 	(wire
 		(pts
+			(xy 20.32 119.38) (xy 27.94 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ed22eb8-57fb-4091-8856-47fca400e7cd")
+	)
+	(wire
+		(pts
 			(xy 201.93 85.09) (xy 204.47 85.09)
 		)
 		(stroke
@@ -12196,17 +11887,17 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 38.1) (xy 379.73 38.1)
+			(xy 313.69 90.17) (xy 320.04 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "822bcb32-5b8e-4612-9fcb-fc0be0512233")
+		(uuid "825a044e-b4d7-4f9d-8b97-995d9de037de")
 	)
 	(wire
 		(pts
-			(xy 48.26 262.89) (xy 48.26 265.43)
+			(xy 48.26 261.62) (xy 48.26 264.16)
 		)
 		(stroke
 			(width 0)
@@ -12356,6 +12047,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 124.46) (xy 379.73 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a40086a-7a61-4837-b1e0-78b90f136585")
+	)
+	(wire
+		(pts
 			(xy 55.88 241.3) (xy 58.42 241.3)
 		)
 		(stroke
@@ -12476,16 +12177,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 55.88) (xy 320.04 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9161b2c9-9e74-43e3-8b75-05b66bc2509f")
-	)
-	(wire
-		(pts
 			(xy 184.15 175.26) (xy 184.15 171.45)
 		)
 		(stroke
@@ -12513,16 +12204,6 @@
 			(type default)
 		)
 		(uuid "91c6eb1c-9276-42c0-8b28-75501cadf85d")
-	)
-	(wire
-		(pts
-			(xy 313.69 106.68) (xy 320.04 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92840fb6-0698-4881-a996-29d05d444299")
 	)
 	(wire
 		(pts
@@ -12623,6 +12304,16 @@
 			(type default)
 		)
 		(uuid "993c093f-fc2d-429c-8f24-0c8dacb72d57")
+	)
+	(wire
+		(pts
+			(xy 313.69 106.68) (xy 320.04 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99531b0f-b377-486d-b12f-62e696369574")
 	)
 	(wire
 		(pts
@@ -12736,7 +12427,7 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 110.49) (xy 17.78 119.38)
+			(xy 17.78 100.33) (xy 17.78 113.03)
 		)
 		(stroke
 			(width 0)
@@ -12773,6 +12464,16 @@
 			(type default)
 		)
 		(uuid "a41bdbb5-abb9-41c4-8063-bc426728d84e")
+	)
+	(wire
+		(pts
+			(xy 313.69 38.1) (xy 320.04 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48cf28c-dbf8-4b5d-bcc4-6c24f86af403")
 	)
 	(wire
 		(pts
@@ -12846,7 +12547,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 262.89) (xy 40.64 265.43)
+			(xy 40.64 261.62) (xy 40.64 264.16)
 		)
 		(stroke
 			(width 0)
@@ -12963,16 +12664,6 @@
 			(type default)
 		)
 		(uuid "ae2934a6-6110-48c8-b174-a50b90bf5cc1")
-	)
-	(wire
-		(pts
-			(xy 313.69 90.17) (xy 320.04 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae3276be-d3f6-4aad-a2a7-2bdd94a9ba00")
 	)
 	(wire
 		(pts
@@ -13183,6 +12874,16 @@
 			(type default)
 		)
 		(uuid "b83c41d7-c8cf-4fed-b25b-468b2bf55e88")
+	)
+	(wire
+		(pts
+			(xy 313.69 72.39) (xy 320.04 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b893e21f-8690-4bdd-91df-83662c756946")
 	)
 	(wire
 		(pts
@@ -13476,6 +13177,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 20.32) (xy 379.73 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca33252b-e4a2-4274-92ad-346a8afc8b01")
+	)
+	(wire
+		(pts
 			(xy 175.26 110.49) (xy 175.26 107.95)
 		)
 		(stroke
@@ -13576,6 +13287,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 269.24) (xy 63.5 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d02e2a2f-d2f8-4950-86bb-33a4c6aa1edd")
+	)
+	(wire
+		(pts
 			(xy 255.27 110.49) (xy 257.81 110.49)
 		)
 		(stroke
@@ -13636,7 +13357,7 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 110.49) (xy 19.05 110.49)
+			(xy 17.78 113.03) (xy 22.86 113.03)
 		)
 		(stroke
 			(width 0)
@@ -13726,16 +13447,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 20.32) (xy 320.04 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6990a82-c221-4e67-a09b-0db5d14efbc4")
-	)
-	(wire
-		(pts
 			(xy 55.88 217.17) (xy 71.12 217.17)
 		)
 		(stroke
@@ -13816,7 +13527,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 262.89) (xy 38.1 265.43)
+			(xy 38.1 261.62) (xy 38.1 264.16)
 		)
 		(stroke
 			(width 0)
@@ -13936,6 +13647,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 106.68) (xy 379.73 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de34cb7c-ccda-4ad9-9ed8-58e85fad2d90")
+	)
+	(wire
+		(pts
 			(xy 38.1 139.7) (xy 36.83 139.7)
 		)
 		(stroke
@@ -14006,6 +13727,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 113.03) (xy 30.48 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfc2bbf6-f5d3-4bd2-ab0c-53741f342fc2")
+	)
+	(wire
+		(pts
 			(xy 24.13 58.42) (xy 24.13 59.69)
 		)
 		(stroke
@@ -14066,7 +13797,7 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 93.98) (xy 19.05 93.98)
+			(xy 17.78 93.98) (xy 22.86 93.98)
 		)
 		(stroke
 			(width 0)
@@ -14083,16 +13814,6 @@
 			(type default)
 		)
 		(uuid "e6d4477c-e6a1-477a-8cbf-f51c280f0e1f")
-	)
-	(wire
-		(pts
-			(xy 313.69 124.46) (xy 320.04 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7028cc5-e1ce-41a3-8175-f85257a4a07e")
 	)
 	(wire
 		(pts
@@ -14133,16 +13854,6 @@
 			(type default)
 		)
 		(uuid "e8b93556-8bfa-43c2-9d88-4b2e5c8751b5")
-	)
-	(wire
-		(pts
-			(xy 373.38 124.46) (xy 379.73 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8dc883a-62bc-433c-b61e-f014a064e574")
 	)
 	(wire
 		(pts
@@ -14306,16 +14017,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 93.98) (xy 41.91 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f11f2255-5b86-467c-821e-6bc4534501fa")
-	)
-	(wire
-		(pts
 			(xy 57.15 90.17) (xy 57.15 91.44)
 		)
 		(stroke
@@ -14333,6 +14034,16 @@
 			(type default)
 		)
 		(uuid "f198b46a-5532-4a5d-939b-7e92232952e7")
+	)
+	(wire
+		(pts
+			(xy 313.69 55.88) (xy 320.04 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f31ea055-efc0-4a8f-921d-95fed02122ae")
 	)
 	(wire
 		(pts
@@ -14466,7 +14177,7 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 119.38) (xy 19.05 119.38)
+			(xy 17.78 119.38) (xy 20.32 119.38)
 		)
 		(stroke
 			(width 0)
@@ -14605,7 +14316,7 @@
 		(uuid "15dfe4c5-1135-4d0a-8460-81c300943de9")
 	)
 	(label "RXD0"
-		(at 30.48 265.43 270)
+		(at 30.48 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14625,7 +14336,7 @@
 		(uuid "1a2625bb-9b8a-49c2-924a-afbd9d7bb776")
 	)
 	(label "TXD0"
-		(at 27.94 265.43 270)
+		(at 27.94 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15205,7 +14916,7 @@
 		(uuid "8083cce8-4e56-4f2b-be7a-3bf4e577c7d6")
 	)
 	(label "CAN_TX_LOCAL"
-		(at 38.1 265.43 270)
+		(at 38.1 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15305,7 +15016,7 @@
 		(uuid "9490038e-199f-4013-9a7c-f97218c6dc32")
 	)
 	(label "I2C_SCL"
-		(at 48.26 265.43 270)
+		(at 48.26 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15445,7 +15156,7 @@
 		(uuid "ab130566-63de-4fe3-9157-dc5e8a3d1ed3")
 	)
 	(label "I2C_SDA"
-		(at 50.8 265.43 270)
+		(at 50.8 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15645,7 +15356,7 @@
 		(uuid "dda70daf-6b16-4a4b-b285-d4f178ec290d")
 	)
 	(label "CAN_RX_LOCAL"
-		(at 40.64 265.43 270)
+		(at 40.64 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17882,7 +17593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -17906,17 +17617,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 79.756 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18277,7 +17977,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 38.1 257.81 90)
+		(at 38.1 256.54 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18285,10 +17985,10 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "1eea386d-7a15-4e04-9696-5fd5cfe94611")
 		(property "Reference" "TP2"
-			(at 39.37 256.032 90)
+			(at 39.37 254.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18298,7 +17998,7 @@
 			)
 		)
 		(property "Value" "Logic CAN Test Point"
-			(at 38.1 256.54 90)
+			(at 38.1 255.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18309,7 +18009,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
-			(at 38.1 257.81 0)
+			(at 38.1 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18320,7 +18020,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 257.81 0)
+			(at 38.1 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18331,7 +18031,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 38.1 257.81 0)
+			(at 38.1 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18527,7 +18227,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 48.26 257.81 90)
+		(at 48.26 256.54 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18535,10 +18235,10 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "22f76fa1-62a4-4bdc-b8b6-ae204de289ff")
 		(property "Reference" "TP3"
-			(at 49.53 256.032 90)
+			(at 49.53 254.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18548,7 +18248,7 @@
 			)
 		)
 		(property "Value" "I2C Test Point"
-			(at 48.26 256.54 90)
+			(at 48.26 255.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18559,7 +18259,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
-			(at 48.26 257.81 0)
+			(at 48.26 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18570,7 +18270,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 257.81 0)
+			(at 48.26 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18581,7 +18281,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 48.26 257.81 0)
+			(at 48.26 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19005,7 +18705,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 25.4 257.81 90)
+		(at 25.4 256.54 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19013,10 +18713,10 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "2bfc6a8f-1cd8-48fc-a423-e770239e9632")
 		(property "Reference" "TP1"
-			(at 26.924 256.032 90)
+			(at 26.924 254.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19026,7 +18726,7 @@
 			)
 		)
 		(property "Value" "Power/UART Test Point"
-			(at 25.4 256.54 90)
+			(at 25.4 255.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19037,7 +18737,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 25.4 257.81 0)
+			(at 25.4 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19048,7 +18748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 257.81 0)
+			(at 25.4 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19059,7 +18759,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 25.4 257.81 0)
+			(at 25.4 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19085,104 +18785,6 @@
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Same Sky TS03-66-50-BK-160-LCR-D-67")
-		(at 24.13 93.98 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f10b3bb-2bed-4f03-8f3a-18c190d696f1")
-		(property "Reference" "SW1"
-			(at 22.098 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TS03-66-50-BK-160-LCR-D-67"
-			(at 24.13 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Same Sky TS03-66"
-			(at 24.13 105.664 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-			(at 24.13 99.314 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-			(at 24.13 101.854 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-			(at 24.13 103.886 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "e8c112cf-12d6-43be-a412-cb95606655a1")
-		)
-		(pin "1"
-			(uuid "cf388f92-10e9-4499-a4a1-81c6b8ce1241")
-		)
-		(pin "3"
-			(uuid "561fa9dc-624f-4154-9e8c-b7a22bb1a967")
-		)
-		(pin "2"
-			(uuid "f8fa423c-cd65-4a81-9aca-2e2c912eac44")
-		)
-		(instances
-			(project "N2K Transceiver"
-				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -20078,7 +19680,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 64.77 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -20102,17 +19704,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 64.77 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 64.77 106.426 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20643,6 +20234,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 63.5 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e7ff24a-b3a4-4307-b14a-d58bb1164d81")
+		(property "Reference" "#PWR0253"
+			(at 63.5 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 63.5 275.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 63.5 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f819e410-f5d9-4847-8ad2-fc00edaf25d9")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "#PWR0253")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
 		(at 205.74 119.38 0)
 		(unit 1)
@@ -20823,103 +20491,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Same Sky TS03-66-50-BK-160-LCR-D-67")
-		(at 189.23 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fc0ec2d-ca2a-4796-bc58-8f0eb4ad5516")
-		(property "Reference" "SW3"
-			(at 186.944 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TS03-66-50-BK-160-LCR-D-67"
-			(at 189.23 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Same Sky TS03-66"
-			(at 189.23 186.944 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-			(at 189.23 180.594 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-			(at 189.23 183.134 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-			(at 189.23 185.166 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "e178a3cd-25a4-4dd4-8b8a-5cc0feecd451")
-		)
-		(pin "1"
-			(uuid "56f9f8d8-fc69-440a-9bff-0f4b19136102")
-		)
-		(pin "3"
-			(uuid "08131bbf-37c4-4d6b-abcc-c5a8a81e68ac")
-		)
-		(pin "2"
-			(uuid "09c4a2c2-3bde-4582-aa2b-2fb9d559f2d2")
-		)
-		(instances
-			(project "N2K Transceiver"
-				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 313.69 128.27 0)
 		(unit 1)
@@ -20963,7 +20534,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -20987,17 +20558,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 148.336 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21220,7 +20780,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 175.26 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -21244,17 +20804,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 175.26 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 175.26 155.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21454,6 +21003,86 @@
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 22.86 88.9 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50fefce6-9b1a-422b-8b57-5ca19b341a1c")
+		(property "Reference" "SW1"
+			(at 24.13 87.376 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Reset"
+			(at 24.13 95.504 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 22.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 22.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ffe6fabe-8a66-4312-b654-a1e61d4d19ad")
+		)
+		(pin "2"
+			(uuid "31bb4ac9-9653-43d3-b833-a6ab04823bdf")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -21877,7 +21506,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21901,17 +21530,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22394,7 +22012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -22427,17 +22045,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 114.046 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "135267b6-53e2-42a4-83be-dab16599cb11")
 		)
@@ -22455,7 +22062,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 19.05 262.89 0)
+		(at 19.05 261.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22465,7 +22072,7 @@
 		(dnp no)
 		(uuid "5bca1fd4-3863-4021-9733-9d7375c6e706")
 		(property "Reference" "#PWR77"
-			(at 19.05 266.7 0)
+			(at 19.05 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22476,7 +22083,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 19.05 259.08 0)
+			(at 19.05 257.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22486,7 +22093,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 19.05 262.89 0)
+			(at 19.05 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22497,7 +22104,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 262.89 0)
+			(at 19.05 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22508,7 +22115,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 19.05 262.89 0)
+			(at 19.05 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22574,7 +22181,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 24.13 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -22598,17 +22205,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 24.13 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 24.13 83.566 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22677,7 +22273,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -22701,17 +22297,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 97.536 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23132,7 +22717,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 240.03 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -23156,17 +22741,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 240.03 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 240.03 131.826 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23200,7 +22774,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "6b426469-5773-4407-8af7-a203b8fdbcd2")
 		(property "Reference" "JTAG1"
 			(at 109.22 125.73 90)
@@ -23644,7 +23218,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -23668,17 +23242,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24120,6 +23683,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 187.96 170.18 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77555466-356c-4bf8-b92d-6b0421877c4a")
+		(property "Reference" "SW3"
+			(at 189.23 168.656 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Config"
+			(at 189.23 176.784 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 187.96 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 187.96 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd8b017f-3cbb-4a3d-baaa-3a303396423c")
+		)
+		(pin "2"
+			(uuid "61ff2e3e-bb6d-4b04-934b-e82fb0dbffa7")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 128.27 102.87 0)
 		(unit 1)
@@ -24362,7 +24005,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "7b8fd66d-4e21-4825-baf1-5b393fcad5c4")
-		(property "Reference" "E2"
+		(property "Reference" "BW2"
 			(at 19.05 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24435,7 +24078,7 @@
 		(instances
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "E2")
+					(reference "BW2")
 					(unit 1)
 				)
 			)
@@ -24732,7 +24375,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 19.05 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -24756,17 +24399,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 19.05 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 19.05 248.666 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25004,7 +24636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -25028,17 +24660,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 96.266 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25107,7 +24728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 135.89 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -25131,17 +24752,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 135.89 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 135.89 72.136 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25287,7 +24897,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -25311,17 +24921,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25498,6 +25097,100 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Nichicon PCA1J470MCL1GS")
+		(at 63.5 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a14e4dc-3191-49db-afcb-557df595c83d")
+		(property "Reference" "C38"
+			(at 63.754 263.144 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF"
+			(at 64.008 267.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:Nichicon PCA"
+			(at 56.134 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pcm.pdf"
+			(at 50.038 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47 µF 35 V Aluminum - Polymer Capacitors Radial, Can - SMD 48mOhm 6000 Hrs @ 125°C"
+			(at 52.324 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Nichicon PCA1J470MCL1GS"
+			(at 53.848 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "0860c584-87a1-498c-a6fb-fcac9b809510")
+		)
+		(pin "1"
+			(uuid "72449420-5e6d-4b48-abc5-ccd42ec1a6d4")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter")
 		(at 95.25 60.96 0)
 		(unit 1)
@@ -25508,7 +25201,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "8cb0efbe-4693-4536-b839-964fbe74474c")
-		(property "Reference" "E3"
+		(property "Reference" "BW3"
 			(at 95.25 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25590,7 +25283,7 @@
 		(instances
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "E3")
+					(reference "BW3")
 					(unit 1)
 				)
 			)
@@ -25948,7 +25641,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 25.4 119.38 0)
+		(at 31.75 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25958,7 +25651,7 @@
 		(dnp no)
 		(uuid "8fb9e201-64fa-41cc-8b27-86d0c82cf713")
 		(property "Reference" "R10"
-			(at 25.4 119.38 0)
+			(at 31.75 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25968,7 +25661,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 25.4 117.348 0)
+			(at 31.75 117.348 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25978,7 +25671,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 23.622 119.38 90)
+			(at 29.972 119.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25989,7 +25682,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 25.4 119.38 0)
+			(at 31.75 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26000,7 +25693,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 25.4 119.38 0)
+			(at 31.75 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26011,7 +25704,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 25.4 119.38 90)
+			(at 31.75 119.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26629,7 +26322,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 80.01 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -26653,17 +26346,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 80.01 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 80.01 202.946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27625,7 +27307,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 19.05 121.92 0)
+		(at 20.32 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27635,7 +27317,7 @@
 		(dnp no)
 		(uuid "a1c24bf4-5004-404f-85ce-6a478dc69331")
 		(property "Reference" "#PWR44"
-			(at 19.05 128.27 0)
+			(at 20.32 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27646,7 +27328,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 19.05 125.73 0)
+			(at 20.32 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27656,7 +27338,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 19.05 121.92 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27667,7 +27349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 121.92 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27678,7 +27360,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 19.05 121.92 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28354,7 +28036,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 25.4 271.78 0)
+		(at 25.4 270.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28364,7 +28046,7 @@
 		(dnp no)
 		(uuid "aa2a6ea4-f7ea-4eba-bcc0-345be4ac4cdf")
 		(property "Reference" "#PWR78"
-			(at 25.4 278.13 0)
+			(at 25.4 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28375,7 +28057,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 25.4 275.336 0)
+			(at 25.4 274.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28385,7 +28067,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 271.78 0)
+			(at 25.4 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28396,7 +28078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 271.78 0)
+			(at 25.4 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28407,7 +28089,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 271.78 0)
+			(at 25.4 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28949,7 +28631,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -28973,17 +28655,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 79.756 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29251,7 +28922,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "b0bb3f61-3f0a-42c1-9e24-e5e0ac71e832")
-		(property "Reference" "E1"
+		(property "Reference" "BW1"
 			(at 19.05 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29324,7 +28995,7 @@
 		(instances
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "E1")
+					(reference "BW1")
 					(unit 1)
 				)
 			)
@@ -29820,7 +29491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 60.96 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -29844,17 +29515,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 60.96 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 60.96 246.126 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30111,6 +29771,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 63.5 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bedd2eea-75bc-4301-867f-9f1c8d33c920")
+		(property "Reference" "#PWR071"
+			(at 63.5 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "V_OUT"
+			(at 63.5 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 63.5 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3a11755-ac50-45ef-8e75-f5c85e6a9a54")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 196.85 175.26 0)
 		(unit 1)
@@ -30231,7 +29968,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -30255,17 +29992,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 148.336 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30535,105 +30261,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Same Sky TS03-66-50-BK-160-LCR-D-67_1")
-		(lib_id "mr-parts:Same Sky TS03-66-50-BK-160-LCR-D-67")
-		(at 24.13 110.49 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ca38696e-ba84-4fbd-9d6d-b9c3b413933c")
-		(property "Reference" "SW2"
-			(at 22.098 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TS03-66-50-BK-160-LCR-D-67"
-			(at 24.13 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Same Sky TS03-66"
-			(at 24.13 122.174 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/ts03.pdf"
-			(at 24.13 115.824 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tactile Switch SPST-NO Top Actuated Through Hole"
-			(at 24.13 118.364 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Same Sky TS03-66-50-BK-160-LCR-D-67"
-			(at 24.13 120.396 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "9277bcc9-39e4-47b5-b80e-77883d79167f")
-		)
-		(pin "1"
-			(uuid "15b5d0c9-b8be-4eaf-a8d4-58db8f1b20e1")
-		)
-		(pin "3"
-			(uuid "e8288500-9a06-434d-ad97-3779b9d95ebd")
-		)
-		(pin "2"
-			(uuid "c070e96e-400e-4325-866d-5cf70daea80c")
-		)
-		(instances
-			(project "N2K Transceiver"
-				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 77.47 226.06 0)
 		(unit 1)
@@ -30677,7 +30304,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 77.47 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -30701,17 +30328,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 77.47 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 77.47 246.126 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31115,7 +30731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -31139,17 +30755,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31372,7 +30977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 240.03 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -31396,17 +31001,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 240.03 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 240.03 108.966 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32429,7 +32023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -32453,17 +32047,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33369,6 +32952,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 22.86 107.95 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ebf3ff4f-0a52-4698-805e-b528a45d8cb7")
+		(property "Reference" "SW2"
+			(at 24.13 106.426 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Boot"
+			(at 24.13 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 22.86 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 22.86 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf0e8f7b-8bab-4b0e-a6b1-8369a64ea858")
+		)
+		(pin "2"
+			(uuid "3cae847f-de75-48ee-b261-363df3a86e97")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT100R-HP")
 		(at 367.03 124.46 0)
 		(unit 1)
@@ -33836,7 +33499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -33860,17 +33523,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 114.046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34109,7 +33761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 120.65 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -34133,17 +33785,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 120.65 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 120.65 147.066 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34443,7 +34084,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -34467,17 +34108,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
