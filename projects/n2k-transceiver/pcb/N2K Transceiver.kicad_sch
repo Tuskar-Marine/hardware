@@ -3145,7 +3145,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+			(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3169,17 +3169,6 @@
 			)
 			(property "Part" "Kyocera 08051C104K4Z2A"
 				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-				(at 0 -20.066 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -8841,7 +8830,7 @@
 		)
 		(uuid "b94fdbcf-7f37-4840-812e-96f26a63352f")
 	)
-	(text "Notes:\n* E1, E2 and E3 are fed by \"Breakwater\" MRGN-0020 Rev. A\n* V_OUT can be 9~16 VDC when powered from NMEA2000 bus.\n* /BW_OK (Breakwater OK) low is healthy, high is shorted BW MOSFET,\n  broken wire or failed detection circuit.\n  * Watch for high longer than 2000ms before triggering fault PGN.\n* /POWER_CYCLE, set high to trigger hard power cycle to reboot.\n  * Low or floating is supply on.\n  * Do NOT add a pull-up (including the ESP32's internal pull-up)!\n    It can bias Breakwater's Q7 and cause boot loops.\n* Both /BW_OK and /POWER_CYCLE are 3.3V logic levels."
+	(text "Notes:\n* BW1, BW2 and BW3 are fed by \"Breakwater\" MRGN-0020 Rev. A\n* V_OUT can be 9~16 VDC when powered from NMEA2000 bus.\n* /BW_OK (Breakwater OK) low is healthy, high is shorted BW MOSFET,\n  broken wire or failed detection circuit.\n  * Watch for high longer than 2000ms before triggering fault PGN.\n* /POWER_CYCLE, set high to trigger hard power cycle to reboot.\n  * Low or floating is supply on.\n  * Do NOT add a pull-up (including the ESP32's internal pull-up)!\n    It can bias Breakwater's Q7 and cause boot loops.\n* Both /BW_OK and /POWER_CYCLE are 3.3V logic levels."
 		(exclude_from_sim no)
 		(at 43.688 17.272 0)
 		(effects
@@ -9037,12 +9026,6 @@
 		(uuid "fce5477e-7379-4a0b-a3fe-33524193efd5")
 	)
 	(junction
-		(at 313.69 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "011ed68c-c68c-4d2f-8a99-0eafe25b9169")
-	)
-	(junction
 		(at 207.01 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9115,10 +9098,22 @@
 		(uuid "225aab93-c1cc-40f5-9268-cfc8d4876ee3")
 	)
 	(junction
+		(at 373.38 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23d3446d-0605-416b-b631-bc374ff0b2ee")
+	)
+	(junction
 		(at 25.4 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24ca4ff0-68e4-4d05-98a8-ae911dc00774")
+	)
+	(junction
+		(at 167.64 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d94c140-3d1d-469f-961e-fd8d10ad22c7")
 	)
 	(junction
 		(at 175.26 66.04)
@@ -9145,18 +9140,6 @@
 		(uuid "2ffe2aa7-b71f-4559-91a8-8faab7e56fb3")
 	)
 	(junction
-		(at 373.38 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30356737-b888-475d-a4af-ef22fd590297")
-	)
-	(junction
-		(at 313.69 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30a54205-569a-4a20-b45c-c81d83d40676")
-	)
-	(junction
 		(at 148.59 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9181,16 +9164,22 @@
 		(uuid "401e5b73-b287-4082-a1df-032e6dabe940")
 	)
 	(junction
-		(at 240.03 85.09)
+		(at 373.38 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4141b6f6-b53b-48ee-a251-f5996b44723b")
+		(uuid "43fea3cd-1b13-4f6c-a50a-b8fd41322fea")
 	)
 	(junction
 		(at 134.62 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "441051a4-d45a-4bbd-8b87-2316007d6ec9")
+	)
+	(junction
+		(at 313.69 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4559b28f-6d0a-402e-9595-6a722f181552")
 	)
 	(junction
 		(at 50.8 93.98)
@@ -9205,6 +9194,18 @@
 		(uuid "4725b710-151d-42cf-92ec-f6029f8fb3c4")
 	)
 	(junction
+		(at 313.69 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "474f128e-e1d9-4e7f-9656-13ae91e095c3")
+	)
+	(junction
+		(at 313.69 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49664686-3814-4ab9-970a-2586ae4de70a")
+	)
+	(junction
 		(at 72.39 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9217,18 +9218,6 @@
 		(uuid "4af7fd29-2942-4dec-810a-c795d0fb915e")
 	)
 	(junction
-		(at 167.64 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4bbfc737-6faa-40c9-b11b-898eb7aa9bfc")
-	)
-	(junction
-		(at 313.69 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c06f8fd-2faa-41ab-9c94-d512ca0ec160")
-	)
-	(junction
 		(at 71.12 236.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9239,12 +9228,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5014a19b-9b33-4786-b18a-0f0780f45ec8")
-	)
-	(junction
-		(at 373.38 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "510b1ff0-a46b-44cb-ba70-17e9f2f5dc37")
 	)
 	(junction
 		(at 135.89 58.42)
@@ -9277,16 +9260,22 @@
 		(uuid "5ac7a44d-5b84-43dd-b1d3-e9e52fced94c")
 	)
 	(junction
-		(at 313.69 38.1)
+		(at 175.26 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5f884d36-0c36-4f72-b274-2e17232769b9")
+		(uuid "5cfcf2e3-f692-4b24-acc2-ec3cf82551d7")
 	)
 	(junction
 		(at 269.24 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60b82748-8c5f-4a30-8994-db30a73bdeaf")
+	)
+	(junction
+		(at 373.38 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "617310e6-2805-4377-be85-069d6dab7588")
 	)
 	(junction
 		(at 66.04 176.53)
@@ -9301,12 +9290,6 @@
 		(uuid "64e35224-35a2-432a-9ea3-ce526deebc64")
 	)
 	(junction
-		(at 24.13 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6631f379-83ad-4a8c-b4f3-9b27aad40603")
-	)
-	(junction
 		(at 64.77 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9319,16 +9302,16 @@
 		(uuid "6b001e1a-686c-4966-9678-682f588aca5c")
 	)
 	(junction
-		(at 240.03 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6fe9835f-ebba-4a84-a66b-807b7942a580")
-	)
-	(junction
 		(at 43.18 236.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7245cfd1-7529-4e63-8e5b-b08b78207105")
+	)
+	(junction
+		(at 373.38 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73c77b1a-38e8-455d-ba1f-ab8dcba8e134")
 	)
 	(junction
 		(at 148.59 35.56)
@@ -9355,12 +9338,6 @@
 		(uuid "7b0b1891-75e4-4441-abe9-f8851c47d6c2")
 	)
 	(junction
-		(at 373.38 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f80bdd1-b629-4e3f-8ef5-748c1a015962")
-	)
-	(junction
 		(at 144.78 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9379,40 +9356,16 @@
 		(uuid "8651c96e-cc7d-4817-9e5d-a6b8c8059e29")
 	)
 	(junction
-		(at 240.03 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "886ef2c9-722b-4c0f-9169-4282d580b17f")
-	)
-	(junction
 		(at 175.26 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8ea57250-b3f0-47d6-808d-89466e162375")
 	)
 	(junction
-		(at 175.26 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8ec00b0d-ef08-4d6f-9cdd-a370fb0af8f3")
-	)
-	(junction
 		(at 71.12 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90e0eb30-4b62-4b7e-9056-1b2108d3a2e0")
-	)
-	(junction
-		(at 373.38 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "90e29077-f2df-4b1c-abf7-355166c19761")
-	)
-	(junction
-		(at 240.03 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91f2ebbd-9e53-4d96-baed-67dec754f05d")
 	)
 	(junction
 		(at 17.78 100.33)
@@ -9433,10 +9386,28 @@
 		(uuid "947e6539-13db-4555-8dbf-26811da17e42")
 	)
 	(junction
+		(at 373.38 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b0f2d14-88cd-4aee-b316-10492ebf1a36")
+	)
+	(junction
+		(at 313.69 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f3cb36c-8415-4064-b9ea-414ec126ef15")
+	)
+	(junction
 		(at 160.02 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2e81491-1d31-4092-ae5e-0e5a71ec4aa6")
+	)
+	(junction
+		(at 313.69 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a851ce36-744a-4dfd-81fc-4851db2381da")
 	)
 	(junction
 		(at 34.29 27.94)
@@ -9475,10 +9446,10 @@
 		(uuid "b111116c-5905-43f1-9690-9da00ae73a24")
 	)
 	(junction
-		(at 373.38 124.46)
+		(at 373.38 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b3b659dd-550c-4dae-bbf4-c96c1f93a518")
+		(uuid "b1605173-2974-48d0-8508-a94fe62e2a4a")
 	)
 	(junction
 		(at 45.72 93.98)
@@ -9487,16 +9458,34 @@
 		(uuid "b59f20a0-7b38-4a20-8739-0ad1b587cac5")
 	)
 	(junction
+		(at 313.69 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba01f533-151f-4a4d-b90a-cf187dbe2149")
+	)
+	(junction
 		(at 129.54 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "baeb85c1-87a6-4062-9285-b66819efdb00")
 	)
 	(junction
+		(at 313.69 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3db7a57-50c1-438f-b103-bf8b38ac11f3")
+	)
+	(junction
 		(at 72.39 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c66fe677-d376-4cc2-ac0e-e021e9acdb0f")
+	)
+	(junction
+		(at 373.38 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c69b2a78-d28a-48de-8475-5d22cbf78e26")
 	)
 	(junction
 		(at 19.05 119.38)
@@ -9517,22 +9506,10 @@
 		(uuid "cd872c05-41ba-4999-9f67-984fa8f267fc")
 	)
 	(junction
-		(at 313.69 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d11c09ec-0949-44f3-9724-b37c2694e933")
-	)
-	(junction
 		(at 138.43 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d74de94e-7cc0-4066-be9a-9eb1593fe714")
-	)
-	(junction
-		(at 373.38 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dc520c4b-d463-4f8e-9597-474881a40384")
 	)
 	(junction
 		(at 132.08 95.25)
@@ -9559,34 +9536,16 @@
 		(uuid "efc908cc-3b5f-4823-90f2-522664897f3e")
 	)
 	(junction
-		(at 373.38 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f28ad5e3-1d17-4b5a-87e1-544881fbd946")
-	)
-	(junction
 		(at 135.89 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6eef219-d767-4d79-8fff-8dab36e9f63d")
 	)
 	(junction
-		(at 313.69 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fafcdcb5-c9e4-4c85-83e5-eb9270e4819e")
-	)
-	(junction
 		(at 153.67 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb58468d-77ac-4a0c-ad89-decbdd50e778")
-	)
-	(junction
-		(at 313.69 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff8e3139-fe61-4a26-873a-3beded61e5b3")
 	)
 	(no_connect
 		(at 35.56 179.07)
@@ -10076,6 +10035,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 55.88) (xy 379.73 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18e95ef8-28f5-4882-9e01-98f5b3469eda")
+	)
+	(wire
+		(pts
 			(xy 265.43 156.21) (xy 265.43 153.67)
 		)
 		(stroke
@@ -10233,16 +10202,6 @@
 			(type default)
 		)
 		(uuid "2019363e-7a52-4522-969d-37c2f07b1396")
-	)
-	(wire
-		(pts
-			(xy 313.69 72.39) (xy 320.04 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "209d1f84-3663-40eb-ba32-2473d0b6316d")
 	)
 	(wire
 		(pts
@@ -10426,6 +10385,16 @@
 	)
 	(wire
 		(pts
+			(xy 313.69 20.32) (xy 320.04 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b3e28ec-c9a5-4970-aa55-c0503a2e71d3")
+	)
+	(wire
+		(pts
 			(xy 207.01 107.95) (xy 210.82 107.95)
 		)
 		(stroke
@@ -10536,16 +10505,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 73.66) (xy 379.73 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f09fc2a-6472-4689-99cb-7f02b3be4127")
-	)
-	(wire
-		(pts
 			(xy 226.06 87.63) (xy 227.33 87.63)
 		)
 		(stroke
@@ -10616,16 +10575,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 171.45) (xy 175.26 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3297ca57-929e-45cf-837a-43b62083e9c1")
-	)
-	(wire
-		(pts
 			(xy 167.64 171.45) (xy 167.64 179.07)
 		)
 		(stroke
@@ -10663,6 +10612,16 @@
 			(type default)
 		)
 		(uuid "3415a295-0a26-439a-9789-8f4dfb8207a2")
+	)
+	(wire
+		(pts
+			(xy 373.38 90.17) (xy 379.73 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3468cdfd-a8e0-42f6-88f9-37569713ee51")
 	)
 	(wire
 		(pts
@@ -10876,16 +10835,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 55.88) (xy 379.73 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "432a3a40-2e5f-4552-a4bb-bc2c3ecd4296")
-	)
-	(wire
-		(pts
 			(xy 44.45 54.61) (xy 46.99 54.61)
 		)
 		(stroke
@@ -11086,6 +11035,26 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 73.66) (xy 379.73 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4be9b4a5-e15f-43ed-abb0-c13b6bbfdd8f")
+	)
+	(wire
+		(pts
+			(xy 175.26 171.45) (xy 184.15 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bed24aa-1a92-4668-b513-624dcf23f0f9")
+	)
+	(wire
+		(pts
 			(xy 265.43 147.32) (xy 265.43 153.67)
 		)
 		(stroke
@@ -11156,16 +11125,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 38.1) (xy 320.04 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50b0b764-9c3b-4f71-89b5-7f061a78657f")
-	)
-	(wire
-		(pts
 			(xy 373.38 133.35) (xy 373.38 132.08)
 		)
 		(stroke
@@ -11223,16 +11182,6 @@
 			(type default)
 		)
 		(uuid "5396e1f5-73df-49ad-b7bc-d403fe111a63")
-	)
-	(wire
-		(pts
-			(xy 373.38 106.68) (xy 379.73 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "539bbd7c-9686-4da5-b8a7-34377ed4f44e")
 	)
 	(wire
 		(pts
@@ -11556,6 +11505,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 38.1) (xy 379.73 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62a89a7a-9afb-42b2-84e0-e2ff06646b50")
+	)
+	(wire
+		(pts
 			(xy 31.75 135.89) (xy 38.1 135.89)
 		)
 		(stroke
@@ -11626,7 +11585,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 171.45) (xy 167.64 171.45)
+			(xy 167.64 171.45) (xy 175.26 171.45)
 		)
 		(stroke
 			(width 0)
@@ -11796,16 +11755,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 20.32) (xy 379.73 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a2ec604-1067-422e-91c8-43ec5f5fd753")
-	)
-	(wire
-		(pts
 			(xy 129.54 55.88) (xy 129.54 58.42)
 		)
 		(stroke
@@ -11906,16 +11855,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 90.17) (xy 379.73 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70494d26-bbfc-4545-9a37-5c0d28fe3ac9")
-	)
-	(wire
-		(pts
 			(xy 194.31 175.26) (xy 196.85 175.26)
 		)
 		(stroke
@@ -11983,6 +11922,16 @@
 			(type default)
 		)
 		(uuid "72f167cd-c442-429a-b436-51df1a00a47f")
+	)
+	(wire
+		(pts
+			(xy 313.69 124.46) (xy 320.04 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "731a2e22-b552-4708-93df-c4e2c024b3ba")
 	)
 	(wire
 		(pts
@@ -12196,13 +12145,13 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 38.1) (xy 379.73 38.1)
+			(xy 313.69 90.17) (xy 320.04 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "822bcb32-5b8e-4612-9fcb-fc0be0512233")
+		(uuid "825a044e-b4d7-4f9d-8b97-995d9de037de")
 	)
 	(wire
 		(pts
@@ -12356,6 +12305,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 124.46) (xy 379.73 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a40086a-7a61-4837-b1e0-78b90f136585")
+	)
+	(wire
+		(pts
 			(xy 55.88 241.3) (xy 58.42 241.3)
 		)
 		(stroke
@@ -12476,16 +12435,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 55.88) (xy 320.04 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9161b2c9-9e74-43e3-8b75-05b66bc2509f")
-	)
-	(wire
-		(pts
 			(xy 184.15 175.26) (xy 184.15 171.45)
 		)
 		(stroke
@@ -12513,16 +12462,6 @@
 			(type default)
 		)
 		(uuid "91c6eb1c-9276-42c0-8b28-75501cadf85d")
-	)
-	(wire
-		(pts
-			(xy 313.69 106.68) (xy 320.04 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92840fb6-0698-4881-a996-29d05d444299")
 	)
 	(wire
 		(pts
@@ -12623,6 +12562,16 @@
 			(type default)
 		)
 		(uuid "993c093f-fc2d-429c-8f24-0c8dacb72d57")
+	)
+	(wire
+		(pts
+			(xy 313.69 106.68) (xy 320.04 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99531b0f-b377-486d-b12f-62e696369574")
 	)
 	(wire
 		(pts
@@ -12773,6 +12722,16 @@
 			(type default)
 		)
 		(uuid "a41bdbb5-abb9-41c4-8063-bc426728d84e")
+	)
+	(wire
+		(pts
+			(xy 313.69 38.1) (xy 320.04 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48cf28c-dbf8-4b5d-bcc4-6c24f86af403")
 	)
 	(wire
 		(pts
@@ -12963,16 +12922,6 @@
 			(type default)
 		)
 		(uuid "ae2934a6-6110-48c8-b174-a50b90bf5cc1")
-	)
-	(wire
-		(pts
-			(xy 313.69 90.17) (xy 320.04 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae3276be-d3f6-4aad-a2a7-2bdd94a9ba00")
 	)
 	(wire
 		(pts
@@ -13183,6 +13132,16 @@
 			(type default)
 		)
 		(uuid "b83c41d7-c8cf-4fed-b25b-468b2bf55e88")
+	)
+	(wire
+		(pts
+			(xy 313.69 72.39) (xy 320.04 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b893e21f-8690-4bdd-91df-83662c756946")
 	)
 	(wire
 		(pts
@@ -13476,6 +13435,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 20.32) (xy 379.73 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca33252b-e4a2-4274-92ad-346a8afc8b01")
+	)
+	(wire
+		(pts
 			(xy 175.26 110.49) (xy 175.26 107.95)
 		)
 		(stroke
@@ -13726,16 +13695,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 20.32) (xy 320.04 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6990a82-c221-4e67-a09b-0db5d14efbc4")
-	)
-	(wire
-		(pts
 			(xy 55.88 217.17) (xy 71.12 217.17)
 		)
 		(stroke
@@ -13936,6 +13895,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 106.68) (xy 379.73 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de34cb7c-ccda-4ad9-9ed8-58e85fad2d90")
+	)
+	(wire
+		(pts
 			(xy 38.1 139.7) (xy 36.83 139.7)
 		)
 		(stroke
@@ -14086,16 +14055,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 124.46) (xy 320.04 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7028cc5-e1ce-41a3-8175-f85257a4a07e")
-	)
-	(wire
-		(pts
 			(xy 171.45 154.94) (xy 171.45 144.78)
 		)
 		(stroke
@@ -14133,16 +14092,6 @@
 			(type default)
 		)
 		(uuid "e8b93556-8bfa-43c2-9d88-4b2e5c8751b5")
-	)
-	(wire
-		(pts
-			(xy 373.38 124.46) (xy 379.73 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8dc883a-62bc-433c-b61e-f014a064e574")
 	)
 	(wire
 		(pts
@@ -14333,6 +14282,16 @@
 			(type default)
 		)
 		(uuid "f198b46a-5532-4a5d-939b-7e92232952e7")
+	)
+	(wire
+		(pts
+			(xy 313.69 55.88) (xy 320.04 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f31ea055-efc0-4a8f-921d-95fed02122ae")
 	)
 	(wire
 		(pts
@@ -17882,7 +17841,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -17906,17 +17865,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 79.756 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20078,7 +20026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 64.77 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -20102,17 +20050,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 64.77 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 64.77 106.426 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20963,7 +20900,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -20987,17 +20924,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 148.336 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21220,7 +21146,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 175.26 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -21244,17 +21170,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 175.26 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 175.26 155.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21877,7 +21792,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21901,17 +21816,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22394,7 +22298,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -22418,17 +22322,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 114.046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22574,7 +22467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 24.13 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -22598,17 +22491,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 24.13 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 24.13 83.566 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22677,7 +22559,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -22701,17 +22583,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 97.536 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23132,7 +23003,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 240.03 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -23156,17 +23027,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 240.03 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 240.03 131.826 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23644,7 +23504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -23668,17 +23528,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24362,7 +24211,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "7b8fd66d-4e21-4825-baf1-5b393fcad5c4")
-		(property "Reference" "E2"
+		(property "Reference" "BW2"
 			(at 19.05 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24435,7 +24284,7 @@
 		(instances
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "E2")
+					(reference "BW2")
 					(unit 1)
 				)
 			)
@@ -24732,7 +24581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 19.05 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -24756,17 +24605,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 19.05 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 19.05 248.666 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25004,7 +24842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -25028,17 +24866,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 96.266 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25107,7 +24934,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 135.89 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -25131,17 +24958,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 135.89 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 135.89 72.136 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25287,7 +25103,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -25311,17 +25127,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25508,7 +25313,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "8cb0efbe-4693-4536-b839-964fbe74474c")
-		(property "Reference" "E3"
+		(property "Reference" "BW3"
 			(at 95.25 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25590,7 +25395,7 @@
 		(instances
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "E3")
+					(reference "BW3")
 					(unit 1)
 				)
 			)
@@ -26629,7 +26434,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 80.01 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -26653,17 +26458,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 80.01 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 80.01 202.946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28949,7 +28743,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -28973,17 +28767,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 79.756 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29251,7 +29034,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "b0bb3f61-3f0a-42c1-9e24-e5e0ac71e832")
-		(property "Reference" "E1"
+		(property "Reference" "BW1"
 			(at 19.05 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29324,7 +29107,7 @@
 		(instances
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "E1")
+					(reference "BW1")
 					(unit 1)
 				)
 			)
@@ -29820,7 +29603,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 60.96 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -29844,17 +29627,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 60.96 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 60.96 246.126 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30231,7 +30003,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -30255,17 +30027,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 148.336 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30677,7 +30438,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 77.47 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -30701,17 +30462,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 77.47 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 77.47 246.126 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31115,7 +30865,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -31139,17 +30889,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31372,7 +31111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 240.03 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -31396,17 +31135,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 240.03 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 240.03 108.966 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32429,7 +32157,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -32453,17 +32181,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33836,7 +33553,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 373.38 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -33860,17 +33577,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 373.38 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 373.38 114.046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34073,7 +33779,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp yes)
 		(uuid "fb250229-144f-4a32-b40c-6ad49f1c4d66")
 		(property "Reference" "C37"
@@ -34109,7 +33815,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 120.65 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -34133,17 +33839,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 120.65 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 120.65 147.066 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34443,7 +34138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 			(at 313.69 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -34467,17 +34162,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 313.69 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 313.69 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
