@@ -3571,6 +3571,174 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Nichicon PCA1J470MCL1GS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at -0.762 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "47uF"
+				(at -2.54 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:Nichicon PCA"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pcm.pdf"
+				(at 0 -13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "47 µF 35 V Aluminum - Polymer Capacitors Radial, Can - SMD 48mOhm 6000 Hrs @ 125°C"
+				(at 0 -11.176 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Nichicon PCA1J470MCL1GS"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "Nichicon PCA1J470MCL1GS_0_1"
+				(polyline
+					(pts
+						(xy -2.794 -1.27) (xy -1.778 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 -1.778) (xy -2.286 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 -2.286)
+					(end -1.016 2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.508 2.286)
+					(end 1.016 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Nichicon PCA1J470MCL1GS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:STM M24512-DRMN8TP/K"
 			(pin_names
 				(offset 1.016)
@@ -8321,8 +8489,8 @@
 		(uuid "536f031b-31c7-44ac-9e14-453f102365ba")
 	)
 	(rectangle
-		(start 15.24 253.365)
-		(end 54.61 280.67)
+		(start 15.24 252.73)
+		(end 54.61 279.4)
 		(stroke
 			(width 0)
 			(type default)
@@ -8331,6 +8499,18 @@
 			(type none)
 		)
 		(uuid "5a56e573-4707-48cc-860e-65cc546f3a63")
+	)
+	(rectangle
+		(start 58.42 252.73)
+		(end 92.71 279.4)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "71cf6c16-e678-406c-8840-59ed8e1b2058")
 	)
 	(rectangle
 		(start 140.97 166.37)
@@ -8413,6 +8593,17 @@
 		)
 		(uuid "14b9d166-0716-47f0-8f51-49af9c866c38")
 	)
+	(text "Bulk Capacitance"
+		(exclude_from_sim no)
+		(at 58.166 251.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "245d927c-48b6-4089-a2dd-f20342463d62")
+	)
 	(text "Silver switches allowed, TI's TIC12400QDCPRQ1 is\nspecifically designed to address silver oxide buildup. \n\nSwitches:\n* on-off-on: Carlingtech 2M1-SP3-T6-B1-M1QE\n * Anchor Light\n * Tricolour Light\n * Steaming Light\n * Deck Light\n * Beacon Mode\n * Locate Mode\n  * Tie 2x 475 Ohm resistors (KOA Speer MF1/4CCT52R4750F)\n    between common and each leg at the switch body. This \n    allows the MCU to determine 'auto' (center) from a \n    broken wire.\n\n* on-on: Carlingtech 2M1-SP1-T6-B1-M1QE\n * Status LEDs\n  * Do not use resistors, 'on' and 'off' each go to a pin\n\nCables:\n* Molex 0022013037 housing\n* Molex 0008550102 contact pins\n\nWire:\n* Alpha Wire AZ221934 family\n* TE Connectivity 55A0111-22 family\nIf Substituting - ETFE jacket, 22AWG, 19/34+ fine strand, tinned"
 		(exclude_from_sim no)
 		(at 140.97 185.42 0)
@@ -8448,7 +8639,7 @@
 	)
 	(text "Test Points"
 		(exclude_from_sim no)
-		(at 15.24 252.476 0)
+		(at 15.24 251.714 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8488,6 +8679,17 @@
 			(justify left)
 		)
 		(uuid "943c2e85-b544-470d-9b1c-35cc29ef71b9")
+	)
+	(text "C34 absorbes BW\nlet-through tranients\nup to 800V."
+		(exclude_from_sim no)
+		(at 69.596 271.018 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a01504ae-1577-4e75-9226-7abdc1589f71")
 	)
 	(text "I2C Address (Ax = Ex)\n+----+----+----++------+\n| E2 | E1 | E0 || Hex  |\n+----+----+----++------+\n|  0 |  0 |  0 || 0x50 |\n|  0 |  0 |  1 || 0x51 |\n|  0 |  1 |  0 || 0x52 |\n|  0 |  1 |  1 || 0x53 |\n|  1 |  0 |  0 || 0x54 |\n|  1 |  0 |  1 || 0x55 |\n|  1 |  1 |  0 || 0x56 |\n|  1 |  1 |  1 || 0x57 |\n+----+----+----++------+"
 		(exclude_from_sim no)
@@ -9195,7 +9397,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 262.89) (xy 27.94 265.43)
+			(xy 27.94 261.62) (xy 27.94 264.16)
 		)
 		(stroke
 			(width 0)
@@ -9605,7 +9807,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 265.43) (xy 22.86 265.43)
+			(xy 19.05 264.16) (xy 22.86 264.16)
 		)
 		(stroke
 			(width 0)
@@ -9635,7 +9837,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 262.89) (xy 22.86 265.43)
+			(xy 22.86 261.62) (xy 22.86 264.16)
 		)
 		(stroke
 			(width 0)
@@ -9675,7 +9877,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 262.89) (xy 30.48 265.43)
+			(xy 30.48 261.62) (xy 30.48 264.16)
 		)
 		(stroke
 			(width 0)
@@ -9792,6 +9994,16 @@
 			(type default)
 		)
 		(uuid "24870f40-0957-48c0-9c00-ccb4be8138df")
+	)
+	(wire
+		(pts
+			(xy 63.5 259.08) (xy 63.5 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "249ea6bf-8072-4391-83f1-a3c656e35d7c")
 	)
 	(wire
 		(pts
@@ -9995,7 +10207,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 262.89) (xy 25.4 271.78)
+			(xy 25.4 261.62) (xy 25.4 270.51)
 		)
 		(stroke
 			(width 0)
@@ -10985,7 +11197,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 262.89) (xy 50.8 265.43)
+			(xy 50.8 261.62) (xy 50.8 264.16)
 		)
 		(stroke
 			(width 0)
@@ -11345,7 +11557,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 265.43) (xy 19.05 262.89)
+			(xy 19.05 264.16) (xy 19.05 261.62)
 		)
 		(stroke
 			(width 0)
@@ -11685,7 +11897,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 262.89) (xy 48.26 265.43)
+			(xy 48.26 261.62) (xy 48.26 264.16)
 		)
 		(stroke
 			(width 0)
@@ -12335,7 +12547,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 262.89) (xy 40.64 265.43)
+			(xy 40.64 261.62) (xy 40.64 264.16)
 		)
 		(stroke
 			(width 0)
@@ -13075,6 +13287,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 269.24) (xy 63.5 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d02e2a2f-d2f8-4950-86bb-33a4c6aa1edd")
+	)
+	(wire
+		(pts
 			(xy 255.27 110.49) (xy 257.81 110.49)
 		)
 		(stroke
@@ -13305,7 +13527,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 262.89) (xy 38.1 265.43)
+			(xy 38.1 261.62) (xy 38.1 264.16)
 		)
 		(stroke
 			(width 0)
@@ -14094,7 +14316,7 @@
 		(uuid "15dfe4c5-1135-4d0a-8460-81c300943de9")
 	)
 	(label "RXD0"
-		(at 30.48 265.43 270)
+		(at 30.48 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14114,7 +14336,7 @@
 		(uuid "1a2625bb-9b8a-49c2-924a-afbd9d7bb776")
 	)
 	(label "TXD0"
-		(at 27.94 265.43 270)
+		(at 27.94 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14694,7 +14916,7 @@
 		(uuid "8083cce8-4e56-4f2b-be7a-3bf4e577c7d6")
 	)
 	(label "CAN_TX_LOCAL"
-		(at 38.1 265.43 270)
+		(at 38.1 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14794,7 +15016,7 @@
 		(uuid "9490038e-199f-4013-9a7c-f97218c6dc32")
 	)
 	(label "I2C_SCL"
-		(at 48.26 265.43 270)
+		(at 48.26 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14934,7 +15156,7 @@
 		(uuid "ab130566-63de-4fe3-9157-dc5e8a3d1ed3")
 	)
 	(label "I2C_SDA"
-		(at 50.8 265.43 270)
+		(at 50.8 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15134,7 +15356,7 @@
 		(uuid "dda70daf-6b16-4a4b-b285-d4f178ec290d")
 	)
 	(label "CAN_RX_LOCAL"
-		(at 40.64 265.43 270)
+		(at 40.64 264.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17755,7 +17977,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 38.1 257.81 90)
+		(at 38.1 256.54 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -17766,7 +17988,7 @@
 		(dnp no)
 		(uuid "1eea386d-7a15-4e04-9696-5fd5cfe94611")
 		(property "Reference" "TP2"
-			(at 39.37 256.032 90)
+			(at 39.37 254.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17776,7 +17998,7 @@
 			)
 		)
 		(property "Value" "Logic CAN Test Point"
-			(at 38.1 256.54 90)
+			(at 38.1 255.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17787,7 +18009,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
-			(at 38.1 257.81 0)
+			(at 38.1 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17798,7 +18020,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 257.81 0)
+			(at 38.1 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17809,7 +18031,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 38.1 257.81 0)
+			(at 38.1 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18005,7 +18227,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 48.26 257.81 90)
+		(at 48.26 256.54 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18016,7 +18238,7 @@
 		(dnp no)
 		(uuid "22f76fa1-62a4-4bdc-b8b6-ae204de289ff")
 		(property "Reference" "TP3"
-			(at 49.53 256.032 90)
+			(at 49.53 254.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18026,7 +18248,7 @@
 			)
 		)
 		(property "Value" "I2C Test Point"
-			(at 48.26 256.54 90)
+			(at 48.26 255.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18037,7 +18259,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
-			(at 48.26 257.81 0)
+			(at 48.26 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18048,7 +18270,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 257.81 0)
+			(at 48.26 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18059,7 +18281,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 48.26 257.81 0)
+			(at 48.26 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18483,7 +18705,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 25.4 257.81 90)
+		(at 25.4 256.54 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18494,7 +18716,7 @@
 		(dnp no)
 		(uuid "2bfc6a8f-1cd8-48fc-a423-e770239e9632")
 		(property "Reference" "TP1"
-			(at 26.924 256.032 90)
+			(at 26.924 254.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18504,7 +18726,7 @@
 			)
 		)
 		(property "Value" "Power/UART Test Point"
-			(at 25.4 256.54 90)
+			(at 25.4 255.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18515,7 +18737,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 25.4 257.81 0)
+			(at 25.4 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18526,7 +18748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 257.81 0)
+			(at 25.4 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18537,7 +18759,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 25.4 257.81 0)
+			(at 25.4 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20006,6 +20228,83 @@
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "#PWR3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 63.5 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e7ff24a-b3a4-4307-b14a-d58bb1164d81")
+		(property "Reference" "#PWR0253"
+			(at 63.5 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 63.5 275.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 63.5 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f819e410-f5d9-4847-8ad2-fc00edaf25d9")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "#PWR0253")
 					(unit 1)
 				)
 			)
@@ -21763,7 +22062,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 19.05 262.89 0)
+		(at 19.05 261.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21773,7 +22072,7 @@
 		(dnp no)
 		(uuid "5bca1fd4-3863-4021-9733-9d7375c6e706")
 		(property "Reference" "#PWR77"
-			(at 19.05 266.7 0)
+			(at 19.05 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21784,7 +22083,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 19.05 259.08 0)
+			(at 19.05 257.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21794,7 +22093,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 19.05 262.89 0)
+			(at 19.05 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21805,7 +22104,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 262.89 0)
+			(at 19.05 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21816,7 +22115,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 19.05 262.89 0)
+			(at 19.05 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24798,6 +25097,100 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Nichicon PCA1J470MCL1GS")
+		(at 63.5 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a14e4dc-3191-49db-afcb-557df595c83d")
+		(property "Reference" "C38"
+			(at 63.754 263.144 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF"
+			(at 64.008 267.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:Nichicon PCA"
+			(at 56.134 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pcm.pdf"
+			(at 50.038 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47 µF 35 V Aluminum - Polymer Capacitors Radial, Can - SMD 48mOhm 6000 Hrs @ 125°C"
+			(at 52.324 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Nichicon PCA1J470MCL1GS"
+			(at 53.848 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "0860c584-87a1-498c-a6fb-fcac9b809510")
+		)
+		(pin "1"
+			(uuid "72449420-5e6d-4b48-abc5-ccd42ec1a6d4")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter")
 		(at 95.25 60.96 0)
 		(unit 1)
@@ -27643,7 +28036,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 25.4 271.78 0)
+		(at 25.4 270.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27653,7 +28046,7 @@
 		(dnp no)
 		(uuid "aa2a6ea4-f7ea-4eba-bcc0-345be4ac4cdf")
 		(property "Reference" "#PWR78"
-			(at 25.4 278.13 0)
+			(at 25.4 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27664,7 +28057,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 25.4 275.336 0)
+			(at 25.4 274.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27674,7 +28067,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 271.78 0)
+			(at 25.4 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27685,7 +28078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 271.78 0)
+			(at 25.4 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27696,7 +28089,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 271.78 0)
+			(at 25.4 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29372,6 +29765,83 @@
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "#PWR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 63.5 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bedd2eea-75bc-4301-867f-9f1c8d33c920")
+		(property "Reference" "#PWR071"
+			(at 63.5 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "V_OUT"
+			(at 63.5 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 63.5 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3a11755-ac50-45ef-8e75-f5c85e6a9a54")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
