@@ -3617,7 +3617,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pcm.pdf"
+			(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pca.pdf"
 				(at 0 -13.462 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3628,7 +3628,7 @@
 					)
 				)
 			)
-			(property "Description" "47 µF 35 V Aluminum - Polymer Capacitors Radial, Can - SMD 48mOhm 6000 Hrs @ 125°C"
+			(property "Description" "47 µF 63 V Aluminum - Polymer Capacitors Radial, Can - SMD 28mOhm 4000 Hrs @ 125°C"
 				(at 0 -11.176 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -25097,100 +25097,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Nichicon PCA1J470MCL1GS")
-		(at 63.5 265.43 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8a14e4dc-3191-49db-afcb-557df595c83d")
-		(property "Reference" "C38"
-			(at 63.754 263.144 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47uF"
-			(at 64.008 267.97 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Nichicon PCA"
-			(at 56.134 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pcm.pdf"
-			(at 50.038 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "47 µF 35 V Aluminum - Polymer Capacitors Radial, Can - SMD 48mOhm 6000 Hrs @ 125°C"
-			(at 52.324 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Nichicon PCA1J470MCL1GS"
-			(at 53.848 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "0860c584-87a1-498c-a6fb-fcac9b809510")
-		)
-		(pin "1"
-			(uuid "72449420-5e6d-4b48-abc5-ccd42ec1a6d4")
-		)
-		(instances
-			(project "N2K Transceiver"
-				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
-					(reference "C38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter")
 		(at 95.25 60.96 0)
 		(unit 1)
@@ -29765,6 +29671,100 @@
 			(project "N2K Transceiver"
 				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
 					(reference "#PWR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Nichicon PCA1J470MCL1GS")
+		(at 63.5 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb4eb0cd-b859-40af-86cf-dd5bfbd485d4")
+		(property "Reference" "C38"
+			(at 64.008 263.144 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF"
+			(at 64.008 268.224 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:Nichicon PCA"
+			(at 56.134 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pca.pdf"
+			(at 50.038 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47 µF 63 V Aluminum - Polymer Capacitors Radial, Can - SMD 28mOhm 4000 Hrs @ 125°C"
+			(at 52.324 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Nichicon PCA1J470MCL1GS"
+			(at 53.848 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "8992623b-05a5-47eb-951c-3a09649f4b63")
+		)
+		(pin "1"
+			(uuid "e51c84f2-cf07-4795-bc76-2817be08b276")
+		)
+		(instances
+			(project "N2K Transceiver"
+				(path "/2a070473-cb6e-4844-8f2a-5ea6a35ddb49"
+					(reference "C38")
 					(unit 1)
 				)
 			)
