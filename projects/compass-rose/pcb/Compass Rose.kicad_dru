@@ -1,18 +1,30 @@
 (version 1)
 
-# Barrier between the vessel-referenced side (netclass Chassis: GND_SHIP,
-# V_RAW, +5V_SHIP, N2K CAN) and the isolated board side (netclass Isolated).
+# Compass Rose Rev. B: three isolation domains.
+#   Ship  (net class "Ship"): everything referenced to GND_SHIP (Breakwater side).
+#   USB   (net class "USB"):  everything referenced to USB_GND (USB-C connector side).
+#   Logic (no class needed):  everything else, referenced to GND.
+# A net with no class counts as Logic, so a new net that is forgotten is kept
+# 2.5 mm away from the Ship and USB sides and shows up in DRC.
 #
-# Maximum potential anywhere on this board is 32.4 V (the TVS1 clamp), so
-# this is NOT a creepage requirement. No tracking mechanism exists below
-# roughly 100 V and the CTI of the laminate is therefore irrelevant here.
+# Barrier 2.5 mm (same as the helm controller and compass rose Rev. A): the need is
+# a 1.5 kV impulse (about 1 mm of air) and a few tens of volts steady; the rest is
+# margin against salt film. No part needs an exception at 2.5 mm (smallest
+# cross-barrier pad gaps: C21 3.50 mm, IDCB1 3.74 mm).
 #
-# 1.0 mm is chosen for contamination robustness in a pollution degree 3
-# marine environment under acrylic conformal coating, and for visual
-# auditability of the barrier. It is bounded below by the SPBW06F-05 pin
-# pitch: its own cross-barrier pad gap measures 1.203 mm, so no PCB rule
-# can be tighter than that regardless of what a standard might ask for.
+# Later rules override earlier ones.
 
-(rule "isolation barrier"
-  (constraint clearance (min 1.0mm))
-  (condition "(A.NetClass == 'Chassis' && B.NetClass == 'Isolated') || (A.NetClass == 'Isolated' && B.NetClass == 'Chassis')"))
+# Nets that Breakwater can lift to about 45-55 V for microseconds during a surge.
+(rule "Surge nets"
+  (constraint clearance (min 0.6mm))
+  (condition "A.NetName == 'V_RAW' || A.NetName == '/V_BW' || A.NetName == '/V_IN_ISO'"))
+
+# Barrier 1: Ship to everything that is not Ship (Logic and USB).
+(rule "Barrier: Ship"
+  (constraint clearance (min 2.5mm))
+  (condition "A.hasNetclass('Ship') && !B.hasNetclass('Ship')"))
+
+# Barrier 2: USB to everything that is not USB (Logic and Ship).
+(rule "Barrier: USB"
+  (constraint clearance (min 2.5mm))
+  (condition "A.hasNetclass('USB') && !B.hasNetclass('USB')"))
