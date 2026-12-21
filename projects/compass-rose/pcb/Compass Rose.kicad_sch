@@ -1233,174 +1233,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Kemet A7C0KS107M1HAAS031_3"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -0.762 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100uF"
-				(at -3.048 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "mr-stuff:Kemet A7C0"
-				(at 0 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4144_A7C0"
-				(at 0 -12.954 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "100 µF 50 V Aluminum - Polymer Capacitors Radial, Can 31mOhm 4000 Hrs @ 125°C"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Kemet A7C0KS107M1HAAS031"
-				(at 0 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "Kemet A7C0KS107M1HAAS031_3_0_1"
-				(polyline
-					(pts
-						(xy -2.794 -1.27) (xy -1.778 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 -1.778) (xy -2.286 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.508 -2.286)
-					(end -1.016 2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.508 2.286)
-					(end 1.016 -2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "Kemet A7C0KS107M1HAAS031_3_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:Fiducial"
 			(exclude_from_sim no)
 			(in_bom no)
@@ -7494,6 +7326,174 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Nichicon PCA1J470MCL1GS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at -0.762 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "47uF"
+				(at -2.54 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "mr-stuff:Nichicon PCA"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pca.pdf"
+				(at 0 -13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "47 µF 63 V Aluminum - Polymer Capacitors Radial, Can - SMD 28mOhm 4000 Hrs @ 125°C"
+				(at 0 -11.176 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Nichicon PCA1J470MCL1GS"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "Nichicon PCA1J470MCL1GS_0_1"
+				(polyline
+					(pts
+						(xy -2.794 -1.27) (xy -1.778 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 -1.778) (xy -2.286 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 -2.286)
+					(end -1.016 2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.508 2.286)
+					(end 1.016 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Nichicon PCA1J470MCL1GS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Panasonic ERJ-UP6F1R20V"
 			(pin_numbers
 				(hide yes)
@@ -13524,7 +13524,7 @@
 	)
 	(rectangle
 		(start 187.96 241.9407)
-		(end 233.68 266.7)
+		(end 232.41 266.7)
 		(stroke
 			(width 0)
 			(type default)
@@ -13808,7 +13808,7 @@
 	)
 	(text "BW Surge Suppression"
 		(exclude_from_sim no)
-		(at 187.96 241.808 0)
+		(at 187.96 241.554 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16003,16 +16003,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 246.38) (xy 194.31 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "156c8311-6ea9-4976-bb70-0bed6faf94c8")
-	)
-	(wire
-		(pts
 			(xy 184.15 24.13) (xy 186.69 24.13)
 		)
 		(stroke
@@ -16423,7 +16413,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 251.46) (xy 214.63 251.46)
+			(xy 210.82 252.73) (xy 213.36 252.73)
 		)
 		(stroke
 			(width 0)
@@ -16760,16 +16750,6 @@
 			(type default)
 		)
 		(uuid "2c592e18-1e0a-448d-afbd-7ef97b05e0d3")
-	)
-	(wire
-		(pts
-			(xy 194.31 256.54) (xy 194.31 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cdb4cef-b6bc-4567-9ed8-ff2419f5f7ab")
 	)
 	(wire
 		(pts
@@ -17483,6 +17463,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 245.11) (xy 194.31 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ffca3ee-0bef-4342-9e1b-8268c3070f0d")
+	)
+	(wire
+		(pts
 			(xy 303.53 73.66) (xy 304.8 73.66)
 		)
 		(stroke
@@ -18043,7 +18033,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 254) (xy 227.33 251.46)
+			(xy 226.06 255.27) (xy 226.06 252.73)
 		)
 		(stroke
 			(width 0)
@@ -21713,7 +21703,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 251.46) (xy 222.25 251.46)
+			(xy 226.06 252.73) (xy 220.98 252.73)
 		)
 		(stroke
 			(width 0)
@@ -22490,6 +22480,16 @@
 			(type default)
 		)
 		(uuid "c3af1015-5c4d-4ba8-93a4-8158d9d3c2d7")
+	)
+	(wire
+		(pts
+			(xy 194.31 256.54) (xy 194.31 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4101f1b-c987-4bc2-b8ff-3e2a2fc69e4c")
 	)
 	(wire
 		(pts
@@ -25832,7 +25832,7 @@
 		(uuid "5fcf9ec9-fa88-4324-9dda-d53a746de481")
 	)
 	(label "V_IN_ISO"
-		(at 212.09 251.46 180)
+		(at 210.82 252.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27242,7 +27242,7 @@
 		(uuid "e04ddcbb-ff06-46e8-a7dd-fe9e88caaa2e")
 	)
 	(label "V_BW"
-		(at 194.31 246.38 180)
+		(at 194.31 245.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32265,7 +32265,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Bourns SMBJ20A-Q")
-		(at 218.44 251.46 0)
+		(at 217.17 252.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32275,7 +32275,7 @@
 		(dnp no)
 		(uuid "297cd52a-8081-4baf-b943-7fe323b5a952")
 		(property "Reference" "TVS2"
-			(at 218.44 248.666 0)
+			(at 217.17 249.936 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32285,7 +32285,7 @@
 			)
 		)
 		(property "Value" "SMBJ20A-Q"
-			(at 218.44 253.746 0)
+			(at 217.17 255.016 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32295,7 +32295,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Bourns SMBJ20"
-			(at 218.44 263.144 0)
+			(at 217.17 264.414 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32306,7 +32306,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SMBJ-Q.pdf"
-			(at 218.44 258.826 0)
+			(at 217.17 260.096 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32317,7 +32317,7 @@
 			)
 		)
 		(property "Description" "32.4V Clamp 18.6A Ipp Tvs Diode Surface Mount DO-214AA (SMB)"
-			(at 218.44 256.54 0)
+			(at 217.17 257.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32328,7 +32328,7 @@
 			)
 		)
 		(property "Part" "Bourns SMBJ20A-Q"
-			(at 218.44 261.112 0)
+			(at 217.17 262.382 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42440,7 +42440,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 227.33 254 0)
+		(at 226.06 255.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42450,7 +42450,7 @@
 		(dnp no)
 		(uuid "867908d8-1ea4-46e3-becb-04efa6be836a")
 		(property "Reference" "#PWR033"
-			(at 227.33 260.35 0)
+			(at 226.06 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42461,7 +42461,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 227.33 257.81 0)
+			(at 226.06 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42471,7 +42471,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 227.33 254 0)
+			(at 226.06 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42482,7 +42482,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 254 0)
+			(at 226.06 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42493,7 +42493,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 227.33 254 0)
+			(at 226.06 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42516,8 +42516,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Kemet A7C0KS107M1HAAS031_3")
-		(lib_id "mr-parts:Kemet A7C0KS107M1HAAS031")
+		(lib_id "mr-parts:Nichicon PCA1J470MCL1GS")
 		(at 194.31 252.73 270)
 		(unit 1)
 		(body_style 1)
@@ -42538,7 +42537,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "47uF"
 			(at 194.818 255.016 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42549,7 +42548,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mr-stuff:Kemet A7C0"
+		(property "Footprint" "mr-stuff:Nichicon PCA"
 			(at 187.452 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -42561,7 +42560,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4144_A7C0"
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pca.pdf"
 			(at 181.356 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -42572,7 +42571,7 @@
 				)
 			)
 		)
-		(property "Description" "100 µF 50 V Aluminum - Polymer Capacitors Radial, Can 31mOhm 4000 Hrs @ 125°C"
+		(property "Description" "47 µF 63 V Aluminum - Polymer Capacitors Radial, Can - SMD 28mOhm 4000 Hrs @ 125°C"
 			(at 183.642 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -42583,7 +42582,7 @@
 				)
 			)
 		)
-		(property "Part" "Kemet A7C0KS107M1HAAS031"
+		(property "Part" "Nichicon PCA1J470MCL1GS"
 			(at 185.166 252.73 0)
 			(hide yes)
 			(show_name no)
