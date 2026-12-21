@@ -12495,7 +12495,7 @@
 		)
 		(uuid "2bea50a7-6409-4323-bcb0-2bd3214f22e8")
 	)
-	(text "I2C Addr: 0x74"
+	(text "I^{2}C Addr: 0x74"
 		(exclude_from_sim no)
 		(at 203.2 122.682 0)
 		(effects
@@ -12537,7 +12537,7 @@
 		)
 		(uuid "4357c7d1-a9a7-4f2d-a450-95bc884c9281")
 	)
-	(text "NOTE: \nIS31FL373Ω is powered from the +5V rail to allow for higher voltage LEDs. The I2C bus operates\nnatively at 3.3V. This logic mismatch is validated. The minimum High-Level Input Voltage V{IH}\nof 1.4V. The 3.3V logic exceeds this threshold. A level shifter is intentionally omitted."
+	(text "NOTE: \nIS31FL3731 is powered from the +5V rail to allow for higher voltage LEDs. The I^{2}C bus operates\nnatively at 3.3V. This logic mismatch is validated. The minimum High-Level Input Voltage V{IH}\nof 1.4V. The 3.3V logic exceeds this threshold. A level shifter is intentionally omitted."
 		(exclude_from_sim no)
 		(at 157.226 126.238 0)
 		(effects
@@ -12634,7 +12634,7 @@
 	)
 	(text "Note: The script below creates an exclusion polygon to remove In1.Cu and In2.Cu pours under nets\nneeding 2.5mm spacing. The In1.Cu is 0.1mm below F.Cu, and while technically it's enough insulation\nwhen new, it can degrade over time. This forces a 2.5mm gap on the inner layers as well.\n\nRun this after editing the power components or traces.\n* exec(open(\"/Users/digimer/github/hardware/projects/compass-rose/scripts/fence_ship.py\").read())"
 		(exclude_from_sim no)
-		(at 16.256 243.078 0)
+		(at 14.986 241.554 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12676,7 +12676,7 @@
 		)
 		(uuid "bb9be96e-9718-49c8-8fb5-5d887ff2e12a")
 	)
-	(text "C21 (DNP) provided for optional\nCommon Mode EMI suppression\nIf used: Knowles Syfer 2211JA250102JKTSYX"
+	(text "C7 (DNP) provided for optional\nCommon Mode EMI suppression\nIf used: Knowles Syfer 2211JA250102JKTSYX"
 		(exclude_from_sim no)
 		(at 64.77 157.48 0)
 		(effects
@@ -12687,7 +12687,7 @@
 		)
 		(uuid "bee8bf1e-425a-44aa-b60e-e1198112b30e")
 	)
-	(text "C30 bridges the GND and +3.3V\nplanes near CPD1. The IS31 I2C\ntraces change layers here, and\nso change reference plane; their\nreturn current crosses between\nthe planes through C30 instead\nof at a capacitor ~66 mm away. \nA smaller loop picks up less VHF.\nPlace near CPD1's I2C vias."
+	(text "C16 bridges the GND and +3.3V\nplanes near CPD1. The IS31 I^{2}C\ntraces change layers here, and\nso change reference plane; their\nreturn current crosses between\nthe planes through C16 instead\nof at a capacitor ~66 mm away. \nA smaller loop picks up less VHF.\nPlace near CPD1's I^{2}C vias."
 		(exclude_from_sim no)
 		(at 221.488 101.092 0)
 		(effects
@@ -44373,7 +44373,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d783eac9-97e2-4a92-8569-d9b3c8e62430")
-		(property "Reference" "CPD2"
+		(property "Reference" "CPD1"
 			(at 203.2 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44524,7 +44524,7 @@
 		(instances
 			(project "Battery Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "CPD2")
+					(reference "CPD1")
 					(unit 1)
 				)
 			)
