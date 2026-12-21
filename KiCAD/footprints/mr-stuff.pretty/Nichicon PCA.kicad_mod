@@ -1,0 +1,282 @@
+(footprint "Nichicon PCA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Nichicon PCA, 8mm x 10mm (land: Nichicon CAT.8100N, conductive polymer, X 2.0 Y 3.5 a 3.0)")
+	(tags "Capacitor Polarised")
+	(property "Reference" "REF**"
+		(at 0 -5.2 0)
+		(layer "F.SilkS")
+		(uuid "433bf76d-bf1b-4924-b46f-f3b7224b707b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Nichicon PCA"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7c0f8ec9-bce0-40b7-bcad-0730b20ad306")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87ea5ca2-4a8f-48a4-a993-885677408e89")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f69017a6-9d9e-4822-94e7-2c1e767b95e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.25 -2.2)
+		(end -4.25 -1.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e5adcb23-5e15-485c-a7ad-442fb77af1f3")
+	)
+	(fp_line
+		(start -4.25 1.25)
+		(end -4.25 2.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f5d933f7-1d58-40d8-a50b-7cda066b32b0")
+	)
+	(fp_line
+		(start -4.25 2.2)
+		(end -2.2 4.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c3ee6d5d-a2ac-4048-a46f-22ba0b1cf1e2")
+	)
+	(fp_line
+		(start -2.2 -4.25)
+		(end -4.25 -2.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1e50fab-d578-4114-a263-60354b7d0425")
+	)
+	(fp_line
+		(start -2.2 -4.25)
+		(end 4.25 -4.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9209326f-2c97-4e9a-94f6-092cedd73c36")
+	)
+	(fp_line
+		(start -2.2 4.25)
+		(end 4.25 4.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a9e2c82-a223-4efe-9096-2f29110d7227")
+	)
+	(fp_line
+		(start 4.25 -4.25)
+		(end 4.25 -1.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "526d4f33-05ef-4625-94b6-50e6c8239321")
+	)
+	(fp_line
+		(start 4.25 4.25)
+		(end 4.25 1.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9b4a53d9-64b6-4307-ad9f-b0da97124ff0")
+	)
+	(fp_line
+		(start -5.5 -4.65)
+		(end 5.5 -4.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "304ea701-5289-45d6-9353-9d8a50d57b4a")
+	)
+	(fp_line
+		(start -5.5 4.65)
+		(end -5.5 -4.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "92fc49a3-8a9e-43d0-8fbc-bbafc471c7c9")
+	)
+	(fp_line
+		(start 5.5 -4.65)
+		(end 5.5 4.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c1aa3ad-c304-4a19-af5d-c35e6dc8577c")
+	)
+	(fp_line
+		(start 5.5 4.65)
+		(end -5.5 4.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "537793c2-7f7f-4acf-a540-bf418e13bd38")
+	)
+	(fp_line
+		(start -4.15 -2.15)
+		(end -4.15 2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "73dd97ef-6031-40a3-826a-11f448badfd6")
+	)
+	(fp_line
+		(start -4.15 2.15)
+		(end -2.15 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ec2dc008-0bff-4252-bb71-c6dbdbb36f50")
+	)
+	(fp_line
+		(start -2.15 -4.15)
+		(end -4.15 -2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a94b8d74-cd4a-4f63-b509-6ca1ea691d1b")
+	)
+	(fp_line
+		(start -2.15 4.15)
+		(end 4.15 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e29d74ac-4dc1-4ecd-a892-cce4fe1151da")
+	)
+	(fp_line
+		(start 4.15 -4.15)
+		(end -2.15 -4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6d7e9603-7888-4941-9a20-ab460e733628")
+	)
+	(fp_line
+		(start 4.15 4.15)
+		(end 4.15 -4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d458796a-7164-4fa1-b7df-87220f4acd05")
+	)
+	(fp_text user "+"
+		(at -4 -3.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "43bf20cc-5e9a-4988-8197-a4871bce3fdf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 5.45 0)
+		(layer "F.Fab")
+		(uuid "5be3c94c-bd88-4e6d-89c3-373f9d2ab86f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.25 0 90)
+		(size 2 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "db7232d8-e30f-432c-8576-d98364f2229c")
+	)
+	(pad "2" smd rect
+		(at 3.25 0 90)
+		(size 2 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a76186a3-9d5d-4aed-8e93-9917a33fabc8")
+	)
+	(embedded_fonts no)
+	(model "${MY_3DMODELS}/Nichicon PCA/PCA1J470MCL1GS.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
