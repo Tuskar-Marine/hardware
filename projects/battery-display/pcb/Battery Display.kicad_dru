@@ -1,0 +1,30 @@
+(version 1)
+
+# Battery Display Rev. B: three isolation domains (copied from the compass rose Rev. B, same circuit).
+#   Ship  (net class "Ship"): everything referenced to GND_SHIP (Breakwater side).
+#   USB   (net class "USB"):  everything referenced to USB_GND (USB-C connector side).
+#   Logic (no class needed):  everything else, referenced to GND.
+# A net with no class counts as Logic, so a new net that is forgotten is kept
+# 2.5 mm away from the Ship and USB sides and shows up in DRC.
+#
+# Barrier 2.5 mm (same as the helm controller and compass rose): the need is
+# a 1.5 kV impulse (about 1 mm of air) and a few tens of volts steady; the rest is
+# margin against salt film. No part needs an exception at 2.5 mm (smallest
+# cross-barrier pad gaps on the compass rose: C21 3.50 mm, IDCB1 3.74 mm; same parts here).
+#
+# Later rules override earlier ones.
+
+# Nets that Breakwater can lift to about 45-55 V for microseconds during a surge.
+(rule "Surge nets"
+  (constraint clearance (min 0.6mm))
+  (condition "A.NetName == 'V_RAW' || A.NetName == '/V_BW' || A.NetName == '/V_IN_ISO'"))
+
+# Barrier 1: Ship to everything that is not Ship (Logic and USB).
+(rule "Barrier: Ship"
+  (constraint clearance (min 2.5mm))
+  (condition "A.hasNetclass('Ship') && !B.hasNetclass('Ship')"))
+
+# Barrier 2: USB to everything that is not USB (Logic and Ship).
+(rule "Barrier: USB"
+  (constraint clearance (min 2.5mm))
+  (condition "A.hasNetclass('USB') && !B.hasNetclass('USB')"))

@@ -9,7 +9,7 @@
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
         "board_outline_line_width": 0.05,
-        "copper_line_width": 0.2,
+        "copper_line_width": 0.254,
         "copper_text_italic": false,
         "copper_text_size_h": 1.5,
         "copper_text_size_v": 1.5,
@@ -39,18 +39,18 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.8,
-          "width": 1.8
+          "drill": 4.3,
+          "height": 4.3,
+          "width": 4.3
         },
-        "silk_line_width": 0.125,
+        "silk_line_width": 0.15,
         "silk_text_italic": false,
         "silk_text_size_h": 1.0,
         "silk_text_size_v": 1.0,
-        "silk_text_thickness": 0.125,
+        "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [
@@ -62,8 +62,8 @@
       ],
       "drc_exclusions": [
         [
-          "missing_courtyard|143900000|108400000|7c79160a-373e-4238-9aef-fcdf00b654a1|00000000-0000-0000-0000-000000000000",
-          ""
+          "missing_courtyard|117494377|70716477|bed58163-871f-4908-b31a-968d2d6c179e|00000000-0000-0000-0000-000000000000",
+          "Graphic, not a part."
         ]
       ],
       "meta": {
@@ -105,9 +105,9 @@
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
-        "npth_inside_courtyard": "warning",
+        "npth_inside_courtyard": "ignore",
         "padstack": "warning",
-        "pth_inside_courtyard": "warning",
+        "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
@@ -135,21 +135,21 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.1,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.3,
+        "min_hole_to_hole": 0.45,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
-        "min_text_height": 0.762,
-        "min_text_thickness": 0.125,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.15,
         "min_track_width": 0.127,
-        "min_via_annular_width": 0.09,
+        "min_via_annular_width": 0.15,
         "min_via_diameter": 0.48,
         "solder_mask_to_copper_clearance": 0.15,
         "use_height_for_length_calcs": true
@@ -257,7 +257,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "4.1"
+      "sch_revision": "Rev. B"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -526,23 +526,23 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.254,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       },
       {
-        "name": "Chassis",
+        "name": "Ship",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
       {
-        "name": "Isolated",
+        "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -554,328 +554,76 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "Chassis",
+        "netclass": "Ship",
         "pattern": "GND_SHIP"
       },
       {
-        "netclass": "Chassis",
+        "netclass": "Ship",
         "pattern": "+5V_SHIP"
       },
       {
-        "netclass": "Chassis",
+        "netclass": "Ship",
         "pattern": "V_RAW"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "/N2K_CAN_H"
+        "netclass": "Ship",
+        "pattern": "/V_BW"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "/N2K_CAN_L"
+        "netclass": "Ship",
+        "pattern": "/V_IN_ISO"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "Net-(CMC1-I1)"
+        "netclass": "Ship",
+        "pattern": "/BW_OK"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "Net-(CMC1-I2)"
+        "netclass": "Ship",
+        "pattern": "/POWER_CYCLE"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "Net-(IDCB1-+VIN)"
+        "netclass": "Ship",
+        "pattern": "/CAN+"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "Net-(J4-Pin_1)"
+        "netclass": "Ship",
+        "pattern": "/CAN-"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "Net-(PTC2-Pad2)"
+        "netclass": "Ship",
+        "pattern": "Net-(OI1-A)"
       },
       {
-        "netclass": "Chassis",
-        "pattern": "Net-(SD1-A)"
-      },
-      {
-        "netclass": "Chassis",
+        "netclass": "Ship",
         "pattern": "unconnected-(IDCB1-R.C.-Pad3)"
       },
       {
-        "netclass": "Isolated",
-        "pattern": "+3.3V"
+        "netclass": "USB",
+        "pattern": "USB_GND"
       },
       {
-        "netclass": "Isolated",
-        "pattern": "+5V"
+        "netclass": "USB",
+        "pattern": "/USB*"
       },
       {
-        "netclass": "Isolated",
-        "pattern": "/BOARD_I2C_SCL"
+        "netclass": "USB",
+        "pattern": "/VBUS*"
       },
       {
-        "netclass": "Isolated",
-        "pattern": "/BOARD_I2C_SDA"
+        "netclass": "USB",
+        "pattern": "Net-(USBRV1-*"
       },
       {
-        "netclass": "Isolated",
-        "pattern": "/CA1"
+        "netclass": "USB",
+        "pattern": "Net-(UTU1-*"
       },
       {
-        "netclass": "Isolated",
-        "pattern": "/CA2"
+        "netclass": "USB",
+        "pattern": "unconnected-(USBRV1-*"
       },
       {
-        "netclass": "Isolated",
-        "pattern": "/CA3"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CA4"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CA5"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CA6"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CA7"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CA8"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CA9"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB1"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB2"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB3"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB4"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB5"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB6"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB7"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB8"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/CB9"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/DEBUG_SWCLK"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/DEBUG_SWDIO"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/DISPLAY_ON_IN"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/DISPLAY_ON_IN_PLUG"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/IS31_I2C_SCL"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/IS31_I2C_SDA"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/IS31_INTB_OUT"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/LCD_BL_BLUE_OUT"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/LCD_BL_GREEN_OUT"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/LCD_BL_RED_OUT"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/LCD_PGDOWN_IN"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/LCD_PGDOWN_IN_PLUG"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/LCD_PGUP_IN"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/LCD_PGUP_IN_PLUG"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/N2K_FDCAN_RX"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/N2K_FDCAN_TX"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/NRST"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/OSC_IN"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/OSC_OUT"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/RS232_RX"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/RS232_TX"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/USART1_RX"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "/USART1_TX"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "GND"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(CPD1-C_FILT)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(CPD1-R_EXT)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(LCD2-A-BLUE)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(LCD2-A-GREEN)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(LCD2-A-RED)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(LCD2-SCL)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(LCD2-SDA)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(LS1-EN)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q10-D)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q10-G)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q11-D)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q11-G)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q12-G)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q7-D)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q7-G)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q8-G)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(Q9-D)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(RST1-C1+)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(RST1-C1-)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(RST1-C2+)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(RST1-C2-)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(RST1-VS+)"
-      },
-      {
-        "netclass": "Isolated",
-        "pattern": "Net-(RST1-VS-)"
+        "netclass": "USB",
+        "pattern": "unconnected-(UTU1-*"
       }
     ]
   },
@@ -1051,7 +799,7 @@
         "uuid": "66b9b57f-ad5a-4774-9c04-72011a45113c"
       }
     ],
-    "used_designators": "Q2,Q4,Q6",
+    "used_designators": "CP1",
     "variants": []
   },
   "sheets": [
