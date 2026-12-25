@@ -9,7 +9,7 @@
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
         "board_outline_line_width": 0.05,
-        "copper_line_width": 0.2,
+        "copper_line_width": 0.254,
         "copper_text_italic": false,
         "copper_text_size_h": 1.5,
         "copper_text_size_v": 1.5,
@@ -43,14 +43,14 @@
           "height": 4.3,
           "width": 4.3
         },
-        "silk_line_width": 0.125,
+        "silk_line_width": 0.15,
         "silk_text_italic": false,
         "silk_text_size_h": 1.0,
         "silk_text_size_v": 1.0,
         "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.254
         }
       },
       "diff_pair_dimensions": [
@@ -60,7 +60,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "missing_courtyard|111794377|113116477|7078ab3a-d946-421f-8d6b-e2146c964da9|00000000-0000-0000-0000-000000000000",
+          "Graphic, not a part."
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -503,7 +508,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Throttle LED Board.kicad_pro",
+    "filename": "3x 7-Segment Display.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -521,7 +526,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.254,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -708,18 +713,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Throttle LED Board.kicad_sch",
-        "name": "Throttle LED Board",
+        "filename": "3x 7-Segment Display.kicad_sch",
+        "name": "3x 7-Segment Display",
         "uuid": "66b9b57f-ad5a-4774-9c04-72011a45113c"
       }
     ],
-    "used_designators": "IDC1",
+    "used_designators": "SSD1-3,IDC1",
     "variants": []
   },
   "sheets": [
     [
       "66b9b57f-ad5a-4774-9c04-72011a45113c",
-      "Throttle LED Board"
+      "3x 7-Segment Display"
     ]
   ],
   "text_variables": {},
