@@ -1,0 +1,5 @@
+(version 1)
+
+(rule "31-50 V nets: 0.6 mm (IPC-2221 B2)"
+  (condition "A.NetName == '/+27V' || A.NetName == '/+27V_IN'")
+  (constraint clearance (min 0.6mm)))
