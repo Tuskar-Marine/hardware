@@ -60,48 +60,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "clearance|193758524|286900000|b3c1b5d1-512e-4171-8e56-f8387f559ccc|b2c5151c-d65b-4b3b-9a55-66af1b8488c6",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|195143524|286900000|6cc26d9c-2830-4d86-860f-bd0c55c1185b|b2c5151c-d65b-4b3b-9a55-66af1b8488c6",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|196528524|286900000|6cc26d9c-2830-4d86-860f-bd0c55c1185b|7651cfb7-9bf1-49c9-943e-fd62a8863d2a",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|197913524|286900000|c11dc42b-9ae5-4cfb-94bf-3e6abcd58d86|7651cfb7-9bf1-49c9-943e-fd62a8863d2a",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|199298524|286900000|c11dc42b-9ae5-4cfb-94bf-3e6abcd58d86|a276ce89-f656-4cc1-ad32-f25103899214",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|200683524|286900000|b9826b8f-ec80-43ac-94a9-1407b454cdc3|a276ce89-f656-4cc1-ad32-f25103899214",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|202068524|286900000|b9826b8f-ec80-43ac-94a9-1407b454cdc3|d04de60c-c02b-4582-9124-d4a88b1fcb3a",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|203453524|286900000|9011b724-3fbc-45e8-ae09-9c7e6137bb17|d04de60c-c02b-4582-9124-d4a88b1fcb3a",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|204838524|286900000|9011b724-3fbc-45e8-ae09-9c7e6137bb17|cf1efdc2-66f1-4b17-a404-29becdd69923",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ],
-        [
-          "clearance|211763524|286900000|b8cce24a-fe92-4561-b4b6-17650a297981|728524e8-5b55-45df-bbd5-6b6b68a3579c",
-          "Connector geometry. Stacked DB15 facing rows are 3.92 mm apart with a half-pitch offset, giving 2.4325 mm as the geometric maximum"
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -136,7 +95,7 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
+        "missing_courtyard": "warning",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
@@ -145,15 +104,15 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "ignore",
-        "silk_over_copper": "ignore",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
-        "text_height": "ignore",
+        "text_height": "warning",
         "text_on_edge_cuts": "error",
-        "text_thickness": "ignore",
+        "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -171,21 +130,21 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.15,
+        "min_clearance": 0.1,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.3,
+        "min_hole_to_hole": 0.45,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
-        "min_text_height": 0.762,
-        "min_text_thickness": 0.125,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.15,
         "min_track_width": 0.127,
-        "min_via_annular_width": 0.09,
+        "min_via_annular_width": 0.15,
         "min_via_diameter": 0.48,
         "solder_mask_to_copper_clearance": 0.15,
         "use_height_for_length_calcs": true
@@ -295,7 +254,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.8.0"
+      "sch_revision": "Rev. C"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -1773,7 +1732,7 @@
         "uuid": "66b9b57f-ad5a-4774-9c04-72011a45113c"
       }
     ],
-    "used_designators": "Q10,Q12,Q14",
+    "used_designators": "FB2,ZT1-4,CPD2,UTU1,TP1,TP7,TP11-12,OI9-10,BW1-3,ROM3-4,J1,IDC1,L2,USBRV1,ICT4,DI1,LVR5-6,TVS1-2,F2,Q10,Q12,Q14,IDCB2,#PWR3,#PWR5,#PWR7-8,#PWR17,#PWR22,#PWR25-26,#PWR34,#PWR44,#PWR49-50,#PWR52,#PWR58-60,#PWR64,#PWR66,#PWR70-77,#PWR86-87,#PWR101-102,#PWR168,#PWR171,#PWR175,#PWR183,#PWR190-196,#PWR198-199,#PWR203,#PWR205,#PWR212,#PWR241,#PWR246-247,#PWR250,#PWR264,#PWR276,#PWR279-281,#PWR300,#PWR303,#PWR310-347,SW3-4,C9,C11-18,C47-51,C91-112,R21-32,R36-37,R45,R47,R49,R51,R78-107,R112-134,H10-17,#FLG2,#FLG13,#FLG16-18,#FLG20,#FLG24",
     "variants": []
   },
   "sheets": [
