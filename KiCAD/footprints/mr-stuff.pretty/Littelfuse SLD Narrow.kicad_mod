@@ -1,0 +1,148 @@
+(footprint "Littelfuse SLD Narrow"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "P600")
+	(tags "TVS Diode")
+	(property "Reference" "REF**"
+		(at 0 -5.6 0)
+		(layer "F.SilkS")
+		(uuid "98cbc156-8815-4ed3-ae69-d07c3cb36425")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Littelfuse SLD Narrow"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "044cb86a-dbe5-4ac9-8ff9-66674e049287")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_sld_datasheet.pdf?assetguid=fce36256-f340-4c99-9aec-ae774cb2d1d8"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "65aeaabf-5267-498f-a968-c84b551f6a26")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2704a75-5c0d-4d97-b45f-978c9a9c5110")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.5 0)
+		(end -6.2 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81e9316d-4fb6-4877-bd52-8ac00bcba640")
+	)
+	(fp_line
+		(start -2.4 -4.5)
+		(end -4.5 -2.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be4a9459-4342-4c59-ba91-3b66c979ef65")
+	)
+	(fp_line
+		(start 6.2 0)
+		(end 4.5 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "523ac3b7-5782-46a9-b3cf-d67a584250ef")
+	)
+	(fp_rect
+		(start -4.5 -4.5)
+		(end 4.5 4.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8f88cb77-ed2a-46f7-ad79-f88d9496da59")
+	)
+	(fp_rect
+		(start -2.25 -4.5)
+		(end -1.6 4.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "e15dba92-4665-4b1a-8b7f-c9af97f3ce73")
+	)
+	(fp_rect
+		(start -10 -4.75)
+		(end 10 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a4095f13-12c7-4167-adfc-5d4296e96433")
+	)
+	(pad "1" thru_hole circle
+		(at -8 0)
+		(size 3 3)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e635242f-3690-4f5e-a14a-ea8eb563a0ee")
+	)
+	(pad "2" thru_hole circle
+		(at 8 0)
+		(size 3 3)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "04b2e3e9-864f-47d3-ba5b-640831d7e084")
+	)
+	(embedded_fonts no)
+	(model "${MY_3DMODELS}/Littelfuse SLD30U-017/Littelfuse_SLD_Narrow_P16.0.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
