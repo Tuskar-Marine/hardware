@@ -1,0 +1,190 @@
+(footprint "Bourns SRP2512PA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SRP2512-D")
+	(tags "Inductor")
+	(property "Reference" "REF**"
+		(at 0 -2.1 0)
+		(layer "F.SilkS")
+		(uuid "e14920be-28d7-4c27-85fc-9b4e85257efe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Bourns SRP2512PA"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d1155d0b-78ba-4b9d-a71f-bc1160299f95")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0ec748e8-39f9-4dfb-8637-d7667878158f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6fc88549-9369-4fc8-a3d1-5a7db60c550c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.25 1)
+		(end 1.25 1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1ff9262a-c8ff-4916-9836-7a2e158fddbc")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end -1.25 -1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2cafa63-c915-4b64-9436-e42b2917c408")
+	)
+	(fp_line
+		(start -2.1 -1.35)
+		(end 2.1 -1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0c405c60-0622-49b9-9e47-949eb1f7c389")
+	)
+	(fp_line
+		(start -2.1 1.35)
+		(end -2.1 -1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c883a42c-f662-49f3-955f-fe05c6085f96")
+	)
+	(fp_line
+		(start 2.1 -1.35)
+		(end 2.1 1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c6dcec29-496f-43f2-9dbb-6375dc67d1e9")
+	)
+	(fp_line
+		(start 2.1 1.35)
+		(end -2.1 1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "be18b80a-cb7d-46d5-8e73-fca24b4bdfa4")
+	)
+	(fp_line
+		(start -1.25 -1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3bcc013e-7314-4808-bbe3-5a48c18aa189")
+	)
+	(fp_line
+		(start -1.25 1)
+		(end -1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eeae6933-c9e6-40e2-9b9f-969cd47ad5fe")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4b90fc95-24f0-4f1a-8e06-da5070828705")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end -1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "20a09178-8b74-41fd-8687-a4e81bbfe233")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.3 0)
+		(layer "F.Fab")
+		(uuid "e8f37639-7a19-4cb7-b044-84aabd05abe8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.05 0)
+		(size 1.6 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fee52723-f5e7-468b-87cd-25f601d7ba4a")
+	)
+	(pad "2" smd rect
+		(at 1.05 0)
+		(size 1.6 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fe7076cd-7b98-4afa-9dc7-0e419d3ba040")
+	)
+	(embedded_fonts no)
+	(model "${MY_3DMODELS}/Bourns SRP2512PA/SRP2512PA-2R2M_black.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

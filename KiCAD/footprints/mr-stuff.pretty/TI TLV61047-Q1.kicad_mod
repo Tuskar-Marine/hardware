@@ -1,0 +1,192 @@
+(footprint "TI TLV61047-Q1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(tags "TLV61047QDDCRQ1 ")
+	(property "Value" "DDC0005A-IPC_A"
+		(at 0 2.59 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6e2bf902-b63b-4ee1-9e5e-5d5e4a2e6638")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "08aeabd0-c5a8-434c-9e0d-16bdee0b6400")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da70254c-44cf-4a21-9bfe-7ef9db95b33e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "322abec8-eec4-4c8e-9d71-f092b33cf4c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.425 -1.525001)
+		(end 0.425 -1.525001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "871a69fc-581d-488e-a736-7557fc65e3ec")
+	)
+	(fp_line
+		(start -0.425 1.525001)
+		(end 0.425 1.525001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ffbff713-77a0-4a1f-9f83-ff7a1a739fec")
+	)
+	(fp_line
+		(start 0.875 0.275001)
+		(end 0.875 -0.275001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "095503d0-134d-4f56-ad06-e824ddaebab8")
+	)
+	(fp_line
+		(start -0.875 -1.525001)
+		(end 0.875 -1.525001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f6f374e7-8c47-4e92-84cf-0155dff50d52")
+	)
+	(fp_line
+		(start -0.875 1.525001)
+		(end -0.875 -1.525001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4b7502e3-dbb1-463b-95e2-06831c390d1b")
+	)
+	(fp_line
+		(start -0.875 1.525001)
+		(end 0.875 1.525001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "60ce72c2-6e34-4bf1-9ebe-a8ed95a57647")
+	)
+	(fp_line
+		(start 0.875 1.525001)
+		(end 0.875 -1.525001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d682c430-8b6d-4aee-b032-23b6e0d18ae1")
+	)
+	(fp_text user "*"
+		(at -2.42 -0.63 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "bbdc048a-1056-4a25-9c51-e744eb2cd944")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d86cc349-95ff-476a-a66a-f3482714a671")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.35 -0.950001)
+		(size 1.1 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "af1048b8-008b-4b2d-8612-c2e0de65cc5a")
+	)
+	(pad "2" smd rect
+		(at -1.35 0)
+		(size 1.1 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "43c9dba6-8e51-4bd8-81a2-4556e2529c74")
+	)
+	(pad "3" smd rect
+		(at -1.35 0.950001)
+		(size 1.1 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "04d92745-8ff3-49ea-b6f4-4d67aa2f311e")
+	)
+	(pad "4" smd rect
+		(at 1.35 0.950001)
+		(size 1.1 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e222fdab-8dba-4ee0-b405-562f6df89916")
+	)
+	(pad "5" smd rect
+		(at 1.35 -0.950001)
+		(size 1.1 0.599999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8f4642ff-e374-4e32-a03e-c83c39faad12")
+	)
+	(embedded_fonts no)
+	(model "${MY_3DMODELS}/TI TLV61047-Q1/DDC0005A.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
