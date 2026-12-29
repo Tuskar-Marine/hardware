@@ -14792,6 +14792,128 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Molex 0022013027"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "PLG"
+				(at 0 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0022013027"
+				(at 0 -2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -18.542 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/22013027?display=pdf"
+				(at 0 -11.176 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Molex 0022013027"
+				(at 0 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Note" "BoM Part to go with Molex 0022112022"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Molex 0022013027_1_1"
+				(polyline
+					(pts
+						(xy -1.778 0.762) (xy -1.778 -1.27) (xy -1.016 -1.27) (xy -1.016 -0.762) (xy 1.016 -0.762) (xy 1.016 -1.27)
+						(xy 1.778 -1.27) (xy 1.778 0.762) (xy -1.778 0.762)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -0.7558 0.2606)
+					(end -0.2478 -0.2474)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type color)
+						(color 255 255 255 1)
+					)
+				)
+				(rectangle
+					(start 0.2602 0.2606)
+					(end 0.7682 -0.2474)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type color)
+						(color 255 255 255 1)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Molex 0022013037"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -14921,6 +15043,175 @@
 					(fill
 						(type color)
 						(color 255 255 255 1)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mr-parts:Molex 0022112022"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "HDR"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0022112022"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112022_sd.pdf"
+				(at 0.254 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Connector Header Through Hole 2 position 0.100\" (2.54mm)"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Molex 0022112022"
+				(at 0 -11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Molex 0022112022_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -1.234)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -17654,302 +17945,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:Phoenix Contact 1862411"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TB"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "1862411"
-				(at 0 -8.128 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Phoenix Contact 1862411"
-				(at 0 -11.176 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.phoenixcontact.com/us/products/1862411/pdf"
-				(at 0 -13.462 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "2 Position Wire to Board Terminal Block 45° (135°) Angle with Board 0.197\" (5.00mm) Through Hole"
-				(at 0 -16.256 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Phoenix Contact 1862411"
-				(at 0 -18.542 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "1862411"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CONN_1862411"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Phoenix Contact 1862411_1_1"
-				(rectangle
-					(start -3.81 6.35)
-					(end 3.81 -6.35)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 3.81) (xy 0 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 1.27) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -3.81) (xy 0 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 3.81) (xy -2.54 1.27) (xy -1.27 1.27) (xy -1.27 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -2.54 -3.81) (xy -1.27 -3.81) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 2.54)
-					(radius 1.7961)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 -2.54)
-					(radius 1.7961)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "1"
-					(at 1.27 2.54 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-							(color 0 100 100 1)
-						)
-					)
-				)
-				(text "2"
-					(at 1.27 -2.54 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-							(color 0 100 100 1)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 3.81 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -3.81 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -29641,8 +29636,8 @@
 		(uuid "c3c86490-0b7b-4291-a92b-ccfb847fae47")
 	)
 	(rectangle
-		(start 567.055 243.205)
-		(end 614.68 298.45)
+		(start 567.69 259.715)
+		(end 655.32 300.99)
 		(stroke
 			(width 0)
 			(type default)
@@ -29747,16 +29742,6 @@
 			(type none)
 		)
 		(uuid "fc3db3a9-38f2-486a-9316-263131e28b9f")
-	)
-	(text "E-Stop Pin X2+"
-		(exclude_from_sim no)
-		(at 590.804 266.954 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0a01c2d2-3551-4ad0-a954-e925e4d676ba")
 	)
 	(text "(DAC)"
 		(exclude_from_sim no)
@@ -29879,9 +29864,9 @@
 		)
 		(uuid "36b42954-8e6d-4d70-8c6a-f298fa635e67")
 	)
-	(text "TBs used to enforce domain \nclearances and prevent creepage."
+	(text "Independent headers used to enable domain clearances and prevent creepage."
 		(exclude_from_sim no)
-		(at 567.944 294.132 0)
+		(at 568.452 298.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29933,6 +29918,26 @@
 			(justify left top)
 		)
 		(uuid "4f9c5377-8c4a-4d35-b7ef-28a4adfd8ace")
+	)
+	(text "E-Stop Pin X1-"
+		(exclude_from_sim no)
+		(at 589.534 282.194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "50a33ed2-313d-4e2a-aaff-f7f03a53759b")
+	)
+	(text "E-Stop Pin X2+"
+		(exclude_from_sim no)
+		(at 589.534 277.114 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "54a8bb74-2a57-45aa-9209-602b6295bcc7")
 	)
 	(text "CAN Transceiver Isolated Supply - M5KW"
 		(exclude_from_sim no)
@@ -30441,14 +30446,14 @@
 		)
 		(uuid "d935db46-d7c9-4bbf-befc-e125e1b30074")
 	)
-	(text "E-Stop Terminal Blocks"
+	(text "E-Stop Headers"
 		(exclude_from_sim no)
-		(at 567.182 241.3 0)
+		(at 567.69 258.826 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
 		(uuid "d9d59f54-ccfb-4c1f-bed8-c16ca60b6176")
 	)
@@ -30462,16 +30467,6 @@
 			(justify left bottom)
 		)
 		(uuid "d9fe5a98-c5de-4815-973b-7fb0150b7b95")
-	)
-	(text "E-Stop Pin X1-"
-		(exclude_from_sim no)
-		(at 590.804 272.034 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "dda26fee-91a1-4380-b7fc-8cc6781c2b6a")
 	)
 	(text "DJ7091Y-2.3-11\nPin 11: Controller +12V\nPin 12: High Speed\nPin 22: Low Speed\nPin 33: CANbus High\nPin 34: CANbus Low"
 		(exclude_from_sim no)
@@ -30948,12 +30943,6 @@
 		(uuid "235028fb-c388-4a3f-940c-66134e69448a")
 	)
 	(junction
-		(at 582.93 284.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "274c977d-a511-4dd4-b13a-421de83062e4")
-	)
-	(junction
 		(at 185.42 449.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -31422,12 +31411,6 @@
 		(uuid "695f5434-12b1-46ab-8c75-ab296ebfe62c")
 	)
 	(junction
-		(at 582.93 251.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a0122db-6371-468d-81c9-ae186c277b01")
-	)
-	(junction
 		(at 293.37 426.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -31486,12 +31469,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7252e250-bcf8-45f9-b368-1084ed328d95")
-	)
-	(junction
-		(at 581.66 265.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "72fecbae-3b96-4204-9686-1c6e642b7de6")
 	)
 	(junction
 		(at 631.19 344.17)
@@ -31690,12 +31667,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8786bebd-2662-4a62-aef5-d1ab4092fce0")
-	)
-	(junction
-		(at 581.66 273.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87a28106-0785-4a5b-9a67-b556f3afaa94")
 	)
 	(junction
 		(at 506.73 287.02)
@@ -32026,12 +31997,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be9607a2-35e1-42b0-8487-80e27baf38e0")
-	)
-	(junction
-		(at 582.93 256.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf919926-e87d-425d-ba1a-929848a0d987")
 	)
 	(junction
 		(at 496.57 147.32)
@@ -32524,12 +32489,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8f8ddf5-d670-47d7-b20d-661895f7ee1b")
-	)
-	(junction
-		(at 582.93 289.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f91b542b-b28a-4bcf-aa0f-581562b7125b")
 	)
 	(junction
 		(at 739.14 344.17)
@@ -33635,16 +33594,6 @@
 	)
 	(wire
 		(pts
-			(xy 580.39 251.46) (xy 582.93 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dd13567-52c0-4fb1-88cc-c43108acdc77")
-	)
-	(wire
-		(pts
 			(xy 177.8 431.8) (xy 185.42 431.8)
 		)
 		(stroke
@@ -34015,16 +33964,6 @@
 	)
 	(wire
 		(pts
-			(xy 582.93 256.54) (xy 585.47 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "153c496f-5c0d-4a51-a81e-b470d26846d9")
-	)
-	(wire
-		(pts
 			(xy 135.89 149.86) (xy 139.7 149.86)
 		)
 		(stroke
@@ -34032,16 +33971,6 @@
 			(type default)
 		)
 		(uuid "158eb42c-bf48-4038-b84f-7d723dee765b")
-	)
-	(wire
-		(pts
-			(xy 581.66 265.43) (xy 581.66 267.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "159d413d-9f60-43cf-ae7f-1cfab19b87f9")
 	)
 	(wire
 		(pts
@@ -34272,6 +34201,16 @@
 			(type default)
 		)
 		(uuid "18aadbe0-dc72-472c-9a2c-2a6ded6cb05d")
+	)
+	(wire
+		(pts
+			(xy 579.12 278.13) (xy 600.71 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18d79057-e6fc-4be2-93e0-766c307999ba")
 	)
 	(wire
 		(pts
@@ -35015,16 +34954,6 @@
 	)
 	(wire
 		(pts
-			(xy 580.39 265.43) (xy 581.66 265.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23448ee7-79bc-4d11-be16-1bde04a89101")
-	)
-	(wire
-		(pts
 			(xy 63.5 88.9) (xy 68.58 88.9)
 		)
 		(stroke
@@ -35252,16 +35181,6 @@
 			(type default)
 		)
 		(uuid "27a85fe0-5059-43c1-b8a3-9d92bcc4aa9e")
-	)
-	(wire
-		(pts
-			(xy 582.93 251.46) (xy 585.47 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27d49fa1-77b2-4bf1-bab8-d4a80cbd947e")
 	)
 	(wire
 		(pts
@@ -36565,16 +36484,6 @@
 	)
 	(wire
 		(pts
-			(xy 580.39 287.02) (xy 582.93 287.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bb4c259-3ab5-440d-927d-c03edfad1c8a")
-	)
-	(wire
-		(pts
 			(xy 168.91 330.2) (xy 168.91 328.93)
 		)
 		(stroke
@@ -36692,16 +36601,6 @@
 			(type default)
 		)
 		(uuid "3d1e7ad5-8798-454a-b6e1-366447ea01b5")
-	)
-	(wire
-		(pts
-			(xy 580.39 273.05) (xy 581.66 273.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d1ee4da-0eb7-4b94-bbd2-ec08904994a4")
 	)
 	(wire
 		(pts
@@ -37215,6 +37114,16 @@
 	)
 	(wire
 		(pts
+			(xy 598.17 293.37) (xy 600.71 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "459c8fa9-dd9e-4c6d-bb6a-cb649fa363a6")
+	)
+	(wire
+		(pts
 			(xy 204.47 322.58) (xy 210.82 322.58)
 		)
 		(stroke
@@ -37272,16 +37181,6 @@
 			(type default)
 		)
 		(uuid "46417437-1ed3-4880-87dc-7822dd70a77e")
-	)
-	(wire
-		(pts
-			(xy 580.39 256.54) (xy 582.93 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4659e8b3-af42-4ac1-84d5-0d08f972f700")
 	)
 	(wire
 		(pts
@@ -37942,16 +37841,6 @@
 			(type default)
 		)
 		(uuid "505008d0-1883-4b47-965b-451f5ed89a14")
-	)
-	(wire
-		(pts
-			(xy 581.66 267.97) (xy 580.39 267.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "505896c6-effe-46e9-97b6-69ed66af8266")
 	)
 	(wire
 		(pts
@@ -39025,16 +38914,6 @@
 	)
 	(wire
 		(pts
-			(xy 580.39 284.48) (xy 582.93 284.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63a9ce41-4f35-42dc-a85d-a99df09609c6")
-	)
-	(wire
-		(pts
 			(xy 386.08 400.05) (xy 387.35 400.05)
 		)
 		(stroke
@@ -39292,16 +39171,6 @@
 			(type default)
 		)
 		(uuid "67d64b85-4fc0-4e57-967a-2b128d1fa4da")
-	)
-	(wire
-		(pts
-			(xy 582.93 287.02) (xy 582.93 289.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68727be9-41b5-40b3-97d1-9333aee5a670")
 	)
 	(wire
 		(pts
@@ -41125,16 +40994,6 @@
 	)
 	(wire
 		(pts
-			(xy 582.93 254) (xy 582.93 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8287e866-250f-48c7-92cc-28b60e2f5f47")
-	)
-	(wire
-		(pts
 			(xy 353.06 260.35) (xy 355.6 260.35)
 		)
 		(stroke
@@ -41785,16 +41644,6 @@
 	)
 	(wire
 		(pts
-			(xy 580.39 248.92) (xy 582.93 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d44554b-ab69-491c-b2cc-7f8dcdb89c7c")
-	)
-	(wire
-		(pts
 			(xy 518.16 459.74) (xy 520.7 459.74)
 		)
 		(stroke
@@ -42252,16 +42101,6 @@
 			(type default)
 		)
 		(uuid "9463595e-6e45-4af2-a5ce-bcb6493879ae")
-	)
-	(wire
-		(pts
-			(xy 582.93 248.92) (xy 582.93 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "948dd4c5-e226-41da-908c-ad5c6d62e3b5")
 	)
 	(wire
 		(pts
@@ -43515,6 +43354,16 @@
 	)
 	(wire
 		(pts
+			(xy 598.17 267.97) (xy 600.71 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9f1d9eb-a578-4060-857c-4411bd25e8f0")
+	)
+	(wire
+		(pts
 			(xy 742.95 367.03) (xy 745.49 367.03)
 		)
 		(stroke
@@ -43772,6 +43621,16 @@
 			(type default)
 		)
 		(uuid "af6d4bcd-ce31-4bb9-9982-bc7d7cf2ff83")
+	)
+	(wire
+		(pts
+			(xy 598.17 290.83) (xy 600.71 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af9ea1e4-5226-4140-93cc-b7e6c4771aa4")
 	)
 	(wire
 		(pts
@@ -44142,16 +44001,6 @@
 			(type default)
 		)
 		(uuid "b5aac909-5ace-48ee-8b9a-ae558a3491cf")
-	)
-	(wire
-		(pts
-			(xy 580.39 254) (xy 582.93 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5cb0fd6-8067-4052-af0f-9d3d765b4101")
 	)
 	(wire
 		(pts
@@ -44575,16 +44424,6 @@
 	)
 	(wire
 		(pts
-			(xy 581.66 273.05) (xy 581.66 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd9ce6db-6744-4b96-85a4-39b17ff305d0")
-	)
-	(wire
-		(pts
 			(xy 487.68 430.53) (xy 487.68 424.18)
 		)
 		(stroke
@@ -44872,16 +44711,6 @@
 			(type default)
 		)
 		(uuid "c16a167d-5717-4c69-9f03-5501c14faffe")
-	)
-	(wire
-		(pts
-			(xy 581.66 270.51) (xy 580.39 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1ba3498-c35f-410d-bf00-d3edfe03cacf")
 	)
 	(wire
 		(pts
@@ -45312,16 +45141,6 @@
 			(type default)
 		)
 		(uuid "c7412db7-249c-4558-b338-283d2b0f6cd6")
-	)
-	(wire
-		(pts
-			(xy 580.39 281.94) (xy 582.93 281.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c749abfe-3b71-4e19-a84e-1b0fb37fb685")
 	)
 	(wire
 		(pts
@@ -45975,16 +45794,6 @@
 	)
 	(wire
 		(pts
-			(xy 580.39 289.56) (xy 582.93 289.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1e5c59e-4d15-4d64-930b-5cacb4a4ee8d")
-	)
-	(wire
-		(pts
 			(xy 742.95 391.16) (xy 744.22 391.16)
 		)
 		(stroke
@@ -46455,16 +46264,6 @@
 	)
 	(wire
 		(pts
-			(xy 581.66 265.43) (xy 598.17 265.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dab1488e-ca14-46d3-b2a2-e493f1f7d5d0")
-	)
-	(wire
-		(pts
 			(xy 35.56 162.56) (xy 38.1 162.56)
 		)
 		(stroke
@@ -46745,16 +46544,6 @@
 	)
 	(wire
 		(pts
-			(xy 582.93 284.48) (xy 585.47 284.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de47a75c-aa88-43dc-ae1d-7e560b160d61")
-	)
-	(wire
-		(pts
 			(xy 419.1 223.52) (xy 421.64 223.52)
 		)
 		(stroke
@@ -46835,16 +46624,6 @@
 	)
 	(wire
 		(pts
-			(xy 581.66 273.05) (xy 598.17 273.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfbeecf9-4b25-4b29-b2b7-9ff738e4db78")
-	)
-	(wire
-		(pts
 			(xy 453.39 134.62) (xy 454.66 134.62)
 		)
 		(stroke
@@ -46922,6 +46701,16 @@
 			(type default)
 		)
 		(uuid "e07df68e-848a-453b-b2fb-2bdb489a2460")
+	)
+	(wire
+		(pts
+			(xy 579.12 280.67) (xy 600.71 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e09df348-94d3-4c60-935c-4905a3836f64")
 	)
 	(wire
 		(pts
@@ -47215,16 +47004,6 @@
 	)
 	(wire
 		(pts
-			(xy 582.93 289.56) (xy 585.47 289.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4df8a24-0066-40ad-9423-20c2d9439b12")
-	)
-	(wire
-		(pts
 			(xy 76.2 107.95) (xy 80.01 107.95)
 		)
 		(stroke
@@ -47432,6 +47211,16 @@
 			(type default)
 		)
 		(uuid "e8db8cee-4c46-4832-b992-00762cce9292")
+	)
+	(wire
+		(pts
+			(xy 598.17 265.43) (xy 600.71 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f568ae-ef5c-4eb8-8124-934d326572a6")
 	)
 	(wire
 		(pts
@@ -47962,16 +47751,6 @@
 			(type default)
 		)
 		(uuid "f2d7100d-a96e-4c93-986e-1abfdb78a516")
-	)
-	(wire
-		(pts
-			(xy 582.93 281.94) (xy 582.93 284.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2e02a09-bbe9-4351-bf69-2bcc53d4b673")
 	)
 	(wire
 		(pts
@@ -48923,6 +48702,16 @@
 		)
 		(uuid "0acddd83-2d8a-4172-8472-c51497937862")
 	)
+	(label "M10KW_ESTOP_SW_IN_PLUG"
+		(at 598.17 290.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ba0d9ad-2a62-48ab-8b0a-efc746f2cee0")
+	)
 	(label "VBUS"
 		(at 87.63 360.68 180)
 		(effects
@@ -49723,16 +49512,6 @@
 		)
 		(uuid "3f8399b3-3367-4b81-a8f2-9c1971ce81a1")
 	)
-	(label "M5KW_ESTOP_SW_IN_PLUG"
-		(at 585.47 256.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40317d98-2814-494d-938f-9b8fe7e29a1f")
-	)
 	(label "M5KW_REGEN_DAC"
 		(at 45.72 448.31 180)
 		(effects
@@ -49933,16 +49712,6 @@
 		)
 		(uuid "4ed1f72a-fa8c-4345-a329-f88be0c1caba")
 	)
-	(label "M10KW_ESTOP_SW_IN_PLUG"
-		(at 585.47 284.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4f30e976-24cf-48cc-8ba2-faf5a38c3702")
-	)
 	(label "CA5"
 		(at 403.86 233.68 180)
 		(effects
@@ -50052,6 +49821,16 @@
 			(justify right bottom)
 		)
 		(uuid "565c5ebe-afa0-4d19-9e22-e01dee9f5ecc")
+	)
+	(label "M5KW_ESTOP_SW_OUT_PLUG"
+		(at 598.17 265.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "57420c0e-0f1c-48ab-89a4-35203864e673")
 	)
 	(label "M5KW_ENABLE_IN"
 		(at 417.83 176.53 180)
@@ -50192,16 +49971,6 @@
 			(justify right bottom)
 		)
 		(uuid "5fcb2945-edbc-4bad-a439-2352b4b803ae")
-	)
-	(label "M10KW_ESTOP_SW_OUT_PLUG"
-		(at 585.47 289.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "60143919-bb48-48b6-8765-78fd7e77cea7")
 	)
 	(label "M10KW_MOTOR_SEL_PLUG"
 		(at 452.12 115.57 180)
@@ -50863,16 +50632,6 @@
 		)
 		(uuid "80e00158-720f-4391-b02f-f28ccccdf62d")
 	)
-	(label "M5KW_ESTOP_SW_OUT_PLUG"
-		(at 585.47 251.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "81e3ffc6-a40b-48f0-b703-a462ddb32b8e")
-	)
 	(label "THROTTLE_STBD_POT_IN"
 		(at 514.35 241.3 0)
 		(effects
@@ -51162,6 +50921,16 @@
 			(justify right bottom)
 		)
 		(uuid "93ac9e97-3df0-4b68-b1d7-10d19107f0c0")
+	)
+	(label "M10KW_ESTOP_SW_OUT_PLUG"
+		(at 598.17 293.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9482e82e-4324-47d6-8269-af8a27f5d718")
 	)
 	(label "ROM2_WP"
 		(at 129.54 220.98 180)
@@ -51512,6 +51281,16 @@
 			(justify right bottom)
 		)
 		(uuid "a5afb5ad-e56a-46a6-8cf2-c84554e9e3c0")
+	)
+	(label "M5KW_ESTOP_SW_IN_PLUG"
+		(at 598.17 267.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a698fe6b-9ba0-4ecf-a1c0-ede7525dd123")
 	)
 	(label "V_IN_ISO"
 		(at 95.25 80.01 180)
@@ -54236,6 +54015,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 633.73 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "08bd477b-9cb8-4482-81f4-bd191878afd6")
+		(property "Reference" "PIN11"
+			(at 633.73 290.322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 633.73 294.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 633.73 310.642 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 633.73 303.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 633.73 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 633.73 305.816 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 633.73 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN11")
 					(unit 1)
 				)
 			)
@@ -60800,6 +60674,83 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "DAC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 579.12 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29cd6574-bb98-46a8-9d6d-c9d54020a41f")
+		(property "Reference" "#PWR0316"
+			(at 579.12 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 579.12 274.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 579.12 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 579.12 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 579.12 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7603d86-cfa0-43e6-85ff-2f77b7aa09dd")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0316")
 					(unit 1)
 				)
 			)
@@ -67645,83 +67596,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 598.17 273.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "43719ace-5b8d-42b0-9b53-45679b7efe5e")
-		(property "Reference" "#PWR0275"
-			(at 598.17 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 598.17 277.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 598.17 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 598.17 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 598.17 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea40cbdb-3d0a-445f-b0be-d8b28f585b78")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0275")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 763.27 387.35 0)
 		(unit 1)
 		(body_style 1)
@@ -68737,6 +68611,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R145")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022013027")
+		(at 619.76 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "496b14f4-67ef-4bc2-9a7c-e01a859a309d")
+		(property "Reference" "PLG3"
+			(at 619.76 262.128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022013027"
+			(at 619.76 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 619.76 282.702 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/22013027?display=pdf"
+			(at 619.76 275.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
+			(at 619.76 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022013027"
+			(at 619.76 277.876 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022112022"
+			(at 619.76 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PLG3")
 					(unit 1)
 				)
 			)
@@ -81830,104 +81799,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Phoenix Contact 1862411")
-		(at 574.04 269.24 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8214c6c6-12ad-489b-a90e-b1fc6721a176")
-		(property "Reference" "TB2"
-			(at 574.04 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "1862411"
-			(at 568.96 269.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Phoenix Contact 1862411"
-			(at 574.04 258.064 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.phoenixcontact.com/us/products/1862411/pdf"
-			(at 574.04 255.778 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "2 Position Wire to Board Terminal Block 45° (135°) Angle with Board 0.197\" (5.00mm) Through Hole"
-			(at 574.04 252.984 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Phoenix Contact 1862411"
-			(at 574.04 250.698 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aa94446d-4f14-4eb5-b3f6-50749bca0a34")
-		)
-		(pin "2"
-			(uuid "cecce781-ee45-494c-af85-f0f414141c2e")
-		)
-		(pin "3"
-			(uuid "c13dc17d-398c-4be6-8919-66eeccd5c105")
-		)
-		(pin "4"
-			(uuid "5263025f-7387-4a42-9f79-36ba3e5e1a45")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "TB2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 392.43 34.29 0)
 		(unit 1)
@@ -83416,104 +83287,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Phoenix Contact 1862411")
-		(at 574.04 285.75 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "879580d2-b806-48d5-b9dd-36765a88ccd5")
-		(property "Reference" "TB3"
-			(at 574.04 278.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "1862411"
-			(at 568.96 285.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Phoenix Contact 1862411"
-			(at 574.04 274.574 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.phoenixcontact.com/us/products/1862411/pdf"
-			(at 574.04 272.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "2 Position Wire to Board Terminal Block 45° (135°) Angle with Board 0.197\" (5.00mm) Through Hole"
-			(at 574.04 269.494 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Phoenix Contact 1862411"
-			(at 574.04 267.208 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e6886db6-0f58-4b6a-b306-4909e76ecaa2")
-		)
-		(pin "2"
-			(uuid "123e0978-61ca-459d-8e77-54a6fdbd38c7")
-		)
-		(pin "3"
-			(uuid "30ea0e48-bd68-4d7c-bdc0-33e87e10ee76")
-		)
-		(pin "4"
-			(uuid "e5ba51ff-1156-46a4-8acb-ce1684411a86")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "TB3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 204.47 318.77 0)
 		(unit 1)
@@ -83767,6 +83540,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0289")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022112022")
+		(at 605.79 267.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "894e0341-ab4f-49c3-bd48-4d595bb0474e")
+		(property "Reference" "HDR1"
+			(at 605.79 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022112022"
+			(at 605.79 270.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 605.79 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112022_sd.pdf"
+			(at 606.044 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.100\" (2.54mm)"
+			(at 605.79 275.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022112022"
+			(at 605.79 279.908 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c6e6eb9-cf44-4ad6-aa6d-e9a2a29a1923")
+		)
+		(pin "2"
+			(uuid "727172fc-4bc9-440b-a50f-0a7ebeb72141")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "HDR1")
 					(unit 1)
 				)
 			)
@@ -84032,6 +83895,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022112022")
+		(at 605.79 280.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8af86966-ec62-42d6-950d-dd9d90754525")
+		(property "Reference" "HDR2"
+			(at 605.79 275.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022112022"
+			(at 605.79 283.464 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 605.79 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112022_sd.pdf"
+			(at 606.044 290.322 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.100\" (2.54mm)"
+			(at 605.79 288.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022112022"
+			(at 605.79 292.608 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e2fcc9d-3832-40db-b2ae-f4faa4d3013c")
+		)
+		(pin "2"
+			(uuid "61f2881a-b5d0-45a0-b5c9-4efc6f0b642b")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "HDR2")
 					(unit 1)
 				)
 			)
@@ -91074,6 +91027,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 633.73 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "aae0de46-b0c6-4be0-94a0-a9c639f1106c")
+		(property "Reference" "PIN9"
+			(at 633.73 276.352 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 633.73 280.416 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 633.73 296.672 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 633.73 289.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 633.73 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 633.73 291.846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 633.73 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 177.8 431.8 0)
 		(unit 1)
@@ -93117,6 +93165,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 647.7 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b5508de4-e470-4da4-ac8a-0e6424de7a92")
+		(property "Reference" "PIN10"
+			(at 647.7 276.352 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 647.7 280.416 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 647.7 296.672 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 647.7 289.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 647.7 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 647.7 291.846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 647.7 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:NetTie_2")
 		(at 369.57 416.56 0)
 		(unit 1)
@@ -93705,104 +93848,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R96")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Phoenix Contact 1862411")
-		(at 574.04 252.73 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b82636eb-d4fc-4a7e-9a50-12b34b9ba324")
-		(property "Reference" "TB1"
-			(at 574.04 245.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "1862411"
-			(at 568.96 252.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Phoenix Contact 1862411"
-			(at 574.04 241.554 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.phoenixcontact.com/us/products/1862411/pdf"
-			(at 574.04 239.268 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "2 Position Wire to Board Terminal Block 45° (135°) Angle with Board 0.197\" (5.00mm) Through Hole"
-			(at 574.04 236.474 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Phoenix Contact 1862411"
-			(at 574.04 234.188 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "362804d7-7025-4854-8a8f-9e888d631c75")
-		)
-		(pin "2"
-			(uuid "96ee3a75-689f-4ebe-8d50-33eb7d765405")
-		)
-		(pin "3"
-			(uuid "763df4bd-e792-4da6-914f-5e55de88609d")
-		)
-		(pin "4"
-			(uuid "ebaa172c-56cf-40c5-bed5-19e4ac1876cf")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "TB1")
 					(unit 1)
 				)
 			)
@@ -98544,6 +98589,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 579.12 280.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb8244b9-048d-465c-bb05-4e47fbade92d")
+		(property "Reference" "#PWR0317"
+			(at 579.12 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 579.12 284.734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 579.12 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 579.12 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 579.12 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa9e72f6-4903-4f4b-9a02-c2ec1c053043")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0317")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 520.7 476.25 0)
 		(unit 1)
@@ -100505,6 +100627,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0225")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 647.7 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d2b2492b-e1b4-4733-a310-0f99c8ac0773")
+		(property "Reference" "PIN12"
+			(at 647.7 290.322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 647.7 294.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 647.7 310.642 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 647.7 303.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 647.7 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 647.7 305.816 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 647.7 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN12")
 					(unit 1)
 				)
 			)
@@ -105376,83 +105593,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 598.17 265.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2b7a600-fd06-445e-9b18-b0bb5d0c0354")
-		(property "Reference" "#PWR0274"
-			(at 598.17 269.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 598.17 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 598.17 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 598.17 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 598.17 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2f896541-12f2-48c8-8969-3c8397b165e0")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0274")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Nexperia BAT54CW-QF")
 		(at 363.22 403.86 270)
 		(unit 1)
@@ -107273,6 +107413,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Molex 0022013027")
+		(at 619.76 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e821ac30-1238-4ef5-b66f-c08fcfb5aa7e")
+		(property "Reference" "PLG5"
+			(at 619.76 290.068 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022013027"
+			(at 619.76 294.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 619.76 310.642 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/22013027?display=pdf"
+			(at 619.76 303.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
+			(at 619.76 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022013027"
+			(at 619.76 305.816 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022112022"
+			(at 619.76 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PLG5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
 		(at 396.24 24.13 0)
 		(unit 1)
@@ -107958,6 +108193,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 633.73 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ec48bcbb-c64c-4dcb-a0fa-20c199c0deb7")
+		(property "Reference" "PIN7"
+			(at 633.73 262.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 633.73 266.446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 633.73 282.702 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 633.73 275.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 633.73 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 633.73 277.876 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 633.73 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "TE 1-1393277-4_1")
 		(lib_id "mr-parts:TE 1-1393277-4")
 		(at 469.9 29.21 180)
@@ -108601,6 +108931,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 647.7 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "efc44e64-941b-4810-9efe-1d78406f5a59")
+		(property "Reference" "PIN8"
+			(at 647.7 262.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 647.7 266.446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 647.7 282.702 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 647.7 275.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 647.7 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 647.7 277.876 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 647.7 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN8")
 					(unit 1)
 				)
 			)
@@ -109421,6 +109846,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Molex 0022013027")
+		(at 619.76 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4c9b891-b7b1-46cb-9611-4dc6d5e7d791")
+		(property "Reference" "PLG4"
+			(at 619.76 276.098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022013027"
+			(at 619.76 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 619.76 296.672 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/22013027?display=pdf"
+			(at 619.76 289.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
+			(at 619.76 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022013027"
+			(at 619.76 291.846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022112022"
+			(at 619.76 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PLG4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 331.47 402.59 0)
 		(unit 1)
@@ -109865,6 +110385,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "FN2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022112022")
+		(at 605.79 293.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7d0e590-284d-4392-b0dc-ddebc8e3bcee")
+		(property "Reference" "HDR21"
+			(at 605.79 288.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022112022"
+			(at 605.79 296.164 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 605.79 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112022_sd.pdf"
+			(at 606.044 303.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.100\" (2.54mm)"
+			(at 605.79 300.736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022112022"
+			(at 605.79 305.308 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b87c6bc-da29-4dab-880b-4def53e25985")
+		)
+		(pin "2"
+			(uuid "73e3767e-af58-4ca5-9371-658fc320c769")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "HDR21")
 					(unit 1)
 				)
 			)
