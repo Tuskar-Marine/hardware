@@ -1085,7 +1085,7 @@
 				)
 			)
 		)
-		(property "Description" "22 AWG Hook-Up Wire 19/34 Blue 600V 100.0' (30.5m)"
+		(property "Description" "22 AWG Hook-Up Wire 19/34 Green 600V 100.0' (30.5m)"
 			(at 0 -4.064 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11695,6 +11695,108 @@
 			)
 		)
 		(symbol "Carling Tech 2M1-SP1-T6-B1-M1QE_1_1"
+			(polyline
+				(pts
+					(xy -0.254 -2.032) (xy 0.254 -2.032) (xy 0.254 -1.27) (xy 0.762 -1.27) (xy 0.762 -2.032) (xy 1.27 -2.032)
+					(xy 1.27 -1.27) (xy 1.524 -1.27) (xy 1.524 0) (xy 0.508 0) (xy 0.508 0.762) (xy -0.508 0.762) (xy -0.508 0)
+					(xy -1.524 0) (xy -1.524 -1.27) (xy -1.27 -1.27) (xy -1.27 -2.032) (xy -0.762 -2.032) (xy -0.762 -1.27)
+					(xy -0.254 -1.27) (xy -0.254 -2.032)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0.762) (xy 0.762 2.286) (xy 0.254 2.286) (xy -0.254 0.762)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type color)
+					(color 127 127 127 1)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Carling Tech 2M1-SP3-T6-B1-M1QE"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "on-off-on"
+			(at 0 -3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 -18.542 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.carlingtech.com/sites/default/files/documents/Carling-MTS-2M-Series.pdf"
+			(at 0 -8.128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SPDT on-off-on IP67 1/4-40 flatted 12.1mm actuator solder lug switch silver"
+			(at 0 -5.842 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Carling Tech 2M1-SP3-T6-B1-M1QE"
+			(at 0 -10.668 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Carling Tech 2M1-SP3-T6-B1-M1QE_1_1"
 			(polyline
 				(pts
 					(xy -0.254 -2.032) (xy 0.254 -2.032) (xy 0.254 -1.27) (xy 0.762 -1.27) (xy 0.762 -2.032) (xy 1.27 -2.032)
@@ -43165,7 +43267,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022013037_sd.pdf"
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/22013127?display=pdf"
 			(at 0 -11.176 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43381,7 +43483,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "HDR"
-			(at 0 5.08 0)
+			(at 0 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43391,7 +43493,7 @@
 			)
 		)
 		(property "Value" "0022112022"
-			(at 0 -2.54 0)
+			(at 0 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43412,7 +43514,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112022_sd.pdf"
-			(at 0.254 -9.652 0)
+			(at 0 -9.144 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -43423,7 +43525,7 @@
 			)
 		)
 		(property "Description" "Connector Header Through Hole 2 position 0.100\" (2.54mm)"
-			(at 0 -7.366 0)
+			(at 0 -6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -43434,7 +43536,7 @@
 			)
 		)
 		(property "Part" "Molex 0022112022"
-			(at 0 -11.938 0)
+			(at 0 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -43468,8 +43570,8 @@
 		)
 		(symbol "Molex 0022112022_1_1"
 			(rectangle
-				(start -1.27 3.81)
-				(end 1.27 -1.234)
+				(start -1.27 2.54)
+				(end 1.27 -2.504)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -43479,8 +43581,8 @@
 				)
 			)
 			(rectangle
-				(start -1.27 2.667)
-				(end 0 2.413)
+				(start -1.27 1.397)
+				(end 0 1.143)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -43490,8 +43592,8 @@
 				)
 			)
 			(rectangle
-				(start -1.27 0.127)
-				(end 0 -0.127)
+				(start -1.27 -1.143)
+				(end 0 -1.397)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -43501,7 +43603,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 2.54 0)
+				(at -5.08 1.27 0)
 				(length 3.81)
 				(name "Pin_1"
 					(effects
@@ -43519,7 +43621,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -5.08 -1.27 0)
 				(length 3.81)
 				(name "Pin_2"
 					(effects
@@ -61165,6 +61267,197 @@
 			)
 		)
 		(symbol "Spectra HP-L-0150-103-1%-MP_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 1.27)
+				(name "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Spectra HP-L-0150-103-1%-ST"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "POT"
+			(at 2.794 3.048 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://spectra-symbol-landing.s3.us-west-1.amazonaws.com/data-sheets/HotPot-Series-Datasheet-v2019a.pdf"
+			(at 0 -7.112 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistive Sensor Linear Position Flexible Membrane - Linear Solder Tab"
+			(at 0 -2.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Spectra HP-L-0150-103-1%-ST"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "resistor variable"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Potentiometer*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Spectra HP-L-0150-103-1%-ST_0_1"
+			(rectangle
+				(start -2.54 1.016)
+				(end 2.54 -1.016)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.143) (xy -0.508 2.286) (xy 0.508 2.286) (xy 0 1.143)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "Spectra HP-L-0150-103-1%-ST_1_1"
 			(pin passive line
 				(at -3.81 0 0)
 				(length 1.27)
