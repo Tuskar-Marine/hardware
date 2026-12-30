@@ -11,6 +11,146 @@
 		(company "Tuskar Marine")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_01x01_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
@@ -970,7 +1110,7 @@
 				)
 			)
 			(property "Description" "Schottky diode"
-				(at 0 0 0)
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1362,1191 +1502,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Infineon BSS314PE_1"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at -2.032 5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BSS314PE"
-				(at 4.572 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss314pe-datasheet-en.pdf"
-				(at 0.254 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "P-Channel 30 V 1.5A (Ta) 500mW (Ta) Surface Mount PG-SOT23"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Infineon BSS314PEH6327XTSA1"
-				(at -0.254 -12.954 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Infineon BSS314PE_1_0_1"
-				(polyline
-					(pts
-						(xy -1.016 1.905) (xy -1.016 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.286) (xy -0.508 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 1.778) (xy 2.032 1.778) (xy 2.032 -1.778) (xy -0.508 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 0.508) (xy -0.508 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -1.27) (xy -0.508 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 0 0.381) (xy 0 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.27 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.524 -0.508) (xy 1.651 -0.381) (xy 2.413 -0.381) (xy 2.54 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -0.381) (xy 1.651 0.254) (xy 2.413 0.254) (xy 2.032 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Infineon BSS314PE_1_1_1"
-				(circle
-					(center 0.381 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -6.35 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Infineon BSS314PE_2"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at -2.032 5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BSS314PE"
-				(at 4.572 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss314pe-datasheet-en.pdf"
-				(at 0.254 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "P-Channel 30 V 1.5A (Ta) 500mW (Ta) Surface Mount PG-SOT23"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Infineon BSS314PEH6327XTSA1"
-				(at -0.254 -12.954 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Infineon BSS314PE_2_0_1"
-				(polyline
-					(pts
-						(xy -1.016 1.905) (xy -1.016 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.286) (xy -0.508 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 1.778) (xy 2.032 1.778) (xy 2.032 -1.778) (xy -0.508 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 0.508) (xy -0.508 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -1.27) (xy -0.508 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 0 0.381) (xy 0 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.27 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.524 -0.508) (xy 1.651 -0.381) (xy 2.413 -0.381) (xy 2.54 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -0.381) (xy 1.651 0.254) (xy 2.413 0.254) (xy 2.032 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Infineon BSS314PE_2_1_1"
-				(circle
-					(center 0.381 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -6.35 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Kemet A7C0KS107M1HAAS031_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -0.762 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100uF"
-				(at -3.048 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "mr-stuff:Kemet A7C0"
-				(at 0 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4144_A7C0"
-				(at 0 -12.954 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "100 µF 50 V Aluminum - Polymer Capacitors Radial, Can 31mOhm 4000 Hrs @ 125°C"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Kemet A7C0KS107M1HAAS031"
-				(at 0 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "Kemet A7C0KS107M1HAAS031_1_0_1"
-				(polyline
-					(pts
-						(xy -2.794 -1.27) (xy -1.778 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 -1.778) (xy -2.286 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.508 -2.286)
-					(end -1.016 2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.508 2.286)
-					(end 1.016 -2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "Kemet A7C0KS107M1HAAS031_1_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Kemet A7C0KS107M1HAAS031_2"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -0.762 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100uF"
-				(at -3.048 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "mr-stuff:Kemet A7C0"
-				(at 0 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4144_A7C0"
-				(at 0 -12.954 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "100 µF 50 V Aluminum - Polymer Capacitors Radial, Can 31mOhm 4000 Hrs @ 125°C"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Kemet A7C0KS107M1HAAS031"
-				(at 0 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "Kemet A7C0KS107M1HAAS031_2_0_1"
-				(polyline
-					(pts
-						(xy -2.794 -1.27) (xy -1.778 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 -1.778) (xy -2.286 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.508 -2.286)
-					(end -1.016 2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.508 2.286)
-					(end 1.016 -2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "Kemet A7C0KS107M1HAAS031_2_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MCC BZX84B5V6HE3-TP_1"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "ZD"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BZX84B5V6"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:MCC BZX84B5V6"
-				(at 0 -10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.mccsemi.com/pdf/Products/BZX84B3V6HE3_BZX84B36HE3(SOT-23).pdf"
-				(at 0 -8.636 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener Diode 5.6 V 350 mW ±2% Surface Mount SOT-23"
-				(at 0 -6.604 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "MCC BZX84B5V6HE3-TP"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MCC BZX84B5V6HE3-TP_1_0_1"
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy -3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy -1.27 1.27) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 -1.27) (xy 2.54 0) (xy 0 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27) (xy 2.032 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MCC BZX84B5V6HE3-TP_1_1_1"
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 0 180)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:Fiducial"
 			(exclude_from_sim no)
 			(in_bom no)
@@ -2638,183 +1593,6 @@
 					)
 					(fill
 						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Nexperia PZU15B2,115_3"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "ZD"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PZU15B2,115"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Nexperia PZU15"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PZUXB_SER.pdf"
-				(at 0 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener Diode 15 V 310 mW ±2% Surface Mount SOD-323F"
-				(at 0 -4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Nexperia PZU15B2,115"
-				(at 0 -10.922 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Nexperia PZU15B2,115_3_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Nexperia PZU15B2,115_3_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -5487,2232 +4265,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Vishay VOLA617A_1"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "OI"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VOLA617A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Vishay VOLA617A"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-				(at 0 -10.414 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Vishay VOLA617A-8X001T"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler Base Connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_1_0_1"
-				(polyline
-					(pts
-						(xy -3.8229 -1.2591) (xy -1.9179 -1.2591) (xy -1.8904 1.2755) (xy -3.7954 1.2755)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -0.635) (xy -2.54 0.635) (xy -1.27 0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 1.016) (xy 1.397 -1.016)
-					)
-					(stroke
-						(width 0.3556)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 0.127) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 -0.127) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.143) (xy 2.159 -0.635) (xy 1.905 -0.889) (xy 2.413 -1.143)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_1_1_1"
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Vishay VOLA617A_2"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "OI"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VOLA617A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Vishay VOLA617A"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-				(at 0 -10.414 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Vishay VOLA617A-8X001T"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler Base Connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_2_0_1"
-				(polyline
-					(pts
-						(xy -3.8229 -1.2591) (xy -1.9179 -1.2591) (xy -1.8904 1.2755) (xy -3.7954 1.2755)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -0.635) (xy -2.54 0.635) (xy -1.27 0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 1.016) (xy 1.397 -1.016)
-					)
-					(stroke
-						(width 0.3556)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 0.127) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 -0.127) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.143) (xy 2.159 -0.635) (xy 1.905 -0.889) (xy 2.413 -1.143)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_2_1_1"
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Vishay VOLA617A_3"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "OI"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VOLA617A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Vishay VOLA617A"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-				(at 0 -10.414 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Vishay VOLA617A-8X001T"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler Base Connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_3_0_1"
-				(polyline
-					(pts
-						(xy -3.8229 -1.2591) (xy -1.9179 -1.2591) (xy -1.8904 1.2755) (xy -3.7954 1.2755)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -0.635) (xy -2.54 0.635) (xy -1.27 0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 1.016) (xy 1.397 -1.016)
-					)
-					(stroke
-						(width 0.3556)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 0.127) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 -0.127) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.143) (xy 2.159 -0.635) (xy 1.905 -0.889) (xy 2.413 -1.143)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_3_1_1"
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Vishay VOLA617A_4"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "OI"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VOLA617A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Vishay VOLA617A"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-				(at 0 -10.414 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Vishay VOLA617A-8X001T"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler Base Connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_4_0_1"
-				(polyline
-					(pts
-						(xy -3.8229 -1.2591) (xy -1.9179 -1.2591) (xy -1.8904 1.2755) (xy -3.7954 1.2755)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -0.635) (xy -2.54 0.635) (xy -1.27 0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 1.016) (xy 1.397 -1.016)
-					)
-					(stroke
-						(width 0.3556)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 0.127) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 -0.127) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.143) (xy 2.159 -0.635) (xy 1.905 -0.889) (xy 2.413 -1.143)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_4_1_1"
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Vishay VOLA617A_5"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "OI"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VOLA617A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Vishay VOLA617A"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-				(at 0 -10.414 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Vishay VOLA617A-8X001T"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler Base Connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_5_0_1"
-				(polyline
-					(pts
-						(xy -3.8229 -1.2591) (xy -1.9179 -1.2591) (xy -1.8904 1.2755) (xy -3.7954 1.2755)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -0.635) (xy -2.54 0.635) (xy -1.27 0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 1.016) (xy 1.397 -1.016)
-					)
-					(stroke
-						(width 0.3556)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 0.127) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 -0.127) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.143) (xy 2.159 -0.635) (xy 1.905 -0.889) (xy 2.413 -1.143)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_5_1_1"
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Vishay VOLA617A_6"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "OI"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VOLA617A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Vishay VOLA617A"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-				(at 0 -10.414 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Vishay VOLA617A-8X001T"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler Base Connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_6_0_1"
-				(polyline
-					(pts
-						(xy -3.8229 -1.2591) (xy -1.9179 -1.2591) (xy -1.8904 1.2755) (xy -3.7954 1.2755)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -0.635) (xy -2.54 0.635) (xy -1.27 0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 1.016) (xy 1.397 -1.016)
-					)
-					(stroke
-						(width 0.3556)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 0.127) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 -0.127) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.143) (xy 2.159 -0.635) (xy 1.905 -0.889) (xy 2.413 -1.143)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_6_1_1"
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Vishay VOLA617A_7"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "OI"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VOLA617A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Vishay VOLA617A"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-				(at 0 -10.414 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Vishay VOLA617A-8X001T"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN DC Optocoupler Base Connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_7_0_1"
-				(polyline
-					(pts
-						(xy -3.8229 -1.2591) (xy -1.9179 -1.2591) (xy -1.8904 1.2755) (xy -3.7954 1.2755)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.635) (xy -1.27 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -0.635) (xy -2.54 0.635) (xy -1.27 0.635) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 0.508) (xy 0.635 0.508) (xy 0.254 0.381) (xy 0.254 0.635) (xy 0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.508) (xy 0.635 -0.508) (xy 0.254 -0.635) (xy 0.254 -0.381) (xy 0.635 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 1.016) (xy 1.397 -1.016)
-					)
-					(stroke
-						(width 0.3556)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 0.127) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.397 -0.127) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.143) (xy 2.159 -0.635) (xy 1.905 -0.889) (xy 2.413 -1.143)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 3.81 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Vishay VOLA617A_7_1_1"
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 1.27 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Alpha Wire AZ221934 BK005"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9933,12 +6485,6 @@
 			(embedded_fonts no)
 		)
 		(symbol "mr-parts:Bourns SMBJ20A-Q"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -12315,6 +8861,301 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Infineon BSS314PE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at -2.032 5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BSS314PE"
+				(at 4.572 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss314pe-datasheet-en.pdf"
+				(at 0.254 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-Channel 30 V 1.5A (Ta) 500mW (Ta) Surface Mount PG-SOT23"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Infineon BSS314PEH6327XTSA1"
+				(at -0.254 -12.954 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Infineon BSS314PE_0_1"
+				(polyline
+					(pts
+						(xy -1.016 1.905) (xy -1.016 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.286) (xy -0.508 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.778) (xy 2.032 1.778) (xy 2.032 -1.778) (xy -0.508 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0.508) (xy -0.508 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.508 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 0 0.381) (xy 0 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.27 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -0.508) (xy 1.651 -0.381) (xy 2.413 -0.381) (xy 2.54 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -0.381) (xy 1.651 0.254) (xy 2.413 0.254) (xy 2.032 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Infineon BSS314PE_1_1"
+				(circle
+					(center 0.381 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Infineon CY7C65213-28PVXIT"
 			(pin_names
 				(offset 1.016)
@@ -12935,12 +9776,8 @@
 			(embedded_fonts no)
 		)
 		(symbol "mr-parts:Kemet A7C0KS107M1HAAS031"
-			(pin_numbers
-				(hide yes)
-			)
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -13665,7 +10502,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
+			(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13689,17 +10526,6 @@
 			)
 			(property "Part" "Kyocera 08051C104K4Z2A"
 				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-				(at 0 -20.066 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -14172,7 +10998,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.issi.com/WW/pdf/31FL3731.pdf"
+			(property "Datasheet" "https://www.lumissil.com/assets/pdf/core/IS31FL3731_DS.pdf"
 				(at 0 -33.274 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15613,7 +12439,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at -16.51 -7.62 0)
 					(length 2.54)
 					(name "VSS"
@@ -15703,7 +12529,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin tri_state line
 					(at 16.51 2.54 180)
 					(length 2.54)
 					(name "SDO"
@@ -16530,7 +13356,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022013037_sd.pdf"
+			(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/22013127?display=pdf"
 				(at 0 -11.176 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -16746,7 +13572,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "HDR"
-				(at 0 5.08 0)
+				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -16756,7 +13582,7 @@
 				)
 			)
 			(property "Value" "0022112022"
-				(at 0 -2.54 0)
+				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -16777,7 +13603,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112022_sd.pdf"
-				(at 0.254 -9.652 0)
+				(at 0 -9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -16788,7 +13614,7 @@
 				)
 			)
 			(property "Description" "Connector Header Through Hole 2 position 0.100\" (2.54mm)"
-				(at 0 -7.366 0)
+				(at 0 -6.858 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -16799,7 +13625,7 @@
 				)
 			)
 			(property "Part" "Molex 0022112022"
-				(at 0 -11.938 0)
+				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -16833,8 +13659,8 @@
 			)
 			(symbol "Molex 0022112022_1_1"
 				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -1.234)
+					(start -1.27 2.54)
+					(end 1.27 -2.504)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -16844,8 +13670,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
+					(start -1.27 1.397)
+					(end 0 1.143)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -16855,8 +13681,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
+					(start -1.27 -1.143)
+					(end 0 -1.397)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -16866,7 +13692,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 1.27 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -16884,7 +13710,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 -1.27 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -19422,9 +16248,6 @@
 			(embedded_fonts no)
 		)
 		(symbol "mr-parts:Nichicon PCA1J470MCL1GS"
-			(pin_numbers
-				(hide yes)
-			)
 			(pin_names
 				(offset 1.016)
 			)
@@ -19769,7 +16592,6 @@
 		(symbol "mr-parts:Onsemi SZMMBZ27VCLT1G"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -28676,320 +25498,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:TI_ISO1044BDR"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "ICT"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TI_ISO1044BDR"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso1044.pdf"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Isolated CAN FD Transceiver, SOIC-8"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "TI ISO1044BDR"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "CAN-FD Isolated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TI_ISO1044BDR_0_1"
-				(rectangle
-					(start -6.35 6.35)
-					(end 6.35 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 6.35) (xy 0 5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.81) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.81) (xy 0 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TI_ISO1044BDR_1_1"
-				(pin power_in line
-					(at -8.89 3.81 0)
-					(length 2.54)
-					(name "VCC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -8.89 -1.27 0)
-					(length 2.54)
-					(name "TXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -8.89 1.27 0)
-					(length 2.54)
-					(name "RXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 -3.81 0)
-					(length 2.54)
-					(name "GND1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 8.89 -1.27 180)
-					(length 2.54)
-					(name "CANL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 8.89 1.27 180)
-					(length 2.54)
-					(name "CANH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 8.89 -3.81 180)
-					(length 2.54)
-					(name "GND2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 8.89 3.81 180)
-					(length 2.54)
-					(name "VCC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:TVS TPD2E2U06QDBZRQ1"
 			(pin_names
 				(hide yes)
@@ -29831,7 +26339,6 @@
 		(symbol "mr-parts:Vishay VOLA617A"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -32495,6 +29002,18 @@
 		(uuid "a514e626-5219-49f0-bf2a-f1cc826b79fb")
 	)
 	(rectangle
+		(start 15.24 242.57)
+		(end 150.495 302.895)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a9dd2069-370e-44db-8eb1-a58f02b04ab5")
+	)
+	(rectangle
 		(start 187.96 364.49)
 		(end 262.89 386.08)
 		(stroke
@@ -33255,6 +29774,17 @@
 			)
 		)
 		(uuid "b9ea3f9d-8ee2-4945-b09e-ad54bbe06b6f")
+	)
+	(text "Motor Controller CAN Connections"
+		(exclude_from_sim no)
+		(at 15.24 242.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb34f922-9d34-431d-90d9-f89b990d8aa7")
 	)
 	(text "KLS Motor Controller Headers"
 		(exclude_from_sim no)
@@ -34716,7 +31246,7 @@
 		(uuid "95eb6722-0e20-47b7-8cc0-b335d020a05b")
 	)
 	(junction
-		(at 104.14 254)
+		(at 101.6 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96381ff7-bd82-4049-a192-33efcb4b5066")
@@ -34972,6 +31502,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be9607a2-35e1-42b0-8487-80e27baf38e0")
+	)
+	(junction
+		(at 100.33 278.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bebf91f1-ca7f-4d39-b287-e344ebc0be83")
 	)
 	(junction
 		(at 477.52 55.88)
@@ -35250,7 +31786,7 @@
 		(uuid "dfa320cb-666a-4c9d-9993-61099e94b27c")
 	)
 	(junction
-		(at 151.13 251.46)
+		(at 142.24 251.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dffc26fb-5b45-483e-ba14-6898ba9b531b")
@@ -35344,6 +31880,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7701e03-f243-4e72-8aa3-8d54a32ccf57")
+	)
+	(junction
+		(at 88.9 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e880e2d8-5a94-4a3d-b3be-d81da9d25f21")
 	)
 	(junction
 		(at 405.13 410.21)
@@ -35562,6 +32104,12 @@
 		(uuid "fe640655-00c8-4294-bce3-e2031436f612")
 	)
 	(junction
+		(at 87.63 294.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fec27f16-0da3-451b-ad4d-53331ab32fe4")
+	)
+	(junction
 		(at 482.6 308.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -35636,8 +32184,16 @@
 		(uuid "47d1dfda-ced9-4869-90f1-1fdd814bfe7b")
 	)
 	(no_connect
+		(at 405.13 402.59)
+		(uuid "4b0497d8-f422-43a3-bed0-9bf0f6762f85")
+	)
+	(no_connect
 		(at 405.13 405.13)
 		(uuid "707ad680-2c84-4894-adc7-0bc0994d96e9")
+	)
+	(no_connect
+		(at 212.09 36.83)
+		(uuid "74a0bbc1-6a00-4eaf-af8f-96e4a33da54a")
 	)
 	(no_connect
 		(at 118.11 353.06)
@@ -35696,6 +32252,10 @@
 		(uuid "c289f158-dfe1-405e-bb3b-48b956515823")
 	)
 	(no_connect
+		(at 405.13 440.69)
+		(uuid "c36583c3-3012-4a82-8681-bd2c99a83bf6")
+	)
+	(no_connect
 		(at 90.17 347.98)
 		(uuid "d3712c1c-7396-4c62-ac65-e17e9996b03a")
 	)
@@ -35730,6 +32290,16 @@
 	(no_connect
 		(at 405.13 443.23)
 		(uuid "f9c32e10-f289-481d-b54b-ca6e3ab623ca")
+	)
+	(wire
+		(pts
+			(xy 85.09 292.1) (xy 87.63 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0034d1f4-da95-4bd8-bba0-26fef71de0c9")
 	)
 	(wire
 		(pts
@@ -35770,6 +32340,16 @@
 			(type default)
 		)
 		(uuid "00bf986a-fa7d-4271-bb80-3c72e18e5737")
+	)
+	(wire
+		(pts
+			(xy 73.66 293.37) (xy 73.66 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00d45f46-f6a2-4765-b8d8-06b34a17b902")
 	)
 	(wire
 		(pts
@@ -36063,7 +32643,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 252.73) (xy 104.14 254)
+			(xy 101.6 248.92) (xy 101.6 250.19)
 		)
 		(stroke
 			(width 0)
@@ -36963,6 +33543,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 278.13) (xy 40.64 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1348e470-d59a-4c5e-8ad7-bb88baca0a27")
+	)
+	(wire
+		(pts
 			(xy 66.04 210.82) (xy 66.04 213.36)
 		)
 		(stroke
@@ -37020,6 +33610,16 @@
 			(type default)
 		)
 		(uuid "1407b09d-788b-4272-8c6d-0800f655e20b")
+	)
+	(wire
+		(pts
+			(xy 88.9 264.16) (xy 88.9 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14273b12-9c2d-4bdf-9aa1-15af21c1a526")
 	)
 	(wire
 		(pts
@@ -37513,7 +34113,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 251.46) (xy 140.97 251.46)
+			(xy 129.54 251.46) (xy 132.08 251.46)
 		)
 		(stroke
 			(width 0)
@@ -37733,6 +34333,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 266.7) (xy 92.71 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1df82b0e-b98a-438a-9bda-2101ce4b3601")
+	)
+	(wire
+		(pts
 			(xy 34.29 458.47) (xy 41.91 458.47)
 		)
 		(stroke
@@ -37923,6 +34533,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 290.83) (xy 76.2 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20cd4fa5-76a6-41ad-8958-96e96fd8e853")
+	)
+	(wire
+		(pts
 			(xy 401.32 105.41) (xy 429.26 105.41)
 		)
 		(stroke
@@ -38073,7 +34693,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 261.62) (xy 80.01 261.62)
+			(xy 74.93 257.81) (xy 77.47 257.81)
 		)
 		(stroke
 			(width 0)
@@ -38513,7 +35133,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 250.19) (xy 151.13 251.46)
+			(xy 142.24 250.19) (xy 142.24 251.46)
 		)
 		(stroke
 			(width 0)
@@ -39503,6 +36123,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 297.18) (xy 77.47 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a2689f1-7d6a-4121-98fc-e51f31913dde")
+	)
+	(wire
+		(pts
 			(xy 91.44 162.56) (xy 93.98 162.56)
 		)
 		(stroke
@@ -39520,6 +36150,16 @@
 			(type default)
 		)
 		(uuid "3a503661-d0c9-4985-9ebb-e842c72094e8")
+	)
+	(wire
+		(pts
+			(xy 39.37 255.27) (xy 41.91 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a692a62-023c-4311-a087-451d2b02c241")
 	)
 	(wire
 		(pts
@@ -39903,7 +36543,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 256.54) (xy 140.97 256.54)
+			(xy 129.54 256.54) (xy 132.08 256.54)
 		)
 		(stroke
 			(width 0)
@@ -40053,16 +36693,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 36.83) (xy 212.09 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4146a016-5668-4bca-b789-45bd9c705a57")
-	)
-	(wire
-		(pts
 			(xy 429.26 185.42) (xy 431.8 185.42)
 		)
 		(stroke
@@ -40100,6 +36730,16 @@
 			(type default)
 		)
 		(uuid "418f4392-1368-47be-ac49-42e29da536e1")
+	)
+	(wire
+		(pts
+			(xy 38.1 293.37) (xy 40.64 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41be11a4-dd24-4d31-b9a4-a6543c8e3bc5")
 	)
 	(wire
 		(pts
@@ -40543,7 +37183,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 259.08) (xy 80.01 259.08)
+			(xy 74.93 255.27) (xy 77.47 255.27)
 		)
 		(stroke
 			(width 0)
@@ -40853,6 +37493,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 292.1) (xy 76.2 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c6e22f1-1e59-4be5-afd1-3f72fd519b4c")
+	)
+	(wire
+		(pts
 			(xy 180.34 397.51) (xy 184.15 397.51)
 		)
 		(stroke
@@ -40870,16 +37520,6 @@
 			(type default)
 		)
 		(uuid "4c9db1cf-4419-4648-b06d-6c8f636e750d")
-	)
-	(wire
-		(pts
-			(xy 189.23 44.45) (xy 191.77 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ce330ad-c227-4c55-ba45-4358f4c6f226")
 	)
 	(wire
 		(pts
@@ -40933,7 +37573,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 31.75) (xy 212.09 31.75)
+			(xy 209.55 31.75) (xy 212.09 31.75)
 		)
 		(stroke
 			(width 0)
@@ -41000,6 +37640,16 @@
 			(type default)
 		)
 		(uuid "4eb06118-711d-4bca-a14c-a1d2d1526394")
+	)
+	(wire
+		(pts
+			(xy 74.93 269.24) (xy 78.74 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ecafc53-5d4e-4c3f-8e7b-ecc9787bab40")
 	)
 	(wire
 		(pts
@@ -41150,6 +37800,16 @@
 			(type default)
 		)
 		(uuid "506c3d1b-6304-45c7-a2bf-26d098455a84")
+	)
+	(wire
+		(pts
+			(xy 87.63 292.1) (xy 87.63 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50af78d2-f867-4ed9-b655-5149f5bfc978")
 	)
 	(wire
 		(pts
@@ -41350,6 +38010,16 @@
 			(type default)
 		)
 		(uuid "539c8077-69da-494d-9474-64b389aee3db")
+	)
+	(wire
+		(pts
+			(xy 124.46 276.86) (xy 121.92 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53d8f3f5-a327-44d1-852e-cad6b1981786")
 	)
 	(wire
 		(pts
@@ -41933,6 +38603,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 269.24) (xy 88.9 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e367ca1-3bb0-434c-abec-e76fe6dcf6b8")
+	)
+	(wire
+		(pts
 			(xy 515.62 457.2) (xy 520.7 457.2)
 		)
 		(stroke
@@ -42113,7 +38793,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 256.54) (xy 44.45 256.54)
+			(xy 39.37 252.73) (xy 41.91 252.73)
 		)
 		(stroke
 			(width 0)
@@ -42693,16 +39373,6 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 440.69) (xy 407.67 440.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6952d35f-4dae-4b7f-8e6d-240dc7b35ce4")
-	)
-	(wire
-		(pts
 			(xy 118.11 337.82) (xy 120.65 337.82)
 		)
 		(stroke
@@ -42933,7 +39603,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 256.54) (xy 80.01 256.54)
+			(xy 74.93 252.73) (xy 77.47 252.73)
 		)
 		(stroke
 			(width 0)
@@ -42943,7 +39613,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 256.54) (xy 151.13 256.54)
+			(xy 139.7 256.54) (xy 142.24 256.54)
 		)
 		(stroke
 			(width 0)
@@ -43033,7 +39703,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 254) (xy 44.45 254)
+			(xy 39.37 250.19) (xy 41.91 250.19)
 		)
 		(stroke
 			(width 0)
@@ -43173,7 +39843,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 262.89) (xy 104.14 264.16)
+			(xy 101.6 259.08) (xy 101.6 260.35)
 		)
 		(stroke
 			(width 0)
@@ -43563,6 +40233,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 269.24) (xy 88.9 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7503f3f4-b23a-43ca-b575-ba5e421a0047")
+	)
+	(wire
+		(pts
 			(xy 125.73 29.21) (xy 125.73 27.94)
 		)
 		(stroke
@@ -43603,7 +40283,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 254) (xy 104.14 254)
+			(xy 74.93 250.19) (xy 101.6 250.19)
 		)
 		(stroke
 			(width 0)
@@ -43723,6 +40403,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 283.21) (xy 76.2 283.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76fec150-0a09-4af4-a4e4-ac0366170733")
+	)
+	(wire
+		(pts
 			(xy 325.12 441.96) (xy 331.47 441.96)
 		)
 		(stroke
@@ -43790,6 +40480,16 @@
 			(type default)
 		)
 		(uuid "77e92cab-376a-40e9-95bc-b3ca016e8d14")
+	)
+	(wire
+		(pts
+			(xy 87.63 294.64) (xy 91.44 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78001390-36e3-4768-99ff-39580b2674bf")
 	)
 	(wire
 		(pts
@@ -44150,6 +40850,16 @@
 			(type default)
 		)
 		(uuid "7e5d3e07-ebdd-4b4e-98b4-1f61db731341")
+	)
+	(wire
+		(pts
+			(xy 38.1 294.64) (xy 38.1 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e843fb2-2b7e-453e-ae2a-7fb01d0fac87")
 	)
 	(wire
 		(pts
@@ -45143,16 +41853,6 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 402.59) (xy 407.67 402.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cfc51d5-62de-4be8-85b3-ea3fd6e90bf6")
-	)
-	(wire
-		(pts
 			(xy 429.26 93.98) (xy 429.26 95.25)
 		)
 		(stroke
@@ -45333,7 +42033,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 261.62) (xy 44.45 261.62)
+			(xy 39.37 257.81) (xy 41.91 257.81)
 		)
 		(stroke
 			(width 0)
@@ -45733,6 +42433,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 290.83) (xy 40.64 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97cbed95-f5d6-4f2f-ad70-8f8c72d8ed65")
+	)
+	(wire
+		(pts
 			(xy 316.23 27.94) (xy 318.77 27.94)
 		)
 		(stroke
@@ -45743,7 +42453,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 266.7) (xy 44.45 266.7)
+			(xy 39.37 262.89) (xy 41.91 262.89)
 		)
 		(stroke
 			(width 0)
@@ -46503,6 +43213,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 297.18) (xy 87.63 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a192984e-8d4a-4922-8e55-4a5fdac79213")
+	)
+	(wire
+		(pts
 			(xy 501.65 402.59) (xy 502.92 402.59)
 		)
 		(stroke
@@ -47043,6 +43763,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 262.89) (xy 77.47 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa445380-d0ee-4abf-bd45-d2b1492a5789")
+	)
+	(wire
+		(pts
 			(xy 429.26 105.41) (xy 431.8 105.41)
 		)
 		(stroke
@@ -47073,7 +43803,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 269.24) (xy 44.45 269.24)
+			(xy 39.37 265.43) (xy 41.91 265.43)
 		)
 		(stroke
 			(width 0)
@@ -47153,7 +43883,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 251.46) (xy 151.13 256.54)
+			(xy 142.24 251.46) (xy 142.24 256.54)
 		)
 		(stroke
 			(width 0)
@@ -47170,6 +43900,16 @@
 			(type default)
 		)
 		(uuid "ad17e165-e43d-4c1c-9278-e6838af90fef")
+	)
+	(wire
+		(pts
+			(xy 78.74 264.16) (xy 77.47 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad830b0b-f02d-460a-a9fe-5bb0ea870683")
 	)
 	(wire
 		(pts
@@ -47210,6 +43950,16 @@
 			(type default)
 		)
 		(uuid "ae0d8d91-28bd-457c-aec4-01b95281a363")
+	)
+	(wire
+		(pts
+			(xy 38.1 288.29) (xy 40.64 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae3078a6-c5fc-47d7-b643-403e3ba62eda")
 	)
 	(wire
 		(pts
@@ -47563,7 +44313,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 264.16) (xy 44.45 264.16)
+			(xy 39.37 260.35) (xy 41.91 260.35)
 		)
 		(stroke
 			(width 0)
@@ -47743,6 +44493,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 297.18) (xy 87.63 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b68b26b4-e1e2-470f-acb8-36d691b93359")
+	)
+	(wire
+		(pts
 			(xy 344.17 232.41) (xy 365.76 232.41)
 		)
 		(stroke
@@ -47750,6 +44510,26 @@
 			(type default)
 		)
 		(uuid "b68cfddd-9d55-4675-8b57-5a4ac0119228")
+	)
+	(wire
+		(pts
+			(xy 38.1 283.21) (xy 40.64 283.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b69a88c6-5ed0-4e9f-b1cd-9db8ae77429a")
+	)
+	(wire
+		(pts
+			(xy 73.66 288.29) (xy 76.2 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6e5266c-05d8-4c89-a89d-7239aa1c6d66")
 	)
 	(wire
 		(pts
@@ -47883,7 +44663,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 262.89) (xy 140.97 262.89)
+			(xy 129.54 262.89) (xy 132.08 262.89)
 		)
 		(stroke
 			(width 0)
@@ -48050,6 +44830,16 @@
 			(type default)
 		)
 		(uuid "bc24d974-05c8-41cf-af07-bb087c7c80b8")
+	)
+	(wire
+		(pts
+			(xy 77.47 264.16) (xy 77.47 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc8526d6-8745-4ea4-b54c-50ec7d12e0a6")
 	)
 	(wire
 		(pts
@@ -48580,6 +45370,16 @@
 			(type default)
 		)
 		(uuid "c34d4fa8-d8b2-4917-b12a-757827168bd1")
+	)
+	(wire
+		(pts
+			(xy 73.66 280.67) (xy 76.2 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c386ada8-1aeb-4117-aedf-9b6ea701cc06")
 	)
 	(wire
 		(pts
@@ -49313,6 +46113,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 280.67) (xy 40.64 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccf5e39d-4652-4104-b062-b13d3666a90b")
+	)
+	(wire
+		(pts
 			(xy 116.84 327.66) (xy 116.84 326.39)
 		)
 		(stroke
@@ -49413,6 +46223,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 285.75) (xy 76.2 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce468abf-d566-43ec-83bf-651682f53a4e")
+	)
+	(wire
+		(pts
 			(xy 106.68 128.27) (xy 106.68 132.08)
 		)
 		(stroke
@@ -49453,7 +46273,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 39.37) (xy 212.09 39.37)
+			(xy 209.55 39.37) (xy 212.09 39.37)
 		)
 		(stroke
 			(width 0)
@@ -49513,7 +46333,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 264.16) (xy 80.01 264.16)
+			(xy 74.93 260.35) (xy 77.47 260.35)
 		)
 		(stroke
 			(width 0)
@@ -49903,7 +46723,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 251.46) (xy 151.13 251.46)
+			(xy 139.7 251.46) (xy 142.24 251.46)
 		)
 		(stroke
 			(width 0)
@@ -49970,6 +46790,16 @@
 			(type default)
 		)
 		(uuid "d8f2ab9a-650a-4114-a22b-0957cc94c510")
+	)
+	(wire
+		(pts
+			(xy 100.33 279.4) (xy 100.33 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d901b847-2b7b-4bc2-b625-8ccdff2109d7")
 	)
 	(wire
 		(pts
@@ -50043,7 +46873,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 255.27) (xy 104.14 254)
+			(xy 101.6 251.46) (xy 101.6 250.19)
 		)
 		(stroke
 			(width 0)
@@ -50130,6 +46960,16 @@
 			(type default)
 		)
 		(uuid "db1f83fe-0d98-424a-9198-504c19484b6e")
+	)
+	(wire
+		(pts
+			(xy 100.33 287.02) (xy 100.33 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db34fe9a-4add-452b-99bf-7443492b8933")
 	)
 	(wire
 		(pts
@@ -50813,16 +47653,6 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 44.45) (xy 201.93 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e45089b6-f8a9-4568-b918-1d850eb0dff9")
-	)
-	(wire
-		(pts
 			(xy 123.19 118.11) (xy 123.19 119.38)
 		)
 		(stroke
@@ -51030,6 +47860,16 @@
 			(type default)
 		)
 		(uuid "e784c504-3de5-4664-86e8-e3589b76ecfd")
+	)
+	(wire
+		(pts
+			(xy 124.46 288.29) (xy 121.92 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e798607f-a3af-4ae1-8b0a-5813edc1b0e2")
 	)
 	(wire
 		(pts
@@ -51253,7 +48093,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 34.29) (xy 212.09 34.29)
+			(xy 209.55 34.29) (xy 212.09 34.29)
 		)
 		(stroke
 			(width 0)
@@ -51983,6 +48823,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 264.16) (xy 88.9 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7bef49c-81a8-428b-b161-738595556fab")
+	)
+	(wire
+		(pts
 			(xy 401.32 24.13) (xy 401.32 26.67)
 		)
 		(stroke
@@ -51993,7 +48843,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 262.89) (xy 151.13 262.89)
+			(xy 139.7 262.89) (xy 142.24 262.89)
 		)
 		(stroke
 			(width 0)
@@ -52070,6 +48920,16 @@
 			(type default)
 		)
 		(uuid "f9614706-f45d-4d0f-9bc6-21340be26d25")
+	)
+	(wire
+		(pts
+			(xy 38.1 285.75) (xy 40.64 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9878987-cb43-4690-a85a-c100e2c9fd71")
 	)
 	(wire
 		(pts
@@ -52193,7 +49053,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 270.51) (xy 41.91 269.24)
+			(xy 39.37 266.7) (xy 39.37 265.43)
 		)
 		(stroke
 			(width 0)
@@ -52243,6 +49103,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 278.13) (xy 100.33 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbe93dd8-caf3-4bf9-a8e2-a86d69fe8f27")
+	)
+	(wire
+		(pts
 			(xy 106.68 91.44) (xy 106.68 93.98)
 		)
 		(stroke
@@ -52250,6 +49120,16 @@
 			(type default)
 		)
 		(uuid "fbef5b39-e088-4955-9811-a355538d0b8f")
+	)
+	(wire
+		(pts
+			(xy 74.93 265.43) (xy 74.93 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc0154a3-e356-48db-9809-870bb9aa7d9b")
 	)
 	(wire
 		(pts
@@ -52340,6 +49220,16 @@
 			(type default)
 		)
 		(uuid "fd0786fa-40ea-46a9-a1e5-c966fc2fc03f")
+	)
+	(wire
+		(pts
+			(xy 77.47 292.1) (xy 76.2 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd19ae14-9b10-42b3-8b26-54558d3139b7")
 	)
 	(wire
 		(pts
@@ -52443,6 +49333,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 276.86) (xy 100.33 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef9b224-5e5c-4628-85b4-cd219ee07105")
+	)
+	(wire
+		(pts
 			(xy 212.09 431.8) (xy 214.63 431.8)
 		)
 		(stroke
@@ -52522,7 +49422,7 @@
 		(uuid "ffff7849-4600-42b8-bfbf-6ba2ee37e786")
 	)
 	(label "BOARD_I2C_SCL"
-		(at 204.47 34.29 180)
+		(at 209.55 34.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -52630,16 +49530,6 @@
 			(justify left bottom)
 		)
 		(uuid "08d1ca3c-d300-4716-86f8-1d7626287b54")
-	)
-	(label "M10KW_FDCAN_TX"
-		(at 99.06 292.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "08e58358-1800-40f1-b569-b1a5f7b4c345")
 	)
 	(label "LCD_PAGEDOWN_IN"
 		(at 35.56 162.56 180)
@@ -52861,16 +49751,6 @@
 		)
 		(uuid "1384265d-da3a-4563-acba-0179d0e0f393")
 	)
-	(label "IS31_INTB_OUT"
-		(at 189.23 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "13d09ea8-4eff-4f87-93e9-d7863c85936c")
-	)
 	(label "M5KW_REGEN_POT_PLUG"
 		(at 429.26 85.09 180)
 		(effects
@@ -52910,6 +49790,16 @@
 			(justify left bottom)
 		)
 		(uuid "15140fc5-1b5e-4ccd-9d80-4a42ff648156")
+	)
+	(label "M10KW_CAN_OSC_OUT"
+		(at 38.1 288.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "16900880-2fc1-45a7-902e-9f9dbc6a75bf")
 	)
 	(label "CB8"
 		(at 60.96 518.16 180)
@@ -53091,16 +49981,6 @@
 		)
 		(uuid "1f06548a-8de4-42ea-80e5-4427589e3278")
 	)
-	(label "IS31_INTB_OUT"
-		(at 204.47 36.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1fb01e3f-2ea6-4d66-8d5b-ea6ab6a4460c")
-	)
 	(label "MCU_OSC_OUT"
 		(at 233.68 314.96 0)
 		(effects
@@ -53181,8 +50061,18 @@
 		)
 		(uuid "2589d421-5d69-41ad-91ca-f4b49b2ecff0")
 	)
+	(label "M10KW_CAN_INT"
+		(at 38.1 285.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2649005c-0f55-4bae-83f6-e6d1376fa690")
+	)
 	(label "ESTOP_TRIP_OUT"
-		(at 138.43 262.89 180)
+		(at 129.54 262.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53252,7 +50142,7 @@
 		(uuid "29c1c46b-e1a0-41b0-936f-a9c49b2c45ad")
 	)
 	(label "M5KW_CAN_SPI_CS"
-		(at 80.01 256.54 0)
+		(at 77.47 252.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53481,16 +50371,6 @@
 		)
 		(uuid "34e74e92-b46b-4279-9f87-831a62ec8c3f")
 	)
-	(label "M10KW_CAN_INT"
-		(at 99.06 297.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "359c042e-26a3-4f50-8827-d6c6ffc87a48")
-	)
 	(label "PUMP_OFF_IN"
 		(at 812.8 435.61 180)
 		(effects
@@ -53552,7 +50432,7 @@
 		(uuid "388084f9-92a8-479f-89b3-cad71fab0bbf")
 	)
 	(label "M5KW_FDCAN_TX"
-		(at 41.91 254 180)
+		(at 39.37 250.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53572,7 +50452,7 @@
 		(uuid "39b7f41d-0cb1-4ca8-a0a0-df757946a694")
 	)
 	(label "BOARD_SPI_COPI"
-		(at 80.01 261.62 0)
+		(at 77.47 257.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53851,16 +50731,6 @@
 		)
 		(uuid "4a390a14-012e-4b53-a7c9-32915ac57059")
 	)
-	(label "IS31_INTB_OUT"
-		(at 107.95 223.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4abe271e-dd85-45ef-90ee-8672eae35817")
-	)
 	(label "CA8"
 		(at 21.59 518.16 180)
 		(effects
@@ -53872,7 +50742,7 @@
 		(uuid "4bcd7ac7-4c7f-4c07-832a-5cad96cba4f1")
 	)
 	(label "M5KW_CAN_OSC_OUT"
-		(at 41.91 264.16 180)
+		(at 39.37 260.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54051,6 +50921,16 @@
 		)
 		(uuid "565c5ebe-afa0-4d19-9e22-e01dee9f5ecc")
 	)
+	(label "CAN2_CLKO"
+		(at 38.1 283.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "567944ce-89d9-4a1d-a7f0-fa29bd3fa194")
+	)
 	(label "THROTTLE_PORT_POT_PLUG"
 		(at 494.03 135.89 180)
 		(effects
@@ -54130,16 +51010,6 @@
 			(justify right bottom)
 		)
 		(uuid "5b908ce9-76a8-41fa-ab8d-033c929a8a8b")
-	)
-	(label "M10KW_CAN_SPI_CS"
-		(at 99.06 299.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5cbf9661-5697-495d-b8eb-f839e74dea2d")
 	)
 	(label "THROTTLE_STBD_POT_PLUG"
 		(at 429.26 160.02 180)
@@ -54242,7 +51112,7 @@
 		(uuid "5fa18a6a-abb1-4e0b-a1f2-cba29d7fef23")
 	)
 	(label "BOARD_I2C_SDA"
-		(at 204.47 31.75 180)
+		(at 209.55 31.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54282,7 +51152,7 @@
 		(uuid "60a2b631-9b30-4079-a420-e304078f3e05")
 	)
 	(label "M5KW_CAN_INT"
-		(at 41.91 261.62 180)
+		(at 39.37 257.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54310,6 +51180,26 @@
 			(justify right bottom)
 		)
 		(uuid "6262ea8f-8058-4e49-903f-ae0e4281a16f")
+	)
+	(label "BOARD_SPI_COPI"
+		(at 76.2 285.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62667c4b-7a07-439b-83b6-3e45b421f3cb")
+	)
+	(label "CAN1_CLKO"
+		(at 39.37 255.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6285bb47-8a69-44a8-9399-23617b9cc226")
 	)
 	(label "FAN2_TACH_OUT"
 		(at 693.42 369.57 180)
@@ -54461,16 +51351,6 @@
 		)
 		(uuid "6893f4e9-78f7-4e37-9fa4-f1b541b355de")
 	)
-	(label "M10KW_CAN_PG"
-		(at 407.67 440.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "69340e40-7827-4014-824c-440554c266c0")
-	)
 	(label "BW_OK_MCU"
 		(at 35.56 170.18 180)
 		(effects
@@ -54480,6 +51360,16 @@
 			(justify right bottom)
 		)
 		(uuid "695db4af-53ea-437b-874a-d68a24f3983a")
+	)
+	(label "M10KW_CAN_OSC_IN"
+		(at 38.1 290.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6aee8514-b598-42af-99a3-02f97c17d550")
 	)
 	(label "CB8"
 		(at 232.41 64.77 0)
@@ -54562,7 +51452,7 @@
 		(uuid "707ceaf7-8dc9-46ad-9474-6dd5a24de255")
 	)
 	(label "BOARD_SPI_SCLK"
-		(at 80.01 264.16 0)
+		(at 77.47 260.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54652,7 +51542,7 @@
 		(uuid "74d11c97-11ed-4f0f-92d9-4bf2b229f568")
 	)
 	(label "M5KW_CAN_OSC_IN"
-		(at 41.91 266.7 180)
+		(at 39.37 262.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54662,7 +51552,7 @@
 		(uuid "74dfbb67-8957-4b1f-9251-aa342d2a0318")
 	)
 	(label "IS31_SDB_OUT"
-		(at 204.47 39.37 180)
+		(at 209.55 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54720,6 +51610,16 @@
 			(justify left bottom)
 		)
 		(uuid "76854017-e329-4a3f-9d4a-60cbd87bc642")
+	)
+	(label "M10KW_FDCAN_RX"
+		(at 38.1 280.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76a3dd0a-4a12-49c7-be8e-b146ea7e73ef")
 	)
 	(label "FAN1_SP_MCU"
 		(at 613.41 344.17 180)
@@ -54990,6 +51890,16 @@
 			(justify left bottom)
 		)
 		(uuid "81fc9976-8aec-4dfe-80ff-98e2962cdae7")
+	)
+	(label "CAN1_CLKO"
+		(at 121.92 276.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8244ccc9-b638-4342-a1e9-80bfa4ab12d5")
 	)
 	(label "BOARD_SPI_COPI"
 		(at 58.42 139.7 90)
@@ -55741,16 +52651,6 @@
 		)
 		(uuid "a7985eac-e9f4-40cc-bd2d-5b691fbfb8b6")
 	)
-	(label "M10KW_FDCAN_RX"
-		(at 99.06 294.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a7f53b65-6a1f-43fe-ac25-cadafe242b7e")
-	)
 	(label "KEY_SWITCH_ON_IN"
 		(at 812.8 480.06 180)
 		(effects
@@ -56151,6 +53051,16 @@
 		)
 		(uuid "bf1e022c-2c41-4d68-832d-0683d9247a2d")
 	)
+	(label "CAN2_CLKO"
+		(at 121.92 288.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bf6bcbd7-a63e-4fd6-9317-f323ba7287bd")
+	)
 	(label "SMI_SPI_CS"
 		(at 321.31 229.87 180)
 		(effects
@@ -56232,7 +53142,7 @@
 		(uuid "c8489ff6-e3ab-4a73-9ec6-606c4fdb6ae4")
 	)
 	(label "BOARD_SPI_CIPO"
-		(at 80.01 259.08 0)
+		(at 77.47 255.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56320,16 +53230,6 @@
 			(justify left bottom)
 		)
 		(uuid "cd5772ca-319f-4900-8972-d9fea2e8e026")
-	)
-	(label "M5KW_CAN_PG"
-		(at 407.67 402.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cdce0b12-75c1-4964-bf45-2c259ad1af4e")
 	)
 	(label "CA9"
 		(at 39.37 518.16 0)
@@ -56421,6 +53321,16 @@
 		)
 		(uuid "d529adfb-f92e-4598-a883-3153618959e4")
 	)
+	(label "M10KW_FDCAN_TX"
+		(at 38.1 278.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d5ab1fdc-648e-4366-8291-648239e3d7ed")
+	)
 	(label "CB6"
 		(at 232.41 59.69 0)
 		(effects
@@ -56441,6 +53351,16 @@
 		)
 		(uuid "d5f92762-1f79-4af8-87c6-7a6fb30a2f42")
 	)
+	(label "BOARD_SPI_CIPO"
+		(at 76.2 283.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6780b76-75ea-4499-9df5-3d311a78ee28")
+	)
 	(label "M10KW_CAN_OSC_OUT"
 		(at 240.03 370.84 0)
 		(effects
@@ -56452,7 +53372,7 @@
 		(uuid "d6e91ba0-e048-49a5-8e5a-bc67147d5e32")
 	)
 	(label "M10KW_CAN_SPI_CS"
-		(at 138.43 256.54 180)
+		(at 129.54 256.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56812,7 +53732,7 @@
 		(uuid "ec12deb0-2f3e-4b8f-bd1b-cd455f3b343d")
 	)
 	(label "M5KW_CAN_SPI_CS"
-		(at 138.43 251.46 180)
+		(at 129.54 251.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56822,7 +53742,7 @@
 		(uuid "ecc3a5ab-096c-49dc-ab98-07a76a537af1")
 	)
 	(label "M5KW_FDCAN_RX"
-		(at 41.91 256.54 180)
+		(at 39.37 252.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56920,6 +53840,16 @@
 			(justify right bottom)
 		)
 		(uuid "f1204d60-7a6d-44f5-b14e-71533fe7c5dd")
+	)
+	(label "M10KW_CAN_SPI_CS"
+		(at 76.2 280.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f18bba82-142b-476e-8bdc-8af281785830")
 	)
 	(label "FAN1_SP_OUT"
 		(at 657.86 344.17 0)
@@ -57060,6 +53990,16 @@
 			(justify left bottom)
 		)
 		(uuid "f7bb9ad2-aff3-47d4-a8f7-a6d0b1274ae2")
+	)
+	(label "BOARD_SPI_SCLK"
+		(at 76.2 288.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f831bb0b-ef94-4f65-a3ca-eaab581855ce")
 	)
 	(label "CA3"
 		(at 21.59 513.08 180)
@@ -58108,17 +55048,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 283.464 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "70ae86f3-88cb-447c-99ae-27ba06ab684b")
 		)
@@ -58682,7 +55611,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_5")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 461.01 46.99 0)
 		(unit 1)
@@ -59046,17 +55974,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 382.27 423.926 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "5e109cc4-0719-44e7-86ec-6f4ed26fc526")
 		)
@@ -59074,7 +55991,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 144.78 256.54 180)
+		(at 135.89 256.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -59084,7 +56001,7 @@
 		(dnp no)
 		(uuid "07ef7fbf-b793-4fd7-a596-d20645791470")
 		(property "Reference" "R117"
-			(at 144.78 256.54 0)
+			(at 135.89 256.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -59094,7 +56011,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 144.78 258.572 0)
+			(at 135.89 258.572 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -59104,7 +56021,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 146.558 256.54 90)
+			(at 137.668 256.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59115,7 +56032,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 144.78 256.54 0)
+			(at 135.89 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59126,7 +56043,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 144.78 256.54 0)
+			(at 135.89 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59137,7 +56054,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 144.78 256.54 90)
+			(at 135.89 256.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59589,17 +56506,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 41.91 436.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 41.91 416.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61874,7 +58780,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Kemet A7C0KS107M1HAAS031_2")
 		(lib_id "mr-parts:Kemet A7C0KS107M1HAAS031")
 		(at 185.42 25.4 270)
 		(unit 1)
@@ -63000,7 +59905,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Infineon BSS314PE_2")
 		(lib_id "mr-parts:Infineon BSS314PE")
 		(at 327.66 92.71 180)
 		(unit 1)
@@ -63351,17 +60255,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 106.68 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 106.68 155.956 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65441,7 +62334,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 262.89 0)
+		(at 142.24 262.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -65451,7 +62344,7 @@
 		(dnp no)
 		(uuid "22713eed-46f7-4ec6-8440-bc3a6a08ceb4")
 		(property "Reference" "#PWR0321"
-			(at 151.13 269.24 0)
+			(at 142.24 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65462,7 +62355,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 266.7 0)
+			(at 142.24 266.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -65472,7 +62365,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 262.89 0)
+			(at 142.24 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65483,7 +62376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 262.89 0)
+			(at 142.24 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65494,7 +62387,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 262.89 0)
+			(at 142.24 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66329,7 +63222,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_6")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 519.43 46.99 0)
 		(unit 1)
@@ -66427,7 +63319,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Nexperia PZU15B2,115_3")
 		(lib_id "mr-parts:Nexperia PZU15B2,115")
 		(at 278.13 152.4 180)
 		(unit 1)
@@ -66915,17 +63806,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 113.284 398.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "b0b93bc3-def3-4716-8a57-7d477576e07b")
 		)
@@ -67202,7 +64082,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Microchip MCP2518FDT-H/SL")
-		(at 60.96 261.62 0)
+		(at 58.42 257.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -67212,7 +64092,7 @@
 		(dnp no)
 		(uuid "284f2995-5125-4aeb-b87a-f642797ddd16")
 		(property "Reference" "CAN1"
-			(at 60.96 250.444 0)
+			(at 58.42 246.634 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -67222,7 +64102,7 @@
 			)
 		)
 		(property "Value" "MCP2518FDT-H/SL"
-			(at 60.96 273.304 0)
+			(at 58.42 269.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -67232,7 +64112,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Microchip MCP2518FDT-HSL"
-			(at 60.96 279.4 0)
+			(at 58.42 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67244,7 +64124,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/External-CAN-FD-Controller-with-SPI-Interface-DS20006027B.pdf"
-			(at 60.96 281.686 0)
+			(at 58.42 277.876 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67256,7 +64136,7 @@
 			)
 		)
 		(property "Description" "CAN Controller CAN 2.0 SPI Interface 14-SOIC"
-			(at 60.96 284.226 0)
+			(at 58.42 280.416 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67267,7 +64147,7 @@
 			)
 		)
 		(property "Part" "Microchip MCP2518FDT-H/SL"
-			(at 60.96 277.114 0)
+			(at 58.42 273.304 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67566,8 +64446,8 @@
 				)
 			)
 		)
-		(property "Part" "Microchip MCP4726A0T-E/CH"
-			(at 58.42 433.07 0)
+		(property "Note" "Part number suffix denotes I2C address (MCP4726A0T-E/CH = 0x60, A1 = 0x61, A2 = 0x62, A3 = 0x63)"
+			(at 58.42 447.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68839,7 +65719,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Infineon BSS314PE_1")
 		(lib_id "mr-parts:Infineon BSS314PE")
 		(at 313.69 92.71 0)
 		(mirror x)
@@ -69001,17 +65880,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 279.4 398.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 259.334 398.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69608,17 +66476,6 @@
 				)
 			)
 		)
-		(property "Part" "Murata GCJ31MR71E225KA12L"
-			(at 374.65 441.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "96ef3095-58f1-4496-a092-a922c8cca3e3")
 		)
@@ -69783,17 +66640,6 @@
 		)
 		(property "Description" "16 pF ±5% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 210.82 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kemet C0603X160J5GACAUTO"
-			(at 210.82 374.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69974,8 +66820,8 @@
 				)
 			)
 		)
-		(property "Part" "Microchip MCP4726A3T-E/CH"
-			(at 201.93 449.58 0)
+		(property "Note" "Part number suffix denotes I2C address (MCP4726A0T-E/CH = 0x60, A1 = 0x61, A2 = 0x62, A3 = 0x63)"
+			(at 201.93 463.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70613,6 +67459,98 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
+		(at 100.33 283.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2fccc1c8-016f-4a59-959d-d49a35491ca3")
+		(property "Reference" "C72"
+			(at 100.584 281.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 100.584 285.496 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
+			(at 100.33 296.926 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
+			(at 100.33 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
+			(at 100.33 298.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kyocera 08051C104K4Z2A"
+			(at 100.33 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "56863b57-10dc-4951-ac80-c716144d7db8")
+		)
+		(pin "1"
+			(uuid "2dfe3b72-d785-443e-91d8-25e9fb779bb0")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "C72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 130.81 128.27 0)
 		(unit 1)
@@ -70748,17 +67686,6 @@
 		)
 		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
 			(at 359.41 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 359.41 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71008,17 +67935,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 185.42 435.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 185.42 415.544 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71563,17 +68479,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 482.6 340.106 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "e2053eb4-661c-4479-96ee-27d7e447f296")
 		)
@@ -71928,7 +68833,6 @@
 		)
 	)
 	(symbol
-		(lib_name "MCC BZX84B5V6HE3-TP_1")
 		(lib_id "mr-parts:MCC BZX84B5V6HE3-TP")
 		(at 90.17 459.74 180)
 		(unit 1)
@@ -72314,115 +69218,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:TI_ISO1044BDR")
-		(at 264.16 406.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "37209582-e569-471a-ba7d-58dc33a4e5f9")
-		(property "Reference" "ICT3"
-			(at 264.16 398.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ISO1044BD"
-			(at 264.16 414.274 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:TI ISO1044BDR"
-			(at 264.16 416.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso1044.pdf"
-			(at 264.16 419.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Isolated CAN FD Transceiver, SOIC-8"
-			(at 264.16 421.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TI ISO1044BDR"
-			(at 264.16 424.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "ccb1fb70-c330-44cc-8313-e0aebccc3ddf")
-		)
-		(pin "2"
-			(uuid "bb2e820e-b0c0-4235-b58e-3478663d1ad8")
-		)
-		(pin "1"
-			(uuid "f146b07c-63a7-4f1b-9c98-823b0af0af3f")
-		)
-		(pin "8"
-			(uuid "85f2edef-be69-4a83-8773-a48664a926b1")
-		)
-		(pin "4"
-			(uuid "3e05846f-f00a-43a9-83cb-db2780e8d05f")
-		)
-		(pin "6"
-			(uuid "c82124be-2df0-4485-899d-4556bebc2d4a")
-		)
-		(pin "3"
-			(uuid "49bf2852-1518-45b5-9c7a-b60d1edcfa6f")
-		)
-		(pin "5"
-			(uuid "a02eb8b0-791f-4eae-932e-c43a591e46c6")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "ICT3")
 					(unit 1)
 				)
 			)
@@ -73192,17 +69987,6 @@
 		)
 		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
 			(at 477.52 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 477.52 62.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75011,17 +71795,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 482.6 318.516 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d88b45b5-63a4-4ff3-bc29-eb35d9dcc5fb")
 		)
@@ -75490,17 +72263,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 99.06 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 99.06 155.956 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76033,7 +72795,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 151.13 250.19 0)
+		(at 142.24 250.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -76043,7 +72805,7 @@
 		(dnp no)
 		(uuid "43c4b97a-c929-42b2-ba93-147711ef077f")
 		(property "Reference" "#PWR0320"
-			(at 151.13 254 0)
+			(at 142.24 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76054,7 +72816,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 151.13 246.38 0)
+			(at 142.24 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -76064,7 +72826,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 250.19 0)
+			(at 142.24 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76075,7 +72837,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 250.19 0)
+			(at 142.24 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76086,7 +72848,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 151.13 250.19 0)
+			(at 142.24 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77064,17 +73826,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 482.6 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 482.6 332.486 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78125,17 +74876,6 @@
 				)
 			)
 		)
-		(property "Part" "Kemet C0603X160J5GACAUTO"
-			(at 236.22 349.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "0d98570d-5f2e-4b6e-882d-b39701853e92")
 		)
@@ -78152,7 +74892,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_3")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 509.27 440.69 0)
 		(unit 1)
@@ -79266,7 +76005,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 144.78 262.89 180)
+		(at 135.89 262.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -79276,7 +76015,7 @@
 		(dnp no)
 		(uuid "4cba0fc7-1d68-49f8-b041-8662bc23335c")
 		(property "Reference" "R118"
-			(at 144.78 262.89 0)
+			(at 135.89 262.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79286,7 +76025,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 144.78 264.922 0)
+			(at 135.89 264.922 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79296,7 +76035,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 146.558 262.89 90)
+			(at 137.668 262.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79307,7 +76046,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 144.78 262.89 0)
+			(at 135.89 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79318,7 +76057,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 144.78 262.89 0)
+			(at 135.89 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79329,7 +76068,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 144.78 262.89 90)
+			(at 135.89 262.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79587,8 +76326,8 @@
 				)
 			)
 		)
-		(property "Part" "Microchip MCP4726A1T-E/CH"
-			(at 58.42 450.85 0)
+		(property "Note" "Part number suffix denotes I2C address (MCP4726A0T-E/CH = 0x60, A1 = 0x61, A2 = 0x62, A3 = 0x63)"
+			(at 58.42 464.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79710,6 +76449,83 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 91.44 294.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4eba0ddc-8087-4821-9780-33802095c2bd")
+		(property "Reference" "#PWR0275"
+			(at 91.44 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 91.44 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 91.44 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db5f6d3e-341c-419c-97c0-0ec0d5d5005b")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0275")
 					(unit 1)
 				)
 			)
@@ -79905,7 +76721,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 104.14 259.08 0)
+		(at 101.6 255.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -79915,7 +76731,7 @@
 		(dnp no)
 		(uuid "4f393d17-1ef6-43a2-a7dc-3599604a74b7")
 		(property "Reference" "C27"
-			(at 104.394 257.048 0)
+			(at 101.854 253.238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79926,7 +76742,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 104.394 261.366 0)
+			(at 101.854 257.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79937,7 +76753,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 104.14 272.796 0)
+			(at 101.6 268.986 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79948,7 +76764,7 @@
 			)
 		)
 		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 104.14 276.86 0)
+			(at 101.6 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79959,7 +76775,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 104.14 274.828 0)
+			(at 101.6 271.018 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79970,7 +76786,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 104.14 270.51 0)
+			(at 101.6 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80053,17 +76869,6 @@
 		)
 		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
 			(at 295.91 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 295.91 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80264,7 +77069,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_2")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 509.27 422.91 0)
 		(unit 1)
@@ -80688,17 +77492,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 24.13 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 24.13 83.566 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81271,17 +78064,6 @@
 		)
 		(property "Description" "16 pF ±5% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 210.82 349.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kemet C0603X160J5GACAUTO"
-			(at 210.82 349.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82216,83 +78998,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "PIN70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 201.93 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a0aa265-e38c-49fd-99cc-244aa6998a5e")
-		(property "Reference" "#PWR0165"
-			(at 201.93 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 201.93 40.894 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 201.93 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6bb555b-89d9-44e8-a6b5-02d7184a4ce9")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -84223,17 +80928,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 75.184 421.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "c08e68a4-6943-4a96-a866-12f27ab08fd3")
 		)
@@ -85248,7 +81942,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Kemet A7C0KS107M1HAAS031_1")
 		(lib_id "mr-parts:Kemet A7C0KS107M1HAAS031")
 		(at 193.04 25.4 270)
 		(unit 1)
@@ -85652,7 +82345,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 144.78 251.46 180)
+		(at 135.89 251.46 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -85662,7 +82355,7 @@
 		(dnp no)
 		(uuid "668bba5d-e37a-40c8-a5f8-a292aa1c5669")
 		(property "Reference" "R116"
-			(at 144.78 251.46 0)
+			(at 135.89 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85672,7 +82365,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 144.78 253.492 0)
+			(at 135.89 253.492 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85682,7 +82375,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 146.558 251.46 90)
+			(at 137.668 251.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85693,7 +82386,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 144.78 251.46 0)
+			(at 135.89 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85704,7 +82397,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 144.78 251.46 0)
+			(at 135.89 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85715,7 +82408,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 144.78 251.46 90)
+			(at 135.89 251.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85952,17 +82645,6 @@
 		)
 		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
 			(at 283.21 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 283.21 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86614,17 +83296,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 6.604 398.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "efd13642-11e4-4d25-9c6c-17e5bd02c2fa")
 		)
@@ -87027,7 +83698,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 104.14 252.73 0)
+		(at 101.6 248.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -87037,7 +83708,7 @@
 		(dnp no)
 		(uuid "6c6710cc-7642-4b86-8b94-586d7e4b241c")
 		(property "Reference" "#PWR0118"
-			(at 104.14 256.54 0)
+			(at 101.6 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87048,7 +83719,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 104.14 248.92 0)
+			(at 101.6 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87058,7 +83729,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 252.73 0)
+			(at 101.6 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87069,7 +83740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 252.73 0)
+			(at 101.6 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87080,7 +83751,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 104.14 252.73 0)
+			(at 101.6 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87187,6 +83858,83 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 100.33 288.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6dc479bf-f544-4e46-8558-376744a9badd")
+		(property "Reference" "#PWR0322"
+			(at 100.33 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 100.33 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 100.33 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32c20a3f-0628-4290-8779-385470c0f40f")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0322")
 					(unit 1)
 				)
 			)
@@ -88292,17 +85040,6 @@
 				)
 			)
 		)
-		(property "Part" "Sullins PRPC040SBAN-M71RC"
-			(at 421.64 22.86 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "87bf9365-a090-4f3c-b5d8-e37b333b6487")
 		)
@@ -88587,7 +85324,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 104.14 264.16 0)
+		(at 101.6 260.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -88597,7 +85334,7 @@
 		(dnp no)
 		(uuid "72a24608-7576-4071-bbba-88ccd71873e2")
 		(property "Reference" "#PWR0119"
-			(at 104.14 270.51 0)
+			(at 101.6 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88608,7 +85345,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 104.14 267.97 0)
+			(at 101.6 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -88618,7 +85355,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 264.16 0)
+			(at 101.6 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88629,7 +85366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 264.16 0)
+			(at 101.6 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88640,7 +85377,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 104.14 264.16 0)
+			(at 101.6 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88888,17 +85625,6 @@
 			)
 		)
 		(property "Description" "Schottky diode 40 V 3A Through Hole DO-201AD"
-			(at 420.37 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "STM 1N5822RL"
 			(at 420.37 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -91078,17 +87804,6 @@
 				)
 			)
 		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 401.32 31.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "93ca2237-73e2-4ea7-849e-1edd1145e7c6")
 		)
@@ -92460,17 +89175,6 @@
 				)
 			)
 		)
-		(property "Part" "Amphenol 68001-416HLF"
-			(at 466.09 463.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d216085b-7900-4171-993e-96a7fc2808e4")
 		)
@@ -92896,17 +89600,6 @@
 				)
 			)
 		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 345.44 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "68d9daa4-505e-40b8-951b-7adfbf7025f7")
 		)
@@ -93174,17 +89867,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 382.27 462.026 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d3908c9b-b727-4c11-aef4-d63601d5ead1")
 		)
@@ -93201,7 +89883,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_1")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 57.15 87.63 0)
 		(unit 1)
@@ -93441,8 +90122,8 @@
 				)
 			)
 		)
-		(property "Part" "Microchip MCP4726A2T-E/CH"
-			(at 201.93 431.8 0)
+		(property "Note" "Part number suffix denotes I2C address (MCP4726A0T-E/CH = 0x60, A1 = 0x61, A2 = 0x62, A3 = 0x63)"
+			(at 201.93 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93738,6 +90419,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
+		(at 82.55 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "822414bf-e7af-4e9f-a941-bb604af9a681")
+		(property "Reference" "R105"
+			(at 82.55 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kR"
+			(at 82.55 262.128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 80.772 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
+			(at 82.55 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 82.55 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT10K0-HP"
+			(at 82.55 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9c720002-0f1d-4446-823e-d906da3a86c0")
+		)
+		(pin "1"
+			(uuid "44678ade-f962-4034-a0f8-27aa768e822d")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -94579,17 +91350,6 @@
 		)
 		(property "Description" "16 pF ±5% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 229.87 318.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kemet C0603X160J5GACAUTO"
-			(at 229.87 318.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95661,17 +92421,6 @@
 				)
 			)
 		)
-		(property "Part" "Kemet C0603X160J5GACAUTO"
-			(at 204.47 318.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "661c7dd5-a3dc-41e1-9680-0512ca3a80f2")
 		)
@@ -96040,7 +92789,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_1")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 751.84 368.3 0)
 		(unit 1)
@@ -96557,17 +93305,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 41.91 454.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 41.91 434.594 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98117,17 +94854,6 @@
 				)
 			)
 		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 424.18 406.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "adc5221a-0266-4405-9f8f-d6e5409ea01d")
 		)
@@ -98138,6 +94864,82 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 124.46 283.21 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91601527-435f-4882-8935-647541900912")
+		(property "Reference" "TP2"
+			(at 124.46 281.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN2 Clock"
+			(at 124.46 289.814 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 124.46 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 124.46 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09f506db-97c1-4ab2-ab9d-1f50900a56ad")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -98939,17 +95741,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 100.33 397.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 80.264 397.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100316,17 +97107,6 @@
 		)
 		(property "Description" "2.2 µF ±10% 25V Ceramic Capacitor X7R 1206 (3216 Metric)"
 			(at 374.65 403.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Murata GCJ31MR71E225KA12L"
-			(at 374.65 403.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102212,17 +98992,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 52.324 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4d0c98d4-f55b-45f3-af5c-ab44fdb82dd0")
 		)
@@ -102477,17 +99246,6 @@
 				)
 			)
 		)
-		(property "Part" "Diodes Inc DMN6075SQ-7"
-			(at 535.94 62.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "0f948d96-1ef9-4cd7-ab09-9d21226e0595")
 		)
@@ -102501,115 +99259,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "Q9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:TI_ISO1044BDR")
-		(at 120.65 406.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9f7c65cd-2416-4b7a-9e90-841044f62d58")
-		(property "Reference" "ICT2"
-			(at 120.65 398.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ISO1044BD"
-			(at 120.65 414.274 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:TI ISO1044BDR"
-			(at 120.65 416.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso1044.pdf"
-			(at 120.65 419.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Isolated CAN FD Transceiver, SOIC-8"
-			(at 120.65 421.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TI ISO1044BDR"
-			(at 120.65 424.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "757d1852-4821-4f11-9222-5761667f9128")
-		)
-		(pin "2"
-			(uuid "8e6d9035-70aa-419b-a985-5a7b49e732f0")
-		)
-		(pin "1"
-			(uuid "07b240fe-de1c-4261-a022-3ae3f3298401")
-		)
-		(pin "8"
-			(uuid "5e39742d-b167-493e-a51c-7fc6f0c1774b")
-		)
-		(pin "4"
-			(uuid "1bbab274-d793-4978-8697-3a5ad9eeb8e6")
-		)
-		(pin "6"
-			(uuid "ec5c9e9c-432a-4b7e-b550-1a97104702b2")
-		)
-		(pin "3"
-			(uuid "bc0d9ee2-d7f2-415b-9fb6-d739813864b0")
-		)
-		(pin "5"
-			(uuid "472c91b9-9d12-4d50-b6cd-5d946e71571c")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "ICT2")
 					(unit 1)
 				)
 			)
@@ -104342,17 +100991,6 @@
 				)
 			)
 		)
-		(property "Part" "Kemet C0603X160J5GACAUTO"
-			(at 236.22 374.65 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "bbb631a0-9ebf-4493-a6ed-e9b172af7d54")
 		)
@@ -105214,17 +101852,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 150.114 397.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "445285d4-37ca-469b-9131-a35da4e6e05a")
 		)
@@ -105403,17 +102030,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 508 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 508 288.036 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106566,6 +103182,96 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
+		(at 81.28 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad8f2b8e-ab4d-4ca7-acf9-51b98a4760d0")
+		(property "Reference" "R107"
+			(at 81.28 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kR"
+			(at 81.28 290.068 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 79.502 292.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
+			(at 81.28 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 81.28 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT10K0-HP"
+			(at 81.28 292.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e565d79a-58eb-4518-a526-a7c6985728d3")
+		)
+		(pin "1"
+			(uuid "d830739e-ed02-47c6-9eb9-673ea67d55ad")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "R107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 68.58 398.78 270)
 		(unit 1)
@@ -106633,17 +103339,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 68.58 398.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 48.514 398.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108936,17 +105631,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 190.754 397.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "64387889-0933-4b4e-9157-5d7b738fb3b7")
 		)
@@ -109019,17 +105703,6 @@
 		)
 		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
 			(at 331.47 407.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 331.47 407.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109293,6 +105966,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0272")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
+		(at 82.55 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b906d94b-fb63-4f4b-ac7c-1ec68c2e4ff1")
+		(property "Reference" "R106"
+			(at 82.55 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kR"
+			(at 82.55 267.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 80.772 269.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
+			(at 82.55 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 82.55 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT10K0-HP"
+			(at 82.55 269.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "00bd8c70-752c-4c99-8db2-e9ac8059c69d")
+		)
+		(pin "1"
+			(uuid "cec855ec-5dad-45b5-85dd-b8d7bf706315")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -109816,17 +106579,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 179.07 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Amphenol 68001-416HLF"
 			(at 179.07 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -110546,17 +107298,6 @@
 			)
 		)
 		(property "Description" "Schottky diode 40 V 3A Through Hole DO-201AD"
-			(at 482.6 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "STM 1N5822RL"
 			(at 482.6 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -112486,17 +109227,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 730.504 383.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "eb660aca-b0af-45f0-ad18-61687a1870a1")
 		)
@@ -112756,17 +109486,6 @@
 			)
 		)
 		(property "Description" "Schottky diode 40 V 3A Through Hole DO-201AD"
-			(at 541.02 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "STM 1N5822RL"
 			(at 541.02 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -113277,17 +109996,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 245.11 397.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 225.044 397.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116166,6 +112874,115 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:TI ISO1044BDR")
+		(at 120.65 406.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbe20dc7-8185-4a34-b627-c1a8dbc41890")
+		(property "Reference" "ICT2"
+			(at 120.65 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ISO1044BDR"
+			(at 120.65 414.274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:TI ISO1044BDR"
+			(at 120.65 416.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso1044.pdf"
+			(at 120.65 419.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Isolated CAN FD Transceiver, SOIC-8"
+			(at 120.65 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "TI ISO1044BDR"
+			(at 120.65 424.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7d707ddc-4a71-4b9b-8c04-ed6cea1d7060")
+		)
+		(pin "1"
+			(uuid "f445829d-2957-428d-9c22-93863144a8c9")
+		)
+		(pin "7"
+			(uuid "4085e4c6-745d-455f-9adf-8502bc7d3618")
+		)
+		(pin "6"
+			(uuid "83cda27a-20f7-4fbd-9de1-837fd5e10919")
+		)
+		(pin "3"
+			(uuid "edddf393-6c8e-48b4-8695-e255a3459327")
+		)
+		(pin "5"
+			(uuid "f6643bde-676c-4064-afe4-53bd79820e38")
+		)
+		(pin "4"
+			(uuid "25ae031d-bc6c-41c9-934d-4046e15f950f")
+		)
+		(pin "8"
+			(uuid "74dbc1fe-6eba-4328-925b-ef37838f036d")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "ICT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 454.66 448.31 0)
 		(unit 1)
@@ -116498,17 +113315,6 @@
 				)
 			)
 		)
-		(property "Part" "Yageo AC2512FK-0720RL"
-			(at 411.48 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "b3c13aa2-94fc-4227-ab20-0eda5e76abb3")
 		)
@@ -116691,96 +113497,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0158")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Stackpole RMCA0805FT4K70-HP")
-		(at 195.58 44.45 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ccd0b2fc-0c74-4775-b319-0c09c861d2e7")
-		(property "Reference" "R13"
-			(at 195.58 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7kR"
-			(at 195.58 42.164 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 197.358 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 195.58 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 195.58 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RMCA0805FT4K70-HP"
-			(at 195.58 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "587212bb-488c-4e2b-96a9-7075e6d05f1a")
-		)
-		(pin "1"
-			(uuid "96470dbf-8a73-4af4-b3a8-c476a72c237e")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -117483,7 +114199,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_1")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 509.27 386.08 0)
 		(unit 1)
@@ -118053,17 +114768,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 642.62 383.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 622.554 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118692,6 +115396,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 92.71 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2fdd170-885f-4649-a7b4-409c10efe0fa")
+		(property "Reference" "#PWR0274"
+			(at 92.71 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 92.71 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 92.71 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a266742-e99a-44b2-844b-6dea51d0cb86")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0274")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 361.95 455.93 0)
 		(unit 1)
@@ -119007,6 +115788,115 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R129")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:TI ISO1044BDR")
+		(at 264.16 406.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4342596-516d-4f93-a58d-d8eb4b046856")
+		(property "Reference" "ICT3"
+			(at 264.16 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ISO1044BDR"
+			(at 264.16 414.274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:TI ISO1044BDR"
+			(at 264.16 416.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso1044.pdf"
+			(at 264.16 419.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Isolated CAN FD Transceiver, SOIC-8"
+			(at 264.16 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "TI ISO1044BDR"
+			(at 264.16 424.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "109bb44f-43b0-421f-bb3b-837f9b67a425")
+		)
+		(pin "1"
+			(uuid "e876d316-730a-4f2c-8985-c9535fd4bdf1")
+		)
+		(pin "7"
+			(uuid "c451be9c-49c2-459b-85b6-66884cab8baa")
+		)
+		(pin "6"
+			(uuid "3a8d7fd0-73cc-4a30-98c9-1b81c59e0f96")
+		)
+		(pin "3"
+			(uuid "460ac2be-0a47-4cfe-ba08-6251194a0325")
+		)
+		(pin "5"
+			(uuid "f19d3236-09f5-41fc-9214-1ae9b19d19cd")
+		)
+		(pin "4"
+			(uuid "bd1ecb3d-3ea6-47cc-b596-24e56d5619f4")
+		)
+		(pin "8"
+			(uuid "a24c2ee8-4ddc-4028-95ab-8ab6b63c3d69")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "ICT3")
 					(unit 1)
 				)
 			)
@@ -119333,17 +116223,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 482.6 310.896 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "38b6ad61-4450-40d8-b714-1817f90555c7")
 		)
@@ -119455,7 +116334,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_4")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 509.27 458.47 0)
 		(unit 1)
@@ -120498,17 +117376,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 508 272.796 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "642bbde6-4779-46e6-9e55-e1e607ae0fb3")
 		)
@@ -120786,6 +117653,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "PIN69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
+		(at 81.28 297.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d9130d30-656c-4736-a1d6-b3472b36584e")
+		(property "Reference" "R108"
+			(at 81.28 297.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kR"
+			(at 81.28 295.148 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 79.502 297.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
+			(at 81.28 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 81.28 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT10K0-HP"
+			(at 81.28 297.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a4e383f9-7ef7-4cf9-9fa2-f5f42ec485b0")
+		)
+		(pin "1"
+			(uuid "ce06c190-af29-425d-9c0e-905e341447ee")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -121137,17 +118094,6 @@
 				)
 			)
 		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 331.47 445.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "c153c87c-b34a-4a4c-ab89-c2b891620b4f")
 		)
@@ -121164,7 +118110,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_1")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 731.52 342.9 0)
 		(unit 1)
@@ -121524,7 +118469,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_1")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 643.89 368.3 0)
 		(unit 1)
@@ -122311,6 +119255,83 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0291")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 100.33 276.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "deee5012-f8fd-49c2-bf0a-600f7b3376fd")
+		(property "Reference" "#PWR0165"
+			(at 100.33 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 100.33 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 100.33 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ca25de4-03ea-4e63-88a3-8f8597388235")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -123241,17 +120262,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 185.42 433.324 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "1239d3fc-94a4-4756-8595-b9538719ac7f")
 		)
@@ -123685,7 +120695,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_1")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 509.27 403.86 0)
 		(unit 1)
@@ -124441,7 +121450,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 270.51 0)
+		(at 39.37 266.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -124451,7 +121460,7 @@
 		(dnp no)
 		(uuid "e3456144-6f86-4dd0-a8fb-cab25f3b2790")
 		(property "Reference" "#PWR089"
-			(at 41.91 276.86 0)
+			(at 39.37 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -124462,7 +121471,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 41.91 274.32 0)
+			(at 39.37 270.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -124472,7 +121481,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 270.51 0)
+			(at 39.37 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -124483,7 +121492,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 270.51 0)
+			(at 39.37 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -124494,7 +121503,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 270.51 0)
+			(at 39.37 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -126119,6 +123128,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 38.1 294.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7776598-7f74-4a22-a73f-2c6d578b130a")
+		(property "Reference" "#PWR093"
+			(at 38.1 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c620943-d949-4039-a65f-19dc3d53026e")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 336.55 134.62 270)
 		(unit 1)
@@ -126186,17 +123272,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 336.55 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 316.484 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -127237,17 +124312,6 @@
 				)
 			)
 		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 424.18 444.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "90456ec7-409d-4131-8f09-ed14ddb84bb1")
 		)
@@ -127724,17 +124788,6 @@
 				)
 			)
 		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 508 251.206 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "bfa1f420-ea4c-447b-b871-7f927edd1552")
 		)
@@ -128084,6 +125137,82 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0192")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 124.46 271.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee7a9be7-1f38-4dca-8c9f-e59c873d41d0")
+		(property "Reference" "TP1"
+			(at 124.46 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN1 Clock"
+			(at 124.46 278.384 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 124.46 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 124.46 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11f30ca9-e497-493d-884d-54c13c4c0e67")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -130705,7 +127834,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_7")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 509.27 477.52 0)
 		(unit 1)
@@ -131055,17 +128183,6 @@
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
 			(at 234.95 420.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 214.884 420.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131759,6 +128876,134 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Microchip MCP2518FDT-H/SL")
+		(at 57.15 285.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd0b5fe1-48d8-45f9-a872-98f00ee85f24")
+		(property "Reference" "CAN2"
+			(at 57.15 274.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "MCP2518FDT-H/SL"
+			(at 57.15 297.434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Microchip MCP2518FDT-HSL"
+			(at 57.15 303.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/External-CAN-FD-Controller-with-SPI-Interface-DS20006027B.pdf"
+			(at 57.15 305.816 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" "CAN Controller CAN 2.0 SPI Interface 14-SOIC"
+			(at 57.15 308.356 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Microchip MCP2518FDT-H/SL"
+			(at 57.15 301.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "9c55e6a4-4881-41b8-b2e0-4a8c62154d75")
+		)
+		(pin "2"
+			(uuid "5d814b88-8673-4532-83da-13fc0253ec53")
+		)
+		(pin "3"
+			(uuid "ec8cb8f4-13ab-4447-af38-a0768be3b563")
+		)
+		(pin "10"
+			(uuid "4d7d2f1a-8752-4286-9711-3980e004d12e")
+		)
+		(pin "5"
+			(uuid "134e1719-b60a-4101-8afa-9d213a375231")
+		)
+		(pin "7"
+			(uuid "779e8376-c6b1-4078-852a-7bafb4d2e533")
+		)
+		(pin "9"
+			(uuid "05add367-878c-4938-ad01-09ba103e5c6e")
+		)
+		(pin "11"
+			(uuid "69df2f7b-069f-48a0-9daf-84582903dbc5")
+		)
+		(pin "8"
+			(uuid "f80468ed-b760-4b63-8ffe-42b7ac7e148d")
+		)
+		(pin "4"
+			(uuid "9c0f4ce9-82a5-4cbd-89f9-888423cd1d9d")
+		)
+		(pin "12"
+			(uuid "44458339-bf76-42e9-8b24-2a31488667f3")
+		)
+		(pin "1"
+			(uuid "eead9007-1dfe-4c04-87fa-c7764367e526")
+		)
+		(pin "14"
+			(uuid "89b67c1c-2c88-43b4-bbee-b7751cc6747e")
+		)
+		(pin "13"
+			(uuid "5442c692-6ea4-49ad-91f7-22ef76179e2f")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "CAN2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 102.87 378.46 0)
 		(unit 1)
@@ -132209,7 +129454,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Vishay VOLA617A_1")
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 623.57 342.9 0)
 		(unit 1)
