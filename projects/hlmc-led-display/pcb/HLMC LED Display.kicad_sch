@@ -1363,16 +1363,6 @@
 		)
 		(uuid "2704c2f8-4d76-49fa-b05e-3b210d438cde")
 	)
-	(text "Merge General / Comms Lost?"
-		(exclude_from_sim no)
-		(at 164.338 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "30293e2b-7d05-41bd-a365-923e131f3530")
-	)
 	(text "Cable"
 		(exclude_from_sim no)
 		(at 14.986 53.594 0)
@@ -1383,6 +1373,16 @@
 			(justify left bottom)
 		)
 		(uuid "bccdea35-6fd8-452d-b6d7-fa5015fb236a")
+	)
+	(text "Motor Cooling"
+		(exclude_from_sim no)
+		(at 133.096 24.638 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "dc59f2f0-4ba5-4a97-8ca7-5f06b6e20673")
 	)
 	(text "Helm Controller Header"
 		(exclude_from_sim no)
@@ -2248,7 +2248,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 40.64 0)
+		(at 175.26 76.2 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2259,7 +2259,7 @@
 		(dnp no)
 		(uuid "0ee14b66-fb5a-4016-8b46-5ca6ef1303a7")
 		(property "Reference" "LED18"
-			(at 175.26 37.592 0)
+			(at 175.26 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2269,7 +2269,7 @@
 			)
 		)
 		(property "Value" "10KW Speed High"
-			(at 175.26 43.18 0)
+			(at 175.26 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2279,7 +2279,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 51.054 0)
+			(at 175.26 86.614 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2290,7 +2290,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 53.34 0)
+			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2301,7 +2301,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 49.022 0)
+			(at 175.26 84.582 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2312,7 +2312,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 46.99 0)
+			(at 175.26 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2483,7 +2483,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 31.75 0)
+		(at 67.31 182.88 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2492,9 +2492,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "16108f17-88e5-47cf-a503-a4eda0b99062")
-		(property "Reference" "LED13"
-			(at 153.67 28.702 0)
+		(uuid "15e369f5-aa91-4119-aafa-37ed668117f8")
+		(property "Reference" "LED51"
+			(at 67.31 179.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2503,8 +2503,8 @@
 				)
 			)
 		)
-		(property "Value" "5KW Selected"
-			(at 153.67 34.29 0)
+		(property "Value" "Beacon Mode"
+			(at 67.31 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2514,7 +2514,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 42.164 0)
+			(at 67.31 193.294 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2525,7 +2525,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 44.45 0)
+			(at 67.31 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2536,7 +2536,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 40.132 0)
+			(at 67.31 191.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2547,7 +2547,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 38.1 0)
+			(at 67.31 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2558,15 +2558,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "33e3d308-70e6-4e6c-a9e3-43fa49deda3f")
+			(uuid "35aaa01d-6081-467e-8bf5-d1f6ed267227")
 		)
 		(pin "2"
-			(uuid "94812990-21da-44db-96fe-43cd8aef0992")
+			(uuid "dee60b5f-d69d-4822-a70a-60668b81fe2a")
 		)
 		(instances
 			(project "HLMC LED Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "LED13")
+					(reference "LED51")
 					(unit 1)
 				)
 			)
@@ -2583,8 +2583,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "17efbf82-32a5-480d-bdcf-a5b46e7c9186")
-		(property "Reference" "LED21"
+		(uuid "16108f17-88e5-47cf-a503-a4eda0b99062")
+		(property "Reference" "LED13"
 			(at 153.67 64.262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2594,7 +2594,7 @@
 				)
 			)
 		)
-		(property "Value" "5KW Enabled"
+		(property "Value" "5KW Selected"
 			(at 153.67 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2639,6 +2639,97 @@
 		)
 		(property "Part" "Kingbright WP383SURDTK"
 			(at 153.67 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33e3d308-70e6-4e6c-a9e3-43fa49deda3f")
+		)
+		(pin "2"
+			(uuid "94812990-21da-44db-96fe-43cd8aef0992")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 153.67 102.87 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17efbf82-32a5-480d-bdcf-a5b46e7c9186")
+		(property "Reference" "LED21"
+			(at 153.67 99.822 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5KW Enabled"
+			(at 153.67 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 153.67 113.284 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 153.67 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 153.67 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 153.67 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2756,7 +2847,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 58.42 0)
+		(at 153.67 93.98 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2767,7 +2858,7 @@
 		(dnp no)
 		(uuid "1c04f44c-1e47-487b-a8e1-d37f62f61c8c")
 		(property "Reference" "LED16"
-			(at 153.67 55.372 0)
+			(at 153.67 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2777,7 +2868,7 @@
 			)
 		)
 		(property "Value" "5KW Speed Low"
-			(at 153.67 60.96 0)
+			(at 153.67 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2787,7 +2878,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 68.834 0)
+			(at 153.67 104.394 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2798,7 +2889,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 71.12 0)
+			(at 153.67 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2809,7 +2900,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 66.802 0)
+			(at 153.67 102.362 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2820,7 +2911,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 64.77 0)
+			(at 153.67 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3014,6 +3105,97 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 88.9 107.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30961500-fa1b-44be-ac19-5c26028b9e55")
+		(property "Reference" "LED30"
+			(at 88.9 104.902 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fail Safe Active"
+			(at 88.9 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 88.9 118.364 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 88.9 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 88.9 116.332 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a1e9854-d818-4785-8517-8e5157c16ff9")
+		)
+		(pin "2"
+			(uuid "3ea411bd-03fe-45d8-9eb9-12af7596d659")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
 		(at 175.26 58.42 0)
 		(mirror y)
 		(unit 1)
@@ -3023,8 +3205,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3da99aef-998e-4ecd-ac44-5f1fcc02e05f")
-		(property "Reference" "LED20"
+		(uuid "3845bebd-79e0-4964-8669-12bf735743b2")
+		(property "Reference" "LED38"
 			(at 175.26 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3034,7 +3216,7 @@
 				)
 			)
 		)
-		(property "Value" "10KW Speed Low"
+		(property "Value" "10KW Regen"
 			(at 175.26 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3089,6 +3271,188 @@
 			)
 		)
 		(pin "1"
+			(uuid "a783749a-ae4a-4506-a096-e84807d2e3af")
+		)
+		(pin "2"
+			(uuid "4ffedcd5-9667-4faa-8282-f9275f408146")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 67.31 138.43 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ad0ad8b-c288-4e0e-a3d8-4f845b58ed80")
+		(property "Reference" "LED46"
+			(at 67.31 135.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Anchor Light"
+			(at 67.31 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 67.31 148.844 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 67.31 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 67.31 146.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea201935-b194-4d01-95dc-e15376ba9f5a")
+		)
+		(pin "2"
+			(uuid "9a35504e-affa-48e9-b7ed-29ad58b0279b")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 175.26 93.98 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3da99aef-998e-4ecd-ac44-5f1fcc02e05f")
+		(property "Reference" "LED20"
+			(at 175.26 90.932 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10KW Speed Low"
+			(at 175.26 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 175.26 104.394 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 175.26 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 175.26 102.362 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 175.26 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
 			(uuid "3848bf71-8ffb-4e32-8496-7bef961bf9e6")
 		)
 		(pin "2"
@@ -3105,7 +3469,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 40.64 0)
+		(at 88.9 118.11 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3114,9 +3478,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4d648af5-0f72-4a14-b661-95b217e88a9c")
-		(property "Reference" "LED14"
-			(at 153.67 37.592 0)
+		(uuid "3f32f242-ba7c-4f89-b0a8-76e051a7e1b7")
+		(property "Reference" "LED33"
+			(at 88.9 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3125,8 +3489,8 @@
 				)
 			)
 		)
-		(property "Value" "5KW Speed High"
-			(at 153.67 43.18 0)
+		(property "Value" "E-Stop Active"
+			(at 88.9 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3136,7 +3500,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 51.054 0)
+			(at 88.9 128.524 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3147,7 +3511,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 53.34 0)
+			(at 88.9 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3158,7 +3522,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 49.022 0)
+			(at 88.9 126.492 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3169,7 +3533,189 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 46.99 0)
+			(at 88.9 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4915aa78-c4fe-4358-924d-9789673aa80e")
+		)
+		(pin "2"
+			(uuid "6dd50352-f048-4b41-acfb-7c29dc0c4566")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 120.65 127 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45c6ca02-f231-4fb8-8907-e15997a5e351")
+		(property "Reference" "LED29"
+			(at 120.65 123.952 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Bilge High Water Alarm"
+			(at 120.65 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 120.65 137.414 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 120.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 120.65 135.382 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 120.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6d10a8f-12bf-4512-a771-e29d33f15f14")
+		)
+		(pin "2"
+			(uuid "0a4a3565-a811-4d92-aa46-c8eb958bf906")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 153.67 76.2 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d648af5-0f72-4a14-b661-95b217e88a9c")
+		(property "Reference" "LED14"
+			(at 153.67 73.152 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5KW Speed High"
+			(at 153.67 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 153.67 86.614 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 153.67 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 153.67 84.582 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 153.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3280,6 +3826,188 @@
 			(project "HLMC LED Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "LED26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 175.26 40.64 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "519c56d4-4f9d-420d-bbbe-f423710e109e")
+		(property "Reference" "LED32"
+			(at 175.26 37.592 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10KW Neutral"
+			(at 175.26 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 175.26 51.054 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 175.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 175.26 49.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 175.26 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b9711e0-5481-42ba-bb33-02e6c9bf0355")
+		)
+		(pin "2"
+			(uuid "1efc224e-ea86-44c7-8a27-f5c49d5b9c28")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 120.65 109.22 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54d6316a-13ec-42e9-aa87-4c3fd5073b42")
+		(property "Reference" "LED27"
+			(at 120.65 106.172 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Bilge 2KGM"
+			(at 120.65 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 120.65 119.634 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 120.65 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 120.65 117.602 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 120.65 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "575e6b3a-56d8-4367-af8b-33a382e722a0")
+		)
+		(pin "2"
+			(uuid "bf4a6ebd-a030-4206-bafd-1481c4255a2d")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED27")
 					(unit 1)
 				)
 			)
@@ -3579,7 +4307,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 31.75 0)
+		(at 175.26 67.31 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3590,7 +4318,7 @@
 		(dnp no)
 		(uuid "5ab1e2b8-e12a-4b12-be0c-9e392385bbf8")
 		(property "Reference" "LED17"
-			(at 175.26 28.702 0)
+			(at 175.26 64.262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3600,7 +4328,7 @@
 			)
 		)
 		(property "Value" "10KW Selected"
-			(at 175.26 34.29 0)
+			(at 175.26 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3610,7 +4338,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 42.164 0)
+			(at 175.26 77.724 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3621,7 +4349,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 44.45 0)
+			(at 175.26 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3632,7 +4360,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 40.132 0)
+			(at 175.26 75.692 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3643,7 +4371,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 38.1 0)
+			(at 175.26 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3670,98 +4398,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 87.63 49.53 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "61c1d65f-1dfd-4ecd-a2cd-ec467ed15f14")
-		(property "Reference" "LED3"
-			(at 87.63 46.482 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Alarm Status"
-			(at 87.63 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 87.63 59.944 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 87.63 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 87.63 57.912 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kingbright WP383SURDTK"
-			(at 87.63 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "780b4ced-e0f1-40bc-ac3a-32cffabc2df1")
-		)
-		(pin "2"
-			(uuid "996828af-eda1-4555-b65c-fd66167e5f5a")
-		)
-		(instances
-			(project "HLMC LED Display"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "LED3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 85.09 0)
+		(at 175.26 120.65 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3772,7 +4409,7 @@
 		(dnp no)
 		(uuid "61d1ac83-5d46-49b6-8aaa-82f4c80c511d")
 		(property "Reference" "LED25"
-			(at 175.26 82.042 0)
+			(at 175.26 117.602 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3782,7 +4419,7 @@
 			)
 		)
 		(property "Value" "10KW General Alarm"
-			(at 175.26 87.63 0)
+			(at 175.26 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3792,7 +4429,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 95.504 0)
+			(at 175.26 131.064 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3803,7 +4440,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 97.79 0)
+			(at 175.26 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3814,7 +4451,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 93.472 0)
+			(at 175.26 129.032 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3825,7 +4462,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 91.44 0)
+			(at 175.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3936,6 +4573,97 @@
 			(project "HLMC LED Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "LED7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 67.31 173.99 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63fe943f-ddbc-4dc8-bd96-3c6ae7a332e2")
+		(property "Reference" "LED50"
+			(at 67.31 170.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Locate Mode"
+			(at 67.31 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 67.31 184.404 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 67.31 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 67.31 182.372 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 67.31 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3da48c6-8597-4aa1-adf1-68b61287f5a1")
+		)
+		(pin "2"
+			(uuid "5c4e0ced-caba-4d7b-8666-a13e8c8e2c87")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED50")
 					(unit 1)
 				)
 			)
@@ -4110,7 +4838,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 67.31 0)
+		(at 175.26 102.87 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4121,7 +4849,7 @@
 		(dnp no)
 		(uuid "8231103e-2f5f-491b-8df2-a3bedbd1fe99")
 		(property "Reference" "LED22"
-			(at 175.26 64.262 0)
+			(at 175.26 99.822 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4131,7 +4859,7 @@
 			)
 		)
 		(property "Value" "10KW Enabled"
-			(at 175.26 69.85 0)
+			(at 175.26 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4141,7 +4869,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 77.724 0)
+			(at 175.26 113.284 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4152,7 +4880,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 80.01 0)
+			(at 175.26 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4163,7 +4891,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 75.692 0)
+			(at 175.26 111.252 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4174,7 +4902,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 73.66 0)
+			(at 175.26 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4201,7 +4929,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 49.53 0)
+		(at 153.67 85.09 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4212,7 +4940,7 @@
 		(dnp no)
 		(uuid "83c8e262-2ca5-473a-b718-482a8cc33c4a")
 		(property "Reference" "LED15"
-			(at 153.67 46.482 0)
+			(at 153.67 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4222,7 +4950,7 @@
 			)
 		)
 		(property "Value" "5KW Speed Mid"
-			(at 153.67 52.07 0)
+			(at 153.67 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4232,7 +4960,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 59.944 0)
+			(at 153.67 95.504 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4243,7 +4971,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 62.23 0)
+			(at 153.67 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4254,7 +4982,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 57.912 0)
+			(at 153.67 93.472 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,7 +4993,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 55.88 0)
+			(at 153.67 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4285,6 +5013,188 @@
 			(project "HLMC LED Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "LED15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 64.77 109.22 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83ca128f-a687-4b93-9f8b-5a805589c019")
+		(property "Reference" "LED34"
+			(at 64.77 106.172 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Helm Heartbeat"
+			(at 64.77 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 64.77 119.634 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 64.77 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 64.77 117.602 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 64.77 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "991085aa-fcd0-4dff-972a-0e7bb1ed2d57")
+		)
+		(pin "2"
+			(uuid "1080ff44-4606-4019-8068-34e01ac71950")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 67.31 156.21 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89dd36d5-21ed-4850-b407-be1bd700c936")
+		(property "Reference" "LED48"
+			(at 67.31 153.162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Steaming"
+			(at 67.31 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 67.31 166.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 67.31 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 67.31 164.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 67.31 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe06f390-1be7-4670-9984-8fafc76bd36a")
+		)
+		(pin "2"
+			(uuid "5cffb5b4-c656-4e04-928d-d5fc83b2c417")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED48")
 					(unit 1)
 				)
 			)
@@ -4383,7 +5293,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 76.2 0)
+		(at 153.67 111.76 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4394,7 +5304,7 @@
 		(dnp no)
 		(uuid "9024ab37-90eb-4985-b1b4-f730d0e06c8d")
 		(property "Reference" "LED12"
-			(at 153.67 73.152 0)
+			(at 153.67 108.712 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4404,7 +5314,7 @@
 			)
 		)
 		(property "Value" "5KW Comms Lost"
-			(at 153.67 78.74 0)
+			(at 153.67 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4414,7 +5324,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 86.614 0)
+			(at 153.67 122.174 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4425,7 +5335,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 88.9 0)
+			(at 153.67 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4436,7 +5346,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 84.582 0)
+			(at 153.67 120.142 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4447,7 +5357,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 82.55 0)
+			(at 153.67 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4621,6 +5531,188 @@
 			(project "HLMC LED Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0248")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 153.67 49.53 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a13a7d87-5f02-40b5-9e04-706587249ffa")
+		(property "Reference" "LED41"
+			(at 153.67 46.482 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5KW Astern"
+			(at 153.67 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 153.67 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 153.67 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 153.67 57.912 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 153.67 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1949d2c2-0092-4997-894c-dc350b455999")
+		)
+		(pin "2"
+			(uuid "adbd1ccd-6cf5-491f-a3ae-e9b1caf4b930")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 175.26 129.54 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4296060-e073-40c7-b77c-91b7b2f898e8")
+		(property "Reference" "LED36"
+			(at 175.26 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10KW Throttled"
+			(at 175.26 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 175.26 139.954 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 175.26 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 175.26 137.922 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 175.26 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1cdda90-fa8c-418c-a9b2-6e1e208cd07a")
+		)
+		(pin "2"
+			(uuid "6c3ab9f9-6c3f-46ec-93ef-8e90cab9cfbf")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED36")
 					(unit 1)
 				)
 			)
@@ -4982,7 +6074,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 85.09 0)
+		(at 153.67 58.42 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4991,9 +6083,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b35ba7a2-b337-4016-9501-42c690773e6f")
-		(property "Reference" "LED24"
-			(at 153.67 82.042 0)
+		(uuid "b17e2e1d-d1d5-4352-916a-5d44a4d612b8")
+		(property "Reference" "LED37"
+			(at 153.67 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5002,8 +6094,8 @@
 				)
 			)
 		)
-		(property "Value" "5KW General Alarm"
-			(at 153.67 87.63 0)
+		(property "Value" "5KW Regen"
+			(at 153.67 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5013,7 +6105,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 95.504 0)
+			(at 153.67 68.834 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5024,7 +6116,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 97.79 0)
+			(at 153.67 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5035,7 +6127,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 93.472 0)
+			(at 153.67 66.802 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5046,7 +6138,189 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 91.44 0)
+			(at 153.67 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4829fe18-ddfe-4afb-9d35-228d578e3085")
+		)
+		(pin "2"
+			(uuid "519ea610-3433-4b52-8776-17f27ae85565")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 175.26 31.75 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1aa69f8-c176-4753-a4bb-095716849359")
+		(property "Reference" "LED40"
+			(at 175.26 28.702 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10KW Forward"
+			(at 175.26 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 175.26 42.164 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 175.26 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 175.26 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 175.26 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6da2d62-c38b-4ba7-adba-c5e86d4758b4")
+		)
+		(pin "2"
+			(uuid "beb9a396-c677-4cc5-a93a-8f4f89828965")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 153.67 120.65 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b35ba7a2-b337-4016-9501-42c690773e6f")
+		(property "Reference" "LED24"
+			(at 153.67 117.602 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5KW General Alarm"
+			(at 153.67 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 153.67 131.064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 153.67 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 153.67 129.032 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 153.67 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5066,6 +6340,188 @@
 			(project "HLMC LED Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "LED24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 120.65 118.11 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b45d269a-6787-4c95-9ecb-fadf8c7987b3")
+		(property "Reference" "LED28"
+			(at 120.65 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Bilge 4KGM"
+			(at 120.65 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 120.65 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 120.65 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 120.65 126.492 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 120.65 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b891ce6a-fd0a-4ed5-9f37-cd9f61a2fd39")
+		)
+		(pin "2"
+			(uuid "429c02e9-de1d-41c2-8e47-559e02d561b6")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 153.67 40.64 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b500d4be-be2d-40f7-a0f3-5d1b04f8f95f")
+		(property "Reference" "LED31"
+			(at 153.67 37.592 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5KW Neutral"
+			(at 153.67 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 153.67 51.054 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 153.67 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 153.67 49.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 153.67 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0339bc0-edd9-4674-a1ee-6c868064a193")
+		)
+		(pin "2"
+			(uuid "773134af-4de5-4881-af54-78c41dada35c")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED31")
 					(unit 1)
 				)
 			)
@@ -5370,7 +6826,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 76.2 0)
+		(at 153.67 31.75 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5379,9 +6835,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ddcdc4a5-d1e4-4b7d-abf2-bc3e0c114b36")
-		(property "Reference" "LED23"
-			(at 175.26 73.152 0)
+		(uuid "d02335e7-585d-4b16-b659-4e2028cd9eaf")
+		(property "Reference" "LED39"
+			(at 153.67 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5390,8 +6846,8 @@
 				)
 			)
 		)
-		(property "Value" "10KW Comms Lost"
-			(at 175.26 78.74 0)
+		(property "Value" "5KW Forward"
+			(at 153.67 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5401,7 +6857,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 86.614 0)
+			(at 153.67 42.164 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5412,7 +6868,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 88.9 0)
+			(at 153.67 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5423,7 +6879,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 84.582 0)
+			(at 153.67 40.132 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5434,7 +6890,189 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 82.55 0)
+			(at 153.67 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "228d89ab-5f8a-4c83-9998-92bbf9782e67")
+		)
+		(pin "2"
+			(uuid "d534e65b-56e4-4f3d-9133-4ebc5c71a8bb")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 67.31 165.1 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d368bc3f-21dd-4b50-8fe2-49d7ee13594d")
+		(property "Reference" "LED49"
+			(at 67.31 162.052 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Deck Light"
+			(at 67.31 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 67.31 175.514 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 67.31 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 67.31 173.482 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 67.31 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63757428-7757-4396-8ec7-ddb7a527b5ff")
+		)
+		(pin "2"
+			(uuid "33f4c3af-08dd-4e71-b3ce-bf9bcbed4c78")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 175.26 111.76 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddcdc4a5-d1e4-4b7d-abf2-bc3e0c114b36")
+		(property "Reference" "LED23"
+			(at 175.26 108.712 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10KW Comms Lost"
+			(at 175.26 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 175.26 122.174 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 175.26 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 175.26 120.142 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 175.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5628,7 +7266,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 49.53 0)
+		(at 175.26 85.09 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5639,7 +7277,7 @@
 		(dnp no)
 		(uuid "f8291e2c-1dcd-4023-898d-e0924e449e62")
 		(property "Reference" "LED19"
-			(at 175.26 46.482 0)
+			(at 175.26 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5649,6 +7287,279 @@
 			)
 		)
 		(property "Value" "10KW Speed Mid"
+			(at 175.26 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 175.26 95.504 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 175.26 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 175.26 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 175.26 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e053403-c558-4edf-bc4f-45864bd04226")
+		)
+		(pin "2"
+			(uuid "cda72a93-9a61-4299-bc42-91d137274d67")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 67.31 147.32 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd0df57a-80dd-4b74-8751-c4222bba6084")
+		(property "Reference" "LED47"
+			(at 67.31 144.272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Tricolour Light"
+			(at 67.31 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 67.31 157.734 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 67.31 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 67.31 155.702 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 67.31 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a9286e3-8087-49fb-b9e7-8c12e76ec60f")
+		)
+		(pin "2"
+			(uuid "5e63702b-7305-4869-a118-e8516bfb0c37")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 153.67 129.54 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdec7b33-592a-4aa5-a9a6-b5e9735d88d7")
+		(property "Reference" "LED35"
+			(at 153.67 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5KW Throttled"
+			(at 153.67 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 153.67 139.954 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 153.67 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 153.67 137.922 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 153.67 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73f8f95a-d3e6-4d1f-b406-58941578915f")
+		)
+		(pin "2"
+			(uuid "8abb9421-8f18-402d-a20b-4baa9c72f5c1")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 175.26 49.53 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe5d3046-aaa3-48f1-965f-b30f875d44c3")
+		(property "Reference" "LED42"
+			(at 175.26 46.482 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10KW Astern"
 			(at 175.26 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5703,15 +7614,106 @@
 			)
 		)
 		(pin "1"
-			(uuid "3e053403-c558-4edf-bc4f-45864bd04226")
+			(uuid "44b872bf-98ee-4d14-b5a6-96ff9cfd80ed")
 		)
 		(pin "2"
-			(uuid "cda72a93-9a61-4299-bc42-91d137274d67")
+			(uuid "74c08ad0-c760-426b-a992-fac5f8dc5932")
 		)
 		(instances
 			(project "HLMC LED Display"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "LED19")
+					(reference "LED42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kingbright WP383SURDTK")
+		(at 64.77 118.11 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe919590-52c9-4555-ba96-e6d05846e10e")
+		(property "Reference" "LED45"
+			(at 64.77 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Helm N2K OK"
+			(at 64.77 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
+			(at 64.77 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
+			(at 64.77 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
+			(at 64.77 126.492 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kingbright WP383SURDTK"
+			(at 64.77 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14ad24f9-9534-44c0-b5d5-64e04092cc8e")
+		)
+		(pin "2"
+			(uuid "79d11117-f930-4875-ad35-b7e8e3138a70")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "LED45")
 					(unit 1)
 				)
 			)
