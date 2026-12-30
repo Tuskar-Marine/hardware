@@ -52737,6 +52737,7 @@
 	(symbol "Onsemi SZMMBZ27VCLT1G"
 		(pin_names
 			(offset 1.016)
+			(hide yes)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -73869,7 +73870,7 @@
 					(type background)
 				)
 			)
-			(pin unspecified line
+			(pin open_collector line
 				(at -6.35 2.54 0)
 				(length 2.54)
 				(name "SW"
@@ -73905,7 +73906,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -6.35 -2.54 0)
 				(length 2.54)
 				(name "FB"
@@ -82295,6 +82296,7 @@
 	(symbol "Vishay VOLA617A"
 		(pin_names
 			(offset 1.016)
+			(hide yes)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
