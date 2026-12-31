@@ -11946,6 +11946,108 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "Carling Tech 2M1-SP2-T6-B1-M1QE"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "on-mom"
+			(at 0 -2.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 -18.542 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9149/5d47f86b171aabfba8cf6edd65350334.pdf"
+			(at 0 -7.366 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SPDT on-mom IP67 1/4-40 flatted 12.1mm actuator solder lug switch silver"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Carling Tech 2M1-SP2-T6-B1-M1QE"
+			(at 0 -9.906 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Carling Tech 2M1-SP2-T6-B1-M1QE_1_1"
+			(polyline
+				(pts
+					(xy -0.254 -2.032) (xy 0.254 -2.032) (xy 0.254 -1.27) (xy 0.762 -1.27) (xy 0.762 -2.032) (xy 1.27 -2.032)
+					(xy 1.27 -1.27) (xy 1.524 -1.27) (xy 1.524 0) (xy 0.508 0) (xy 0.508 0.762) (xy -0.508 0.762) (xy -0.508 0)
+					(xy -1.524 0) (xy -1.524 -1.27) (xy -1.27 -1.27) (xy -1.27 -2.032) (xy -0.762 -2.032) (xy -0.762 -1.27)
+					(xy -0.254 -1.27) (xy -0.254 -2.032)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0.762) (xy 0.762 2.286) (xy 0.254 2.286) (xy -0.254 0.762)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type color)
+					(color 127 127 127 1)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Carling Tech 2M1-SP3-T6-B1-M1QE"
 		(exclude_from_sim no)
 		(in_bom yes)

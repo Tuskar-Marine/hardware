@@ -5411,6 +5411,108 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Carling Tech 2M1-SP2-T6-B1-M1QE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "on-mom"
+				(at 0 -2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -18.542 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9149/5d47f86b171aabfba8cf6edd65350334.pdf"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SPDT on-mom IP67 1/4-40 flatted 12.1mm actuator solder lug switch silver"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Carling Tech 2M1-SP2-T6-B1-M1QE"
+				(at 0 -9.906 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Carling Tech 2M1-SP2-T6-B1-M1QE_1_1"
+				(polyline
+					(pts
+						(xy -0.254 -2.032) (xy 0.254 -2.032) (xy 0.254 -1.27) (xy 0.762 -1.27) (xy 0.762 -2.032) (xy 1.27 -2.032)
+						(xy 1.27 -1.27) (xy 1.524 -1.27) (xy 1.524 0) (xy 0.508 0) (xy 0.508 0.762) (xy -0.508 0.762)
+						(xy -0.508 0) (xy -1.524 0) (xy -1.524 -1.27) (xy -1.27 -1.27) (xy -1.27 -2.032) (xy -0.762 -2.032)
+						(xy -0.762 -1.27) (xy -0.254 -1.27) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0.762) (xy 0.762 2.286) (xy 0.254 2.286) (xy -0.254 0.762)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type color)
+						(color 127 127 127 1)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Carling Tech 2M1-SP3-T6-B1-M1QE"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -28007,7 +28109,7 @@
 	)
 	(rectangle
 		(start 783.59 256.54)
-		(end 929.64 504.825)
+		(end 929.64 523.875)
 		(stroke
 			(width 0)
 			(type default)
@@ -30459,6 +30561,12 @@
 		(uuid "7b111644-6ad1-4e93-b5f8-dedcdca8d8d7")
 	)
 	(junction
+		(at 808.99 514.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7be756a5-7275-470a-b5ca-7b5f7d1601df")
+	)
+	(junction
 		(at 843.28 392.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -30661,6 +30769,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96fd01ef-6f58-4af2-8eab-af5515f41f43")
+	)
+	(junction
+		(at 808.99 505.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9886460f-a67e-43ed-968f-83b17cf89d20")
 	)
 	(junction
 		(at 306.07 406.4)
@@ -31125,6 +31239,12 @@
 		(uuid "d3ff52c0-4b63-4cc4-86fe-2a0e10399881")
 	)
 	(junction
+		(at 843.28 511.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d57e0ba9-a10b-4474-a0ca-0de1d4451460")
+	)
+	(junction
 		(at 97.79 461.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -31551,10 +31671,6 @@
 		(uuid "0c570efa-6afc-43ed-83d1-684a6f01f927")
 	)
 	(no_connect
-		(at 344.17 227.33)
-		(uuid "24f881a3-7388-4aa7-85af-02d733f7d1c4")
-	)
-	(no_connect
 		(at 316.23 38.1)
 		(uuid "26853f90-1fa5-4e45-858d-4b61f6ac9e49")
 	)
@@ -31665,6 +31781,10 @@
 	(no_connect
 		(at 431.8 82.55)
 		(uuid "a25dcbd2-4bc9-4653-863e-be60fe083639")
+	)
+	(no_connect
+		(at 844.55 516.89)
+		(uuid "aaa38791-f851-4d30-b307-ed248ecdb026")
 	)
 	(no_connect
 		(at 153.67 363.22)
@@ -32559,6 +32679,16 @@
 			(type default)
 		)
 		(uuid "0a630cc9-4c46-4785-8c7b-1d7c3dfad7ba")
+	)
+	(wire
+		(pts
+			(xy 344.17 227.33) (xy 346.71 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a75066d-4a43-4cd3-9290-dbaf071ab6d4")
 	)
 	(wire
 		(pts
@@ -33509,6 +33639,16 @@
 			(type default)
 		)
 		(uuid "184a6ee9-e9f3-4c44-9df9-f38ee6f53bda")
+	)
+	(wire
+		(pts
+			(xy 808.99 505.46) (xy 824.23 505.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "186e0288-f8db-4b53-a2db-99dc159ceef8")
 	)
 	(wire
 		(pts
@@ -39702,6 +39842,16 @@
 	)
 	(wire
 		(pts
+			(xy 808.99 513.08) (xy 808.99 514.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e3f5cc2-8762-44b0-a5d5-585bcee1c2c9")
+	)
+	(wire
+		(pts
 			(xy 817.88 326.39) (xy 810.26 326.39)
 		)
 		(stroke
@@ -41302,6 +41452,16 @@
 	)
 	(wire
 		(pts
+			(xy 842.01 511.81) (xy 843.28 511.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8520022c-69a5-4c42-ba80-2211e6e51641")
+	)
+	(wire
+		(pts
 			(xy 457.2 60.96) (xy 461.01 60.96)
 		)
 		(stroke
@@ -41979,6 +42139,16 @@
 			(type default)
 		)
 		(uuid "8efd7066-4d05-4e2b-809b-c70aca3d5695")
+	)
+	(wire
+		(pts
+			(xy 806.45 505.46) (xy 808.99 505.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f035e33-ca27-4786-b91d-2cd8312e18fd")
 	)
 	(wire
 		(pts
@@ -43602,6 +43772,16 @@
 	)
 	(wire
 		(pts
+			(xy 808.99 514.35) (xy 844.55 514.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a61ad9c0-9510-4ac1-8efc-cf1d2b8679bd")
+	)
+	(wire
+		(pts
 			(xy 294.64 441.96) (xy 292.1 441.96)
 		)
 		(stroke
@@ -43849,6 +44029,16 @@
 			(type default)
 		)
 		(uuid "aa115bf8-41f9-489b-bc8d-2b2ea8ae078b")
+	)
+	(wire
+		(pts
+			(xy 843.28 511.81) (xy 844.55 511.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa12b16f-2bde-419a-a67e-b501c967e392")
 	)
 	(wire
 		(pts
@@ -44389,6 +44579,16 @@
 			(type default)
 		)
 		(uuid "b1ddebaa-ad1b-410b-b0a9-48011d6c134c")
+	)
+	(wire
+		(pts
+			(xy 831.85 505.46) (xy 843.28 505.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b20b7763-3542-4946-b6b7-bb99b5f6302f")
 	)
 	(wire
 		(pts
@@ -45089,6 +45289,16 @@
 			(type default)
 		)
 		(uuid "bcf0c71e-98f7-489a-ad35-ea8a7ef3f619")
+	)
+	(wire
+		(pts
+			(xy 843.28 505.46) (xy 843.28 511.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcf49ff1-5b15-4ce1-bee1-314a33cf38e4")
 	)
 	(wire
 		(pts
@@ -50970,6 +51180,16 @@
 		)
 		(uuid "378558ab-2a80-4cf2-a2e4-1d712f747f6e")
 	)
+	(label "AUX_SW_IN"
+		(at 806.45 505.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "383da965-3691-4edf-9b08-00ae8b0c1a9d")
+	)
 	(label "FAN1_TACH_OUT"
 		(at 582.93 261.62 0)
 		(effects
@@ -51939,6 +52159,16 @@
 			(justify right bottom)
 		)
 		(uuid "6aefd3bf-5c36-40a5-b56c-c29c82efd8ff")
+	)
+	(label "AUX_SW_IN_PLUG"
+		(at 842.01 511.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6bdafb47-e092-4e9b-aaf8-cb4a29ada7c7")
 	)
 	(label "CB8"
 		(at 232.41 64.77 0)
@@ -53820,6 +54050,16 @@
 		)
 		(uuid "d3b8f3d3-7d55-4ae3-b5af-f290177a6bc2")
 	)
+	(label "AUX_SW_IN"
+		(at 346.71 227.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3c4e1ed-d7af-477b-a02a-52b37de2b07e")
+	)
 	(label "LCD_SPI_CIPO"
 		(at 36.83 193.04 180)
 		(effects
@@ -55352,6 +55592,98 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
+		(at 808.99 509.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02d2f6e6-54fc-48c2-a54e-b5708e9d3a04")
+		(property "Reference" "C127"
+			(at 809.498 506.984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 809.498 511.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
+			(at 808.99 522.986 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
+			(at 808.99 527.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
+			(at 808.99 525.018 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Kyocera 08051C104K4Z2A"
+			(at 808.99 520.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78a3690d-0ade-4cb3-8b69-518817eab642")
+		)
+		(pin "2"
+			(uuid "b23e677c-30a4-4c6d-a72a-61aee38d06b4")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "C127")
 					(unit 1)
 				)
 			)
@@ -64636,6 +64968,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Alpha Wire AZ221934 SL005")
+		(at 904.24 514.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24b4d33d-ac83-4fb7-b6e6-bf459cce914f")
+		(property "Reference" "WR48"
+			(at 897.128 514.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AZ221934 SL005"
+			(at 916.94 514.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 904.24 532.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
+			(at 904.24 520.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22 AWG Hook-Up Wire 19/34 Slate 600V 100.0' (30.5m)"
+			(at 904.24 518.414 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Alpha Wire AZ221934 SL005"
+			(at 904.24 523.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Length" "100mm"
+			(at 904.24 525.272 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "WR48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
 		(at 44.45 101.6 0)
 		(unit 1)
@@ -66232,90 +66659,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0316")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Carling Tech 2M1-SP1-T6-B1-M1QE")
-		(at 887.73 494.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "29dd9087-346d-44fb-ab98-3ffd0df1254b")
-		(property "Reference" "SW6"
-			(at 887.73 490.474 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "on-on"
-			(at 887.73 497.078 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 887.73 512.572 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.carlingtech.com/sites/default/files/documents/Carling-MTS-2M-Series.pdf"
-			(at 887.73 501.396 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SPDT on-on IP67 1/4-40 flatted 12.1mm actuator solder lug switch silver"
-			(at 887.73 499.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Carling Tech 2M1-SP1-T6-B1-M1QE"
-			(at 887.73 503.936 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "SW6")
 					(unit 1)
 				)
 			)
@@ -70573,6 +70916,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Alpha Wire AZ221934 BK005")
+		(at 904.24 511.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "346ab7cf-9262-41ec-aa68-20ae0a5b3a73")
+		(property "Reference" "WR47"
+			(at 897.382 511.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AZ221934 BK005"
+			(at 916.94 511.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 904.24 530.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
+			(at 904.24 518.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22 AWG Hook-Up Wire 19/34 Black 600V 100.0' (30.5m)"
+			(at 904.24 515.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Alpha Wire AZ221934 BK005"
+			(at 904.24 520.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Length" "100mm"
+			(at 904.24 522.732 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "WR47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
 		(at 267.97 153.67 270)
 		(unit 1)
@@ -71926,6 +72364,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0249")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022013037")
+		(at 866.14 509.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b66b6a0-0b70-4855-a97b-507c93dbaa51")
+		(property "Reference" "PLG27"
+			(at 866.14 507.238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022013037"
+			(at 866.14 511.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 866.14 527.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022013037_sd.pdf"
+			(at 866.14 520.446 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
+			(at 866.14 515.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022013037"
+			(at 866.14 522.986 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022112032"
+			(at 866.14 518.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PLG27")
 					(unit 1)
 				)
 			)
@@ -74980,6 +75513,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0320")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 866.14 516.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4431784b-e884-4f52-9537-a22bbe7ddc02")
+		(property "Reference" "PIN89"
+			(at 860.298 516.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 875.03 517.144 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 866.14 535.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 866.14 528.066 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 866.14 523.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 866.14 530.606 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 866.14 525.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN89")
 					(unit 1)
 				)
 			)
@@ -92782,6 +93410,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 866.14 514.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7dd46216-1660-4f5c-a3c9-f1391bcacc18")
+		(property "Reference" "PIN88"
+			(at 860.298 514.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 875.03 514.604 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 866.14 532.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 866.14 525.526 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 866.14 520.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 866.14 528.066 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 866.14 523.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN88")
 					(unit 1)
 				)
 			)
@@ -117038,6 +117761,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 808.99 514.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c73db1b9-233f-418c-a455-9c7bda16835f")
+		(property "Reference" "#PWR0379"
+			(at 808.99 520.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 808.99 518.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 808.99 514.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 808.99 514.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 808.99 514.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75cfc145-e2a8-47ca-a494-3594a5645903")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0379")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
 		(at 212.09 125.73 90)
 		(unit 1)
@@ -128791,6 +129591,90 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Carling Tech 2M1-SP2-T6-B1-M1QE")
+		(at 887.73 494.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e62d10b0-0652-4d48-b7e3-81670ecbc34b")
+		(property "Reference" "SW6"
+			(at 887.73 490.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "on-mom"
+			(at 887.73 496.824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 887.73 512.572 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9149/5d47f86b171aabfba8cf6edd65350334.pdf"
+			(at 887.73 501.396 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SPDT on-mom IP67 1/4-40 flatted 12.1mm actuator solder lug switch silver"
+			(at 887.73 499.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Carling Tech 2M1-SP2-T6-B1-M1QE"
+			(at 887.73 503.936 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 600.71 292.1 0)
 		(unit 1)
@@ -129380,6 +130264,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0130")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Stackpole RMCA0805FT100R-HP")
+		(at 828.04 505.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7f34d29-ba74-40c3-832d-a912967f7f83")
+		(property "Reference" "R149"
+			(at 828.04 505.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 828.04 507.746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
+			(at 828.04 512.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
+			(at 828.04 515.112 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
+			(at 828.04 510.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Stackpole RMCA0805FT100R-HP"
+			(at 828.04 517.652 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ac25ad5-9230-468a-826d-8b1f769b3a20")
+		)
+		(pin "2"
+			(uuid "de90b692-7641-44c7-ab22-8e685ffeab0e")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "R149")
 					(unit 1)
 				)
 			)
@@ -133261,6 +134235,90 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Carling Tech 2M1-SP1-T6-B1-M1QE")
+		(at 887.73 513.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f520f92b-e48f-4d3b-90b9-539ae3eac998")
+		(property "Reference" "SW14"
+			(at 887.73 509.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "on-on"
+			(at 887.73 516.128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 887.73 531.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.carlingtech.com/sites/default/files/documents/Carling-MTS-2M-Series.pdf"
+			(at 887.73 520.446 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SPDT on-on IP67 1/4-40 flatted 12.1mm actuator solder lug switch silver"
+			(at 887.73 518.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Carling Tech 2M1-SP1-T6-B1-M1QE"
+			(at 887.73 522.986 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "SW14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 636.27 368.3 0)
 		(unit 1)
@@ -134764,6 +135822,99 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022112032")
+		(at 849.63 514.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "facc5c69-d933-4661-83a1-9b6fcb922f82")
+		(property "Reference" "HDR16"
+			(at 849.63 509.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022112032"
+			(at 849.63 519.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Molex 0022112032"
+			(at 849.63 528.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112032_sd.pdf"
+			(at 849.884 524.002 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 3 position 0.100\" (2.54mm)"
+			(at 849.63 521.716 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022112032"
+			(at 849.63 526.288 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "50bac845-4ede-47d4-a06a-ec23fbc17350")
+		)
+		(pin "1"
+			(uuid "18e02339-06db-4241-a253-cb0acd7e4369")
+		)
+		(pin "3"
+			(uuid "3c40c852-513a-4f19-98dd-c6ad838b8b9e")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "HDR16")
 					(unit 1)
 				)
 			)
