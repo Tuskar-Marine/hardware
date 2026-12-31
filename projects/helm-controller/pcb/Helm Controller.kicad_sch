@@ -30789,6 +30789,12 @@
 		(uuid "ae100856-0b8e-4e23-8cb0-0a37683b1dab")
 	)
 	(junction
+		(at 810.26 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae4c5e11-93b6-4c76-b528-958786d77018")
+	)
+	(junction
 		(at 109.22 397.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -31545,10 +31551,6 @@
 		(uuid "0c570efa-6afc-43ed-83d1-684a6f01f927")
 	)
 	(no_connect
-		(at 323.85 227.33)
-		(uuid "0c9a1515-d7ae-4bad-af5f-f0ccb69a611d")
-	)
-	(no_connect
 		(at 344.17 227.33)
 		(uuid "24f881a3-7388-4aa7-85af-02d733f7d1c4")
 	)
@@ -31617,10 +31619,6 @@
 		(uuid "4f2fc70e-1d80-474e-b133-cafcbe164a0f")
 	)
 	(no_connect
-		(at 323.85 207.01)
-		(uuid "4f5a9f7d-cd7c-4440-99b5-8aeede17d15a")
-	)
-	(no_connect
 		(at 581.66 392.43)
 		(uuid "5bc7c723-5a2a-4db0-b581-5ebcf4a9e862")
 	)
@@ -31667,10 +31665,6 @@
 	(no_connect
 		(at 431.8 82.55)
 		(uuid "a25dcbd2-4bc9-4653-863e-be60fe083639")
-	)
-	(no_connect
-		(at 323.85 217.17)
-		(uuid "a3a1af42-76b9-497c-8c1c-e0fd66dbc064")
 	)
 	(no_connect
 		(at 153.67 363.22)
@@ -33135,6 +33129,16 @@
 			(type default)
 		)
 		(uuid "138cb3ed-21b2-4fbf-a8a1-c3d455f8ceaf")
+	)
+	(wire
+		(pts
+			(xy 321.31 217.17) (xy 323.85 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13958b38-a70a-4b2f-8b2e-ab418e20e9d8")
 	)
 	(wire
 		(pts
@@ -35878,6 +35882,16 @@
 	)
 	(wire
 		(pts
+			(xy 810.26 365.76) (xy 810.26 367.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b569088-fa59-4a91-99f2-dcfc6b7cee0c")
+	)
+	(wire
+		(pts
 			(xy 156.21 67.31) (xy 156.21 59.69)
 		)
 		(stroke
@@ -36745,6 +36759,16 @@
 			(type default)
 		)
 		(uuid "46417437-1ed3-4880-87dc-7822dd70a77e")
+	)
+	(wire
+		(pts
+			(xy 810.26 364.49) (xy 810.26 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "464b841a-e116-4ec7-92af-30975b4a6f01")
 	)
 	(wire
 		(pts
@@ -37918,6 +37942,16 @@
 	)
 	(wire
 		(pts
+			(xy 810.26 365.76) (xy 844.55 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5737a77c-1f54-4b57-8913-19f682489e56")
+	)
+	(wire
+		(pts
 			(xy 139.7 149.86) (xy 148.59 149.86)
 		)
 		(stroke
@@ -38885,6 +38919,16 @@
 			(type default)
 		)
 		(uuid "6517dfe4-ce67-4103-b7be-5b6edd0d758c")
+	)
+	(wire
+		(pts
+			(xy 321.31 227.33) (xy 323.85 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653f03bb-2aba-4e0d-94ba-fde131f4f704")
 	)
 	(wire
 		(pts
@@ -40008,16 +40052,6 @@
 	)
 	(wire
 		(pts
-			(xy 810.26 364.49) (xy 810.26 367.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73a30747-47a6-4bd1-b9cb-9aaab9b21fcc")
-	)
-	(wire
-		(pts
 			(xy 482.6 440.69) (xy 482.6 478.79)
 		)
 		(stroke
@@ -40838,7 +40872,7 @@
 	)
 	(wire
 		(pts
-			(xy 805.18 365.76) (xy 844.55 365.76)
+			(xy 805.18 365.76) (xy 810.26 365.76)
 		)
 		(stroke
 			(width 0)
@@ -48788,6 +48822,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 207.01) (xy 323.85 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f280d457-e03a-4735-8ec6-689aa7291053")
+	)
+	(wire
+		(pts
 			(xy 657.86 269.24) (xy 657.86 270.51)
 		)
 		(stroke
@@ -49835,6 +49879,16 @@
 			(justify right bottom)
 		)
 		(uuid "031fb21d-d9c8-41b8-a66e-40f64344fbac")
+	)
+	(label "DAY_MODE_ON_IN"
+		(at 321.31 217.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0390ca09-8431-44c7-bb8a-974f38aec7bf")
 	)
 	(label "CA5"
 		(at 21.59 482.6 180)
@@ -51576,16 +51630,6 @@
 		)
 		(uuid "5d4606ed-9e75-4352-9caf-8303fc61de8a")
 	)
-	(label "NIGHT_MODE_ON_IN"
-		(at 321.31 219.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5d6deb0b-972d-4e7f-80a2-1f1fb3856a9c")
-	)
 	(label "CA2"
 		(at 39.37 485.14 0)
 		(effects
@@ -51926,6 +51970,16 @@
 		)
 		(uuid "6cf2b8dd-7f7e-4919-85ab-5f65fd2bd17a")
 	)
+	(label "M5KW_MOTOR_SEL_IN"
+		(at 321.31 207.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d6f4c1b-67cd-4c71-8b83-0eb51a0ad790")
+	)
 	(label "BLOWER_ON_IN"
 		(at 806.45 381 180)
 		(effects
@@ -52205,16 +52259,6 @@
 			(justify right bottom)
 		)
 		(uuid "785cb189-23e6-4e67-936d-55fbd8a6811c")
-	)
-	(label "M5KW_MOTOR_SEL_IN"
-		(at 346.71 201.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a5baa72-17a3-4631-8e74-f0bcdec4350d")
 	)
 	(label "BLOWER_ON_PLUG"
 		(at 842.01 387.35 180)
@@ -53656,6 +53700,16 @@
 		)
 		(uuid "c9d849b9-c37f-4c5f-ac84-1b2694087d7f")
 	)
+	(label "BILGE_PUMP2_SW"
+		(at 346.71 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca328d31-6e2a-40f4-9cce-6edf4dacf1b2")
+	)
 	(label "M10KW_THROTTLE_DAC_PLUG"
 		(at 480.06 287.02 180)
 		(effects
@@ -53806,16 +53860,6 @@
 		)
 		(uuid "d5bf79b4-2ba9-4f76-9348-7ea108ccabcb")
 	)
-	(label "DAY_MODE_ON_IN"
-		(at 321.31 222.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d5f92762-1f79-4af8-87c6-7a6fb30a2f42")
-	)
 	(label "BOARD_SPI_CIPO"
 		(at 76.2 283.21 0)
 		(effects
@@ -53875,6 +53919,16 @@
 			(justify left bottom)
 		)
 		(uuid "d7ec7b40-aa63-46d2-ac40-a5c1c9f94e85")
+	)
+	(label "BILGE_PUMP1_SW"
+		(at 321.31 219.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d8fb5a29-dc00-4232-a74c-28d3934f2538")
 	)
 	(label "N2K_FDCAN_RX"
 		(at 82.55 139.7 90)
@@ -53985,6 +54039,16 @@
 			(justify left bottom)
 		)
 		(uuid "dcf986cf-faab-4839-a2c5-86439cbca75f")
+	)
+	(label "BILGE_HIGH_WATER_SW"
+		(at 321.31 222.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dd1b6859-af04-4c37-b390-dfd6c7247f2c")
 	)
 	(label "CB1"
 		(at 232.41 46.99 0)
@@ -54575,6 +54639,16 @@
 			(justify left bottom)
 		)
 		(uuid "fac6f48f-a2d0-44bf-b992-077ea9cbadc1")
+	)
+	(label "NIGHT_MODE_ON_IN"
+		(at 321.31 227.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fb066e95-5740-49f3-bc71-966d5b83b811")
 	)
 	(label "LCD_DISPLAY_ON_IN"
 		(at 318.77 25.4 0)
