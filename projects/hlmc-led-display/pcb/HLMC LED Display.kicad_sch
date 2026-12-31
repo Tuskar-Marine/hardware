@@ -110,7 +110,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:3M 3365/20"
+		(symbol "mr-parts:3M 3365/10"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board no)
@@ -126,7 +126,7 @@
 					)
 				)
 			)
-			(property "Value" "3365/20"
+			(property "Value" "3365/10"
 				(at 0 -6.858 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -158,7 +158,7 @@
 					)
 				)
 			)
-			(property "Description" "Flat Ribbon Cable Gray 20 Conductors 0.050\" (1.27mm) Flat Cable Enter Number of Feet in Order Quantity"
+			(property "Description" "Flat Ribbon Cable Gray 10 Conductors 0.050\" (1.27mm) Flat Cable Enter Number of Feet in Order Quantity"
 				(at 0 -9.906 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -169,7 +169,7 @@
 					)
 				)
 			)
-			(property "Part" "3M 3365/20"
+			(property "Part" "3M 3365/10"
 				(at 0 -17.272 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -180,7 +180,7 @@
 					)
 				)
 			)
-			(property "Note" "BoM Part to go with 2x Amphenol 71600-020LF"
+			(property "Note" "BoM Part to go with 2x Amphenol 71600-010LF"
 				(at 0 -12.446 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -202,7 +202,7 @@
 					)
 				)
 			)
-			(symbol "3M 3365/20_1_1"
+			(symbol "3M 3365/10_1_1"
 				(rectangle
 					(start -1.524 5.334)
 					(end 1.778 -5.334)
@@ -234,11 +234,11 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Amphenol 71600-020LF"
+		(symbol "mr-parts:Amphenol 71600-010LF"
 			(exclude_from_sim no)
 			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
+			(on_board no)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "IDC"
 				(at 0 2.794 0)
@@ -250,7 +250,7 @@
 					)
 				)
 			)
-			(property "Value" "71600-020LF"
+			(property "Value" "71600-010LF"
 				(at 0 -3.048 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -282,7 +282,7 @@
 					)
 				)
 			)
-			(property "Description" "20 Position Rectangular Receptacle Connector IDC Gold 28-30 AWG"
+			(property "Description" "10 Position Rectangular Receptacle Connector IDC Gold 28-30 AWG"
 				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -293,7 +293,7 @@
 					)
 				)
 			)
-			(property "Part" "Amphenol 71600-020LF"
+			(property "Part" "Amphenol 71600-010LF"
 				(at 0 -13.716 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -304,7 +304,7 @@
 					)
 				)
 			)
-			(property "Note" "BoM Part to go with Amphenol 86130202114345E1LF"
+			(property "Note" "BoM Part to go with Amphenol 86130102324345E1LF"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -315,7 +315,7 @@
 					)
 				)
 			)
-			(symbol "Amphenol 71600-020LF_1_1"
+			(symbol "Amphenol 71600-010LF_1_1"
 				(rectangle
 					(start -5.334 1.778)
 					(end 5.334 -1.778)
@@ -330,7 +330,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Amphenol 86130202114345E1LF"
+		(symbol "mr-parts:Amphenol 86130102324345E1LF"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -341,7 +341,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "IDC"
-				(at 0 13.97 0)
+				(at 0.254 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -350,8 +350,8 @@
 					)
 				)
 			)
-			(property "Value" "86130202114345E1LF"
-				(at 0 -13.97 0)
+			(property "Value" "86130102324345E1LF"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -360,8 +360,8 @@
 					)
 				)
 			)
-			(property "Footprint" "mr-stuff:Amphenol 86130202114345E1LF"
-				(at 0 -22.606 0)
+			(property "Footprint" "mr-stuff:Amphenol 86130102324345E1LF"
+				(at 0 -14.224 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -372,7 +372,7 @@
 				)
 			)
 			(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_quickie.pdf"
-				(at 0 -20.066 0)
+				(at 0 -9.652 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -382,8 +382,8 @@
 					)
 				)
 			)
-			(property "Description" "Connector Header Through Hole 20 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long"
-				(at 0 -24.892 0)
+			(property "Description" "Connector Header Through Hole 10 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long"
+				(at 0 -16.256 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -393,8 +393,8 @@
 					)
 				)
 			)
-			(property "Part" "Amphenol 86130202114345E1LF"
-				(at 0 -17.78 0)
+			(property "Part" "Amphenol 86130102324345E1LF"
+				(at 0 -11.938 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -426,10 +426,10 @@
 					)
 				)
 			)
-			(symbol "Amphenol 86130202114345E1LF_1_1"
+			(symbol "Amphenol 86130102324345E1LF_1_1"
 				(rectangle
-					(start -2.54 12.7)
-					(end 2.54 -12.7)
+					(start -2.54 6.35)
+					(end 2.54 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -439,8 +439,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 11.557)
-					(end -1.27 11.303)
+					(start -2.54 5.207)
+					(end -1.27 4.953)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -450,8 +450,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 9.017)
-					(end -1.27 8.763)
+					(start -2.54 2.667)
+					(end -1.27 2.413)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -461,8 +461,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 6.477)
-					(end -1.27 6.223)
+					(start -2.54 0.127)
+					(end -1.27 -0.127)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -472,8 +472,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 3.937)
-					(end -1.27 3.683)
+					(start -2.54 -2.413)
+					(end -1.27 -2.667)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -483,8 +483,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 1.397)
-					(end -1.27 1.143)
+					(start -2.54 -4.953)
+					(end -1.27 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -494,8 +494,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 -1.143)
-					(end -1.27 -1.397)
+					(start 2.54 5.207)
+					(end 1.27 4.953)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -505,8 +505,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 -3.683)
-					(end -1.27 -3.937)
+					(start 2.54 2.667)
+					(end 1.27 2.413)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -516,8 +516,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 -6.223)
-					(end -1.27 -6.477)
+					(start 2.54 0.127)
+					(end 1.27 -0.127)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -527,8 +527,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 -8.763)
-					(end -1.27 -9.017)
+					(start 2.54 -2.413)
+					(end 1.27 -2.667)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -538,118 +538,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 -11.303)
-					(end -1.27 -11.557)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 11.557)
-					(end 1.27 11.303)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 9.017)
-					(end 1.27 8.763)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 6.477)
-					(end 1.27 6.223)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 3.937)
-					(end 1.27 3.683)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 1.397)
-					(end 1.27 1.143)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -1.143)
-					(end 1.27 -1.397)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -3.683)
-					(end 1.27 -3.937)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -6.223)
-					(end 1.27 -6.477)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -8.763)
-					(end 1.27 -9.017)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -11.303)
-					(end 1.27 -11.557)
+					(start 2.54 -4.953)
+					(end 1.27 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -659,7 +549,7 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 11.43 0)
+					(at -6.35 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -677,7 +567,7 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 11.43 180)
+					(at 6.35 5.08 180)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -695,7 +585,7 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 8.89 0)
+					(at -6.35 2.54 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -713,7 +603,7 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 8.89 180)
+					(at 6.35 2.54 180)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -731,7 +621,7 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 6.35 0)
+					(at -6.35 0 0)
 					(length 3.81)
 					(name "Pin_5"
 						(effects
@@ -749,7 +639,7 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 6.35 180)
+					(at 6.35 0 180)
 					(length 3.81)
 					(name "Pin_6"
 						(effects
@@ -767,7 +657,7 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 3.81 0)
+					(at -6.35 -2.54 0)
 					(length 3.81)
 					(name "Pin_7"
 						(effects
@@ -785,7 +675,7 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 3.81 180)
+					(at 6.35 -2.54 180)
 					(length 3.81)
 					(name "Pin_8"
 						(effects
@@ -803,7 +693,7 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 1.27 0)
+					(at -6.35 -5.08 0)
 					(length 3.81)
 					(name "Pin_9"
 						(effects
@@ -821,7 +711,7 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 1.27 180)
+					(at 6.35 -5.08 180)
 					(length 3.81)
 					(name "Pin_10"
 						(effects
@@ -831,186 +721,6 @@
 						)
 					)
 					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 3.81)
-					(name "Pin_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -1.27 180)
-					(length 3.81)
-					(name "Pin_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -3.81 0)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -3.81 180)
-					(length 3.81)
-					(name "Pin_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -6.35 0)
-					(length 3.81)
-					(name "Pin_15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -6.35 180)
-					(length 3.81)
-					(name "Pin_16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -8.89 0)
-					(length 3.81)
-					(name "Pin_17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -8.89 180)
-					(length 3.81)
-					(name "Pin_18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -11.43 0)
-					(length 3.81)
-					(name "Pin_19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -11.43 180)
-					(length 3.81)
-					(name "Pin_20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1315,10 +1025,125 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
-		(start 615.95 -165.1)
-		(end 652.78 -130.81)
+		(start 60.325 17.145)
+		(end 249.555 29.21)
 		(stroke
 			(width 0)
 			(type default)
@@ -1326,11 +1151,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "22de0723-56f6-458a-92b0-e1c6365937c4")
+		(uuid "4b33a4ff-a36b-490b-98f3-a4f706b8aa80")
 	)
 	(rectangle
 		(start 15.24 16.51)
-		(end 52.07 50.8)
+		(end 52.07 40.005)
 		(stroke
 			(width 0)
 			(type default)
@@ -1341,8 +1166,8 @@
 		(uuid "881fb59b-eeec-4204-a8f2-19bae34489a2")
 	)
 	(rectangle
-		(start 15.24 53.975)
-		(end 35.56 90.805)
+		(start 15.24 43.815)
+		(end 35.56 80.645)
 		(stroke
 			(width 0)
 			(type default)
@@ -1352,20 +1177,21 @@
 		)
 		(uuid "ade76ff9-a25a-49ee-b667-874588313caf")
 	)
-	(text "LED Display Board Header"
-		(exclude_from_sim no)
-		(at 615.95 -165.608 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(rectangle
+		(start 60.325 29.21)
+		(end 249.555 118.745)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(uuid "2704c2f8-4d76-49fa-b05e-3b210d438cde")
+		(fill
+			(type none)
+		)
+		(uuid "e40fe62b-c3e1-42be-bc4e-1e39275d8404")
 	)
 	(text "Cable"
 		(exclude_from_sim no)
-		(at 14.986 53.594 0)
+		(at 14.986 43.434 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1373,16 +1199,6 @@
 			(justify left bottom)
 		)
 		(uuid "bccdea35-6fd8-452d-b6d7-fa5015fb236a")
-	)
-	(text "Motor Cooling"
-		(exclude_from_sim no)
-		(at 133.096 24.638 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "dc59f2f0-4ba5-4a97-8ca7-5f06b6e20673")
 	)
 	(text "Helm Controller Header"
 		(exclude_from_sim no)
@@ -1395,769 +1211,382 @@
 		)
 		(uuid "f9ac517d-be61-4c19-8552-b55350248789")
 	)
+	(junction
+		(at 45.72 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32e0da89-0c74-4ec0-8097-50c37f14f4c6")
+	)
 	(wire
 		(pts
-			(xy 25.4 31.75) (xy 27.94 31.75)
+			(xy 45.72 24.13) (xy 45.72 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "08d9bc22-1ccb-4642-98e5-fcc31253aa85")
+		(uuid "1298dbca-158d-487a-8b20-a9ce23afc7ec")
 	)
 	(wire
 		(pts
-			(xy 40.64 21.59) (xy 43.18 21.59)
+			(xy 35.56 34.29) (xy 38.1 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e0ace5a-123b-4012-93fd-4bb6adc5a117")
+		(uuid "182fd8e9-32a9-4c45-aeb6-0a1044c4ff96")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 641.35 -149.86) (xy 643.89 -149.86)
+			(xy 111.125 67.945) (xy 198.755 67.945)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "17f12d6b-c360-49fb-9388-0aaf6acaf93e")
+		(uuid "1e65efb7-f69a-431c-b7e2-357800857703")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 641.35 -144.78) (xy 643.89 -144.78)
+			(xy 168.91 20.32) (xy 168.91 24.765)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19a7fb9f-b07c-475f-9329-4878a2ed8093")
+		(uuid "22fb0a3d-a2bf-4d52-a671-bcad5a60a36d")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 25.4 29.21) (xy 27.94 29.21)
+			(xy 198.755 29.21) (xy 198.755 118.745)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1bd50e72-727d-4f84-9243-7f2d682d3eeb")
+		(uuid "2c433552-9d43-48cf-9da7-f3b5437e561f")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 40.64 36.83) (xy 43.18 36.83)
+			(xy 170.18 67.945) (xy 170.18 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21432475-3aa0-4fde-a55a-fc3a9fe7a904")
+		(uuid "2cb7b414-8b61-4b5d-91e2-3e1144bc3fa1")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 40.64 31.75) (xy 43.18 31.75)
+			(xy 111.125 29.21) (xy 111.125 118.745)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "26a2794c-2887-4dcf-aaa0-fc62b7df811c")
+		(uuid "2d6c5f38-330a-4e1b-88e3-18c9b768c6fa")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 626.11 -144.78) (xy 628.65 -144.78)
+			(xy 60.325 88.265) (xy 111.125 88.265)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2dc23aac-e017-4c9a-a31a-0091cb778802")
+		(uuid "48ed0105-3f24-4a97-9cec-cb8c9d585a3c")
 	)
 	(wire
 		(pts
-			(xy 17.78 21.59) (xy 27.94 21.59)
+			(xy 20.32 24.13) (xy 22.86 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "37c99273-b234-4849-8700-392a0b076195")
+		(uuid "5c7e0d44-4cf8-4074-9316-b53d338596d9")
 	)
 	(wire
 		(pts
-			(xy 25.4 44.45) (xy 27.94 44.45)
+			(xy 20.32 34.29) (xy 22.86 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3e5fde7e-7f57-4ca2-adc4-e4b056d8fea0")
+		(uuid "6e35f8e2-91b7-4bdf-b8e8-c91b6d05bc6c")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 641.35 -147.32) (xy 643.89 -147.32)
+			(xy 138.43 67.945) (xy 138.43 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3feeb45e-8151-4e5f-a78d-bc8a8b6e1cbd")
+		(uuid "7cfcd492-7ff0-4006-8352-4e0884ea9101")
 	)
 	(wire
 		(pts
-			(xy 40.64 24.13) (xy 43.18 24.13)
+			(xy 20.32 26.67) (xy 22.86 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "42785527-17fe-4c12-a0ee-61632c41a2cf")
+		(uuid "81795955-87e5-43ad-ab3e-92da15fb359f")
 	)
 	(wire
 		(pts
-			(xy 40.64 29.21) (xy 43.18 29.21)
+			(xy 20.32 31.75) (xy 22.86 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "489b8f3f-e065-48e2-950a-8f28f84e6463")
+		(uuid "9993847c-87d6-49ae-8bb8-e9d235276292")
 	)
 	(wire
 		(pts
-			(xy 641.35 -142.24) (xy 643.89 -142.24)
+			(xy 20.32 29.21) (xy 22.86 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "48e9b10c-8eff-4c83-886f-79ce74a2cb47")
+		(uuid "ca36cfa8-b07c-4a44-9595-9adbe2969a65")
 	)
 	(wire
 		(pts
-			(xy 626.11 -139.7) (xy 628.65 -139.7)
+			(xy 45.72 25.4) (xy 45.72 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4f36b3fd-6c9d-4d51-a794-9fbf60b26fb1")
+		(uuid "cc76686c-e6d5-410d-a960-04e4c96917ed")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 641.35 -139.7) (xy 643.89 -139.7)
+			(xy 198.755 88.265) (xy 249.555 88.265)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "51ddb924-0e93-4552-83e3-4b7bad3ccf13")
+		(uuid "d3165cf2-e98e-4ec2-85a1-f12132f1d369")
 	)
 	(wire
 		(pts
-			(xy 25.4 36.83) (xy 27.94 36.83)
+			(xy 35.56 29.21) (xy 38.1 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "64a74a07-c2e4-47b4-ace8-415a9f13a297")
+		(uuid "d3601691-1f64-4416-a571-89c8bf6ca214")
 	)
 	(wire
 		(pts
-			(xy 626.11 -147.32) (xy 628.65 -147.32)
+			(xy 35.56 31.75) (xy 38.1 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "75e9d32a-1f51-4364-9f3e-e4275da5af05")
+		(uuid "e110acb3-3fdb-4877-82db-9e60c623c8eb")
 	)
 	(wire
 		(pts
-			(xy 626.11 -152.4) (xy 628.65 -152.4)
+			(xy 38.1 26.67) (xy 35.56 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "76637502-cec5-4dfd-ae53-abf13c1e5d76")
+		(uuid "e52229f5-8da4-4233-9ae0-4375a997bbcc")
 	)
 	(wire
 		(pts
-			(xy 40.64 34.29) (xy 43.18 34.29)
+			(xy 35.56 24.13) (xy 45.72 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7a0d4716-90f9-4a90-85b8-21036770ad5a")
-	)
-	(wire
-		(pts
-			(xy 626.11 -157.48) (xy 628.65 -157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c752d93-d3bc-4c5d-bae3-8fd6b1f646e8")
-	)
-	(wire
-		(pts
-			(xy 641.35 -152.4) (xy 643.89 -152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8190740e-82c4-499e-976e-86fecbeee1b6")
-	)
-	(wire
-		(pts
-			(xy 626.11 -142.24) (xy 628.65 -142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "841d45fd-bfcb-47fe-858a-f3a63a2610ed")
-	)
-	(wire
-		(pts
-			(xy 25.4 26.67) (xy 27.94 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "853a94c1-204f-4c6f-97d4-d6497bf41620")
-	)
-	(wire
-		(pts
-			(xy 25.4 24.13) (xy 27.94 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a9c68ce-a8d2-47c8-beff-24161b831f94")
-	)
-	(wire
-		(pts
-			(xy 626.11 -149.86) (xy 628.65 -149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d8a4dac-f1d9-4d49-8781-09e944e78cd3")
-	)
-	(wire
-		(pts
-			(xy 641.35 -137.16) (xy 648.97 -137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dd7531f-01d7-47c6-aa71-73b1fff3ccb5")
-	)
-	(wire
-		(pts
-			(xy 641.35 -157.48) (xy 643.89 -157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad978f0a-1c2c-4dfa-a60e-435b91a29278")
-	)
-	(wire
-		(pts
-			(xy 641.35 -160.02) (xy 643.89 -160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "affbdc7a-1a57-4e54-916d-57bfef09110c")
-	)
-	(wire
-		(pts
-			(xy 40.64 39.37) (xy 43.18 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b578056a-ee09-454e-b14c-ba73deaf311f")
-	)
-	(wire
-		(pts
-			(xy 25.4 41.91) (xy 27.94 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b67978b5-6dbc-488e-a577-842c2a5b8b21")
-	)
-	(wire
-		(pts
-			(xy 626.11 -137.16) (xy 628.65 -137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcafca26-6277-42d7-ba99-c2cde63131bd")
-	)
-	(wire
-		(pts
-			(xy 618.49 -160.02) (xy 628.65 -160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf2f83a1-14f2-4e9b-b1d0-368e26ff690a")
-	)
-	(wire
-		(pts
-			(xy 641.35 -154.94) (xy 643.89 -154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c11fc9bc-397e-4ad2-ac20-c5fa96b21c16")
-	)
-	(wire
-		(pts
-			(xy 40.64 41.91) (xy 43.18 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c60c969c-f5d7-4b4c-a57d-b4ae80cc486c")
-	)
-	(wire
-		(pts
-			(xy 25.4 39.37) (xy 27.94 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c79e0e71-2537-42c4-b47b-07119716536b")
-	)
-	(wire
-		(pts
-			(xy 40.64 26.67) (xy 43.18 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbc08a84-2f63-466b-bc28-17be84ca2476")
-	)
-	(wire
-		(pts
-			(xy 40.64 44.45) (xy 48.26 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9f429bd-f0e9-457d-b2ee-5c81cbe23f9d")
-	)
-	(wire
-		(pts
-			(xy 626.11 -154.94) (xy 628.65 -154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3c5aa4b-5faf-4ff3-a90a-b373d1d9dcce")
-	)
-	(wire
-		(pts
-			(xy 25.4 34.29) (xy 27.94 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e43bfe0e-0325-4b43-a019-de008a6ffeaa")
-	)
-	(label "CB2"
-		(at 43.18 24.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0be413ff-4b6c-4945-a5e4-41a851644242")
-	)
-	(label "CA9"
-		(at 25.4 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "126684c4-6e1c-4d44-8cb7-c2e08e899bfb")
-	)
-	(label "CB3"
-		(at 643.89 -154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "17b0b4bd-f4c9-4a4b-a052-807003c8409a")
-	)
-	(label "CA7"
-		(at 626.11 -142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "247ed69b-3220-4029-8fe7-993ffef4828d")
-	)
-	(label "CA1"
-		(at 626.11 -157.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2bd753c1-d842-46d6-83ac-16681b372c88")
-	)
-	(label "CA3"
-		(at 626.11 -152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3744ede5-7bf9-4839-b1cb-6fc8d03f4033")
-	)
-	(label "CA5"
-		(at 25.4 34.29 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3b41e3f2-fd67-4f7b-8e5d-636b167273c6")
-	)
-	(label "CA3"
-		(at 25.4 29.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3dcc34f0-6ddc-4cc0-9b53-5388f60f10ac")
-	)
-	(label "CB5"
-		(at 643.89 -149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "46239055-08db-44ec-8d41-6a645e4e786e")
-	)
-	(label "CB2"
-		(at 643.89 -157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4e5c16d2-6fc7-4688-9f39-529112b036f9")
-	)
-	(label "CB7"
-		(at 43.18 36.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4ef79fd8-7fd8-48ec-9cac-7e26d0717da1")
-	)
-	(label "CB8"
-		(at 643.89 -142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5b00b46a-fd90-4fc7-98b9-598baad41503")
-	)
-	(label "CB3"
-		(at 43.18 26.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65ae66e5-a750-4fd3-b95a-dc2cbe7fc2f6")
-	)
-	(label "CB9"
-		(at 643.89 -139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6bbdad55-8143-44d9-a9e8-8eb94561d92e")
-	)
-	(label "CA8"
-		(at 25.4 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "75faadb9-475c-4619-9357-420fa47550d3")
-	)
-	(label "CA2"
-		(at 626.11 -154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "769713c6-9411-481c-a3cc-3ad8871d14c1")
-	)
-	(label "CA8"
-		(at 626.11 -139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8ddac769-33ab-4665-9815-377b0fd40ef1")
-	)
-	(label "CB6"
-		(at 43.18 34.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "971fce4e-db07-468a-b260-adc227a28008")
-	)
-	(label "CB9"
-		(at 43.18 41.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9b27dea3-3809-463f-a4ce-e3d8734b330c")
-	)
-	(label "CB7"
-		(at 643.89 -144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9d6dffb6-dab3-4d64-a0ad-166fa3f43c6b")
-	)
-	(label "CA9"
-		(at 626.11 -137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a2a44881-c94f-4d8d-abc4-a5403c9476d8")
+		(uuid "e5ac7a47-1223-4daa-a58d-2e5ae713f161")
 	)
 	(label "CB4"
-		(at 43.18 29.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a4c6020b-ae5c-444d-9314-d8d6647775d2")
-	)
-	(label "CA6"
-		(at 25.4 36.83 180)
+		(at 20.32 24.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "b6048ddf-69fc-4337-84b9-3328c8c9759e")
+		(uuid "153344b5-074b-404b-a9aa-6efedcfa0907")
 	)
-	(label "CA6"
-		(at 626.11 -144.78 180)
+	(label "CB7"
+		(at 20.32 31.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "b9aa4424-653d-411d-bca7-52966a6499e6")
-	)
-	(label "CA7"
-		(at 25.4 39.37 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c55a6ade-094e-4fc3-baa6-4827719de1d5")
-	)
-	(label "CB1"
-		(at 43.18 21.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9e9641f-56e9-4700-a04e-d9f7f96562a9")
-	)
-	(label "CB4"
-		(at 643.89 -152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cde8a04e-013e-4eae-84d7-e8a5c09192c6")
-	)
-	(label "CA4"
-		(at 626.11 -149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dcfbee11-49fd-49e7-9069-6c2e20a229ae")
-	)
-	(label "CB5"
-		(at 43.18 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e3769e32-d672-42de-9f7f-713d7d8479ce")
-	)
-	(label "CA5"
-		(at 626.11 -147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e3a806f0-b6f1-4952-9ddd-053c228a14b1")
-	)
-	(label "CA2"
-		(at 25.4 26.67 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e964941f-eb45-4a43-884b-19641baa7e2c")
-	)
-	(label "CA4"
-		(at 25.4 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eac6ee6b-d059-4602-af55-2caaf44370f3")
-	)
-	(label "CB1"
-		(at 643.89 -160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "eda2cafd-d07b-4dda-991b-11419aba862e")
+		(uuid "49bcd18f-076d-49cb-8b98-5a505575e1fb")
 	)
 	(label "CB8"
-		(at 43.18 39.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ef9776b6-46fe-4c0b-8323-9ea9540d812c")
-	)
-	(label "CA1"
-		(at 25.4 24.13 180)
+		(at 20.32 34.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "f1de8fba-c8c2-4870-a61a-b151ab9a3ff5")
+		(uuid "4cf46ac0-a567-48fb-b7cd-66c15d906402")
 	)
 	(label "CB6"
-		(at 643.89 -147.32 0)
+		(at 20.32 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "724bcb25-5713-42d8-be18-bd21f71bcc91")
+	)
+	(label "CB3"
+		(at 38.1 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f761fcd6-523a-4671-9aeb-156efeecdf40")
+		(uuid "748ab876-7729-49a9-8241-693f7555c039")
+	)
+	(label "CB5"
+		(at 20.32 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a049b77b-c073-4029-bb13-55ece0cf874a")
+	)
+	(label "CB1"
+		(at 38.1 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac6a40f0-7b7f-48e5-a8b6-361f12646374")
+	)
+	(label "CB2"
+		(at 38.1 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1836a32-ff9a-4efc-9333-0c6306632881")
+	)
+	(label "CB9"
+		(at 38.1 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de48216b-eeae-4f94-a319-f604435e6621")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 45.72 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09c09a2b-a730-4bd9-869a-a6c5c3ed661d")
+		(property "Reference" "#PWR0249"
+			(at 45.72 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 45.72 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da8de72b-38b1-4a20-a259-c69cc86f00fb")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0249")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 87.63 31.75 0)
+		(at 184.15 22.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2168,7 +1597,7 @@
 		(dnp no)
 		(uuid "0a3bda00-0401-417d-8904-0706333c96d4")
 		(property "Reference" "LED1"
-			(at 87.63 28.702 0)
+			(at 184.15 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2178,7 +1607,7 @@
 			)
 		)
 		(property "Value" "Key Switch"
-			(at 87.63 34.29 0)
+			(at 184.15 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2188,7 +1617,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 87.63 42.164 0)
+			(at 184.15 33.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2199,7 +1628,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 87.63 44.45 0)
+			(at 184.15 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2210,7 +1639,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 87.63 40.132 0)
+			(at 184.15 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2221,7 +1650,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 87.63 38.1 0)
+			(at 184.15 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2247,8 +1676,122 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Amphenol 86130102324345E1LF")
+		(at 29.21 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c9d2bb0-5dee-4c61-80ea-456551a60c6f")
+		(property "Reference" "IDC1"
+			(at 29.21 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "86130102324345E1LF"
+			(at 29.21 37.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Amphenol 86130102324345E1LF"
+			(at 29.21 43.434 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_quickie.pdf"
+			(at 29.21 38.862 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 10 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long"
+			(at 29.21 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Amphenol 86130102324345E1LF"
+			(at 29.21 41.148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "dc894f33-87ef-4d18-8d13-ccc166399ee3")
+		)
+		(pin "6"
+			(uuid "ad01cf71-baa0-40fb-8fb1-5d02d7bc6432")
+		)
+		(pin "5"
+			(uuid "e9ec881b-9c98-420b-9783-2250bdee280b")
+		)
+		(pin "1"
+			(uuid "d8fbe413-8e67-4a4e-b8ca-07f9d84ecc67")
+		)
+		(pin "8"
+			(uuid "fc22c753-ccb4-4502-b857-ab05dd0e4194")
+		)
+		(pin "3"
+			(uuid "cbc6f1e7-a15f-41f8-96bd-fd4b8b85c94c")
+		)
+		(pin "4"
+			(uuid "cfda10af-afc3-4be7-bbe9-21693a912d21")
+		)
+		(pin "2"
+			(uuid "4569ce2e-c4e2-42d1-af5a-2a9fbf573601")
+		)
+		(pin "9"
+			(uuid "37d81438-a360-4a60-ae2f-e0f7bd5d4b6d")
+		)
+		(pin "10"
+			(uuid "4775bdac-7d36-4b4a-9117-71ebccfaec4e")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "IDC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 76.2 0)
+		(at 234.95 62.23 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2259,7 +1802,7 @@
 		(dnp no)
 		(uuid "0ee14b66-fb5a-4016-8b46-5ca6ef1303a7")
 		(property "Reference" "LED18"
-			(at 175.26 73.152 0)
+			(at 234.95 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2269,7 +1812,7 @@
 			)
 		)
 		(property "Value" "10KW Speed High"
-			(at 175.26 78.74 0)
+			(at 234.95 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2279,7 +1822,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 86.614 0)
+			(at 234.95 72.644 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2290,7 +1833,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 88.9 0)
+			(at 234.95 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2301,7 +1844,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 84.582 0)
+			(at 234.95 70.612 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2312,7 +1855,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 82.55 0)
+			(at 234.95 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2338,152 +1881,8 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Amphenol 86130202114345E1LF")
-		(at 34.29 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "14d3e95d-a41f-4d86-abf9-90484cb99a94")
-		(property "Reference" "IDC7"
-			(at 34.29 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "86130202114345E1LF"
-			(at 34.29 47.244 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Amphenol 86130202114345E1LF"
-			(at 34.29 47.244 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_quickie.pdf"
-			(at 34.29 42.672 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Through Hole 20 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long"
-			(at 34.29 49.276 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Amphenol 86130202114345E1LF"
-			(at 34.29 44.958 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "10"
-			(uuid "5d7e3124-c9ee-40f3-a9ad-c482edac6164")
-		)
-		(pin "9"
-			(uuid "6ab1ba11-0b87-49ca-b1aa-a37a8a1c29df")
-		)
-		(pin "8"
-			(uuid "e849dba2-b021-4041-99a4-33eb03bc31fe")
-		)
-		(pin "6"
-			(uuid "e77af0a6-ab44-4e19-b358-fa92be4a21c1")
-		)
-		(pin "7"
-			(uuid "cfb15f1b-3921-4791-80bc-467c9d66951a")
-		)
-		(pin "5"
-			(uuid "810e0217-1dac-452e-bcab-8f4c597a69f9")
-		)
-		(pin "4"
-			(uuid "200c7c48-38c2-445f-973e-d019d6264c25")
-		)
-		(pin "3"
-			(uuid "f22366ad-3d77-4225-a96a-5ccada47c8ea")
-		)
-		(pin "2"
-			(uuid "b9adec2f-5ed3-4be6-94c3-ca3a4cb63471")
-		)
-		(pin "1"
-			(uuid "42ac39f3-1ebd-4c60-ae56-ff1d3ac32b74")
-		)
-		(pin "13"
-			(uuid "bdc0af3c-53f3-431e-a86d-2d8292b40a01")
-		)
-		(pin "11"
-			(uuid "c55cafbb-3555-4ded-be92-2205faad575c")
-		)
-		(pin "12"
-			(uuid "5e5e3516-5051-478d-92e2-5139b0aefc69")
-		)
-		(pin "14"
-			(uuid "73a2a8a2-911e-4ade-8e90-3ad8ead49ad5")
-		)
-		(pin "20"
-			(uuid "54fa3083-26d6-4254-822d-d64a59db0432")
-		)
-		(pin "16"
-			(uuid "30f88897-fe18-467d-88e4-01ceedfc54a9")
-		)
-		(pin "15"
-			(uuid "28fc0072-e752-49c7-b6af-07d951410a63")
-		)
-		(pin "19"
-			(uuid "83456eb2-af6c-474a-affa-6f707244ce2b")
-		)
-		(pin "17"
-			(uuid "1253e197-b37b-49af-ac3a-93595c9af7fa")
-		)
-		(pin "18"
-			(uuid "7b48d84e-4c1f-46f4-8266-875b3fb38df5")
-		)
-		(instances
-			(project "HLMC LED Display"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "IDC7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 67.31 182.88 0)
+		(at 95.25 95.25 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2494,7 +1893,7 @@
 		(dnp no)
 		(uuid "15e369f5-aa91-4119-aafa-37ed668117f8")
 		(property "Reference" "LED51"
-			(at 67.31 179.832 0)
+			(at 95.25 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2504,7 +1903,7 @@
 			)
 		)
 		(property "Value" "Beacon Mode"
-			(at 67.31 185.42 0)
+			(at 95.25 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2514,7 +1913,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 67.31 193.294 0)
+			(at 95.25 105.664 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2525,7 +1924,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 67.31 195.58 0)
+			(at 95.25 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2536,7 +1935,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 67.31 191.262 0)
+			(at 95.25 103.632 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2547,7 +1946,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 67.31 189.23 0)
+			(at 95.25 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2574,7 +1973,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 67.31 0)
+		(at 73.66 63.5 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2585,7 +1984,7 @@
 		(dnp no)
 		(uuid "16108f17-88e5-47cf-a503-a4eda0b99062")
 		(property "Reference" "LED13"
-			(at 153.67 64.262 0)
+			(at 73.66 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2595,7 +1994,7 @@
 			)
 		)
 		(property "Value" "5KW Selected"
-			(at 153.67 69.85 0)
+			(at 73.66 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2605,7 +2004,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 77.724 0)
+			(at 73.66 73.914 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2616,7 +2015,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 80.01 0)
+			(at 73.66 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2627,7 +2026,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 75.692 0)
+			(at 73.66 71.882 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2638,7 +2037,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 73.66 0)
+			(at 73.66 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2665,7 +2064,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 102.87 0)
+		(at 73.66 73.66 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2676,7 +2075,7 @@
 		(dnp no)
 		(uuid "17efbf82-32a5-480d-bdcf-a5b46e7c9186")
 		(property "Reference" "LED21"
-			(at 153.67 99.822 0)
+			(at 73.66 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2686,7 +2085,7 @@
 			)
 		)
 		(property "Value" "5KW Enabled"
-			(at 153.67 105.41 0)
+			(at 73.66 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2696,7 +2095,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 113.284 0)
+			(at 73.66 84.074 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2707,7 +2106,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 115.57 0)
+			(at 73.66 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2718,7 +2117,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 111.252 0)
+			(at 73.66 82.042 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2729,7 +2128,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 109.22 0)
+			(at 73.66 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2756,7 +2155,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 110.49 31.75 0)
+		(at 153.67 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2767,7 +2166,7 @@
 		(dnp no)
 		(uuid "1964b12f-170b-4718-ab59-0510f2afc575")
 		(property "Reference" "LED4"
-			(at 110.49 28.702 0)
+			(at 153.67 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2777,7 +2176,7 @@
 			)
 		)
 		(property "Value" "Blower On"
-			(at 110.49 34.29 0)
+			(at 153.67 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2787,7 +2186,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 110.49 42.164 0)
+			(at 153.67 45.974 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2798,7 +2197,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 110.49 44.45 0)
+			(at 153.67 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2809,7 +2208,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 110.49 40.132 0)
+			(at 153.67 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2820,7 +2219,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 110.49 38.1 0)
+			(at 153.67 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2847,7 +2246,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 93.98 0)
+		(at 95.25 81.28 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2858,7 +2257,7 @@
 		(dnp no)
 		(uuid "1c04f44c-1e47-487b-a8e1-d37f62f61c8c")
 		(property "Reference" "LED16"
-			(at 153.67 90.932 0)
+			(at 95.25 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2868,7 +2267,7 @@
 			)
 		)
 		(property "Value" "5KW Speed Low"
-			(at 153.67 96.52 0)
+			(at 95.25 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2878,7 +2277,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 104.394 0)
+			(at 95.25 91.694 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,7 +2288,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 106.68 0)
+			(at 95.25 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2900,7 +2299,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 102.362 0)
+			(at 95.25 89.662 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2911,7 +2310,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 100.33 0)
+			(at 95.25 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2938,7 +2337,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 133.35 58.42 0)
+		(at 184.15 62.23 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2949,7 +2348,7 @@
 		(dnp no)
 		(uuid "233a6ecc-7328-4ee2-b30f-5fc56347fc66")
 		(property "Reference" "LED11"
-			(at 133.35 55.372 0)
+			(at 184.15 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2959,7 +2358,7 @@
 			)
 		)
 		(property "Value" "Pump Status"
-			(at 133.35 60.96 0)
+			(at 184.15 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2969,7 +2368,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 133.35 68.834 0)
+			(at 184.15 72.644 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2980,7 +2379,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 133.35 71.12 0)
+			(at 184.15 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2991,7 +2390,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 133.35 66.802 0)
+			(at 184.15 70.612 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3002,7 +2401,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 133.35 64.77 0)
+			(at 184.15 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3029,7 +2428,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 40.64 68.58 0)
+		(at 40.64 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3040,7 +2439,7 @@
 		(fields_autoplaced yes)
 		(uuid "295f0de7-01a0-4f3c-a682-72786da7b33a")
 		(property "Reference" "H3"
-			(at 43.18 67.3099 0)
+			(at 43.18 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3051,7 +2450,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 43.18 69.8499 0)
+			(at 43.18 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3062,7 +2461,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
-			(at 40.64 68.58 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3073,7 +2472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 68.58 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3084,7 +2483,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 40.64 68.58 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3105,7 +2504,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 88.9 107.95 0)
+		(at 124.46 22.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3116,7 +2515,7 @@
 		(dnp no)
 		(uuid "30961500-fa1b-44be-ac19-5c26028b9e55")
 		(property "Reference" "LED30"
-			(at 88.9 104.902 0)
+			(at 124.46 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3126,7 +2525,7 @@
 			)
 		)
 		(property "Value" "Fail Safe Active"
-			(at 88.9 110.49 0)
+			(at 124.46 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3136,7 +2535,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 88.9 118.364 0)
+			(at 124.46 33.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3147,7 +2546,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 88.9 120.65 0)
+			(at 124.46 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3158,7 +2557,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 88.9 116.332 0)
+			(at 124.46 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3169,7 +2568,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 88.9 114.3 0)
+			(at 124.46 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3196,7 +2595,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 58.42 0)
+		(at 210.82 81.28 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3207,7 +2606,7 @@
 		(dnp no)
 		(uuid "3845bebd-79e0-4964-8669-12bf735743b2")
 		(property "Reference" "LED38"
-			(at 175.26 55.372 0)
+			(at 210.82 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3217,7 +2616,7 @@
 			)
 		)
 		(property "Value" "10KW Regen"
-			(at 175.26 60.96 0)
+			(at 210.82 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3227,7 +2626,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 68.834 0)
+			(at 210.82 91.694 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3238,7 +2637,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 71.12 0)
+			(at 210.82 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3249,7 +2648,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 66.802 0)
+			(at 210.82 89.662 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3260,7 +2659,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 64.77 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3287,7 +2686,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 67.31 138.43 0)
+		(at 73.66 95.25 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3298,7 +2697,7 @@
 		(dnp no)
 		(uuid "3ad0ad8b-c288-4e0e-a3d8-4f845b58ed80")
 		(property "Reference" "LED46"
-			(at 67.31 135.382 0)
+			(at 73.66 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3308,7 +2707,7 @@
 			)
 		)
 		(property "Value" "Anchor Light"
-			(at 67.31 140.97 0)
+			(at 73.66 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3318,7 +2717,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 67.31 148.844 0)
+			(at 73.66 105.664 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3329,7 +2728,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 67.31 151.13 0)
+			(at 73.66 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3340,7 +2739,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 67.31 146.812 0)
+			(at 73.66 103.632 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3351,7 +2750,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 67.31 144.78 0)
+			(at 73.66 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3378,7 +2777,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 93.98 0)
+		(at 234.95 80.01 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3389,7 +2788,7 @@
 		(dnp no)
 		(uuid "3da99aef-998e-4ecd-ac44-5f1fcc02e05f")
 		(property "Reference" "LED20"
-			(at 175.26 90.932 0)
+			(at 234.95 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3399,7 +2798,7 @@
 			)
 		)
 		(property "Value" "10KW Speed Low"
-			(at 175.26 96.52 0)
+			(at 234.95 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3409,7 +2808,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 104.394 0)
+			(at 234.95 90.424 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3420,7 +2819,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 106.68 0)
+			(at 234.95 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3431,7 +2830,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 102.362 0)
+			(at 234.95 88.392 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3442,7 +2841,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 100.33 0)
+			(at 234.95 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3469,7 +2868,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 88.9 118.11 0)
+		(at 153.67 22.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3480,7 +2879,7 @@
 		(dnp no)
 		(uuid "3f32f242-ba7c-4f89-b0a8-76e051a7e1b7")
 		(property "Reference" "LED33"
-			(at 88.9 115.062 0)
+			(at 153.67 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3490,7 +2889,7 @@
 			)
 		)
 		(property "Value" "E-Stop Active"
-			(at 88.9 120.65 0)
+			(at 153.67 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3500,7 +2899,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 88.9 128.524 0)
+			(at 153.67 33.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3511,7 +2910,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 88.9 130.81 0)
+			(at 153.67 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3522,7 +2921,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 88.9 126.492 0)
+			(at 153.67 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3533,7 +2932,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 88.9 124.46 0)
+			(at 153.67 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3560,7 +2959,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 120.65 127 0)
+		(at 124.46 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3571,7 +2970,7 @@
 		(dnp no)
 		(uuid "45c6ca02-f231-4fb8-8907-e15997a5e351")
 		(property "Reference" "LED29"
-			(at 120.65 123.952 0)
+			(at 124.46 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3580,8 +2979,8 @@
 				)
 			)
 		)
-		(property "Value" "Bilge High Water Alarm"
-			(at 120.65 129.54 0)
+		(property "Value" "Bilge HWA"
+			(at 124.46 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3591,7 +2990,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 120.65 137.414 0)
+			(at 124.46 45.974 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3602,7 +3001,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 120.65 139.7 0)
+			(at 124.46 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3613,7 +3012,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 120.65 135.382 0)
+			(at 124.46 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3624,7 +3023,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 120.65 133.35 0)
+			(at 124.46 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3651,7 +3050,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 76.2 0)
+		(at 95.25 63.5 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3662,7 +3061,7 @@
 		(dnp no)
 		(uuid "4d648af5-0f72-4a14-b661-95b217e88a9c")
 		(property "Reference" "LED14"
-			(at 153.67 73.152 0)
+			(at 95.25 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3672,7 +3071,7 @@
 			)
 		)
 		(property "Value" "5KW Speed High"
-			(at 153.67 78.74 0)
+			(at 95.25 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3682,7 +3081,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 86.614 0)
+			(at 95.25 73.914 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3693,7 +3092,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 88.9 0)
+			(at 95.25 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3704,7 +3103,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 84.582 0)
+			(at 95.25 71.882 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3715,7 +3114,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 82.55 0)
+			(at 95.25 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3742,7 +3141,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 87.63 58.42 0)
+		(at 73.66 22.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3753,7 +3152,7 @@
 		(dnp no)
 		(uuid "4f7da568-0bba-4fbb-8505-072ff59436e4")
 		(property "Reference" "LED26"
-			(at 87.63 55.372 0)
+			(at 73.66 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3762,8 +3161,8 @@
 				)
 			)
 		)
-		(property "Value" "General Alarm"
-			(at 87.63 60.96 0)
+		(property "Value" "Alarm"
+			(at 73.66 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3773,7 +3172,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 87.63 68.834 0)
+			(at 73.66 33.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3784,7 +3183,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 87.63 71.12 0)
+			(at 73.66 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3795,7 +3194,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 87.63 66.802 0)
+			(at 73.66 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3806,7 +3205,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 87.63 64.77 0)
+			(at 73.66 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3833,7 +3232,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 40.64 0)
+		(at 234.95 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3844,7 +3243,7 @@
 		(dnp no)
 		(uuid "519c56d4-4f9d-420d-bbbe-f423710e109e")
 		(property "Reference" "LED32"
-			(at 175.26 37.592 0)
+			(at 234.95 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3854,7 +3253,7 @@
 			)
 		)
 		(property "Value" "10KW Neutral"
-			(at 175.26 43.18 0)
+			(at 234.95 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3864,7 +3263,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 51.054 0)
+			(at 234.95 54.864 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3875,7 +3274,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 53.34 0)
+			(at 234.95 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3886,7 +3285,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 49.022 0)
+			(at 234.95 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3897,7 +3296,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 46.99 0)
+			(at 234.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +3323,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 120.65 109.22 0)
+		(at 124.46 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3935,7 +3334,7 @@
 		(dnp no)
 		(uuid "54d6316a-13ec-42e9-aa87-4c3fd5073b42")
 		(property "Reference" "LED27"
-			(at 120.65 106.172 0)
+			(at 124.46 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3945,7 +3344,7 @@
 			)
 		)
 		(property "Value" "Bilge 2KGM"
-			(at 120.65 111.76 0)
+			(at 124.46 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3955,7 +3354,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 120.65 119.634 0)
+			(at 124.46 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3966,7 +3365,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 120.65 121.92 0)
+			(at 124.46 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3977,7 +3376,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 120.65 117.602 0)
+			(at 124.46 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3988,7 +3387,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 120.65 115.57 0)
+			(at 124.46 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4014,8 +3413,8 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Amphenol 71600-020LF")
-		(at 25.4 59.69 0)
+		(lib_id "mr-parts:Amphenol 71600-010LF")
+		(at 25.4 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4025,7 +3424,7 @@
 		(dnp no)
 		(uuid "55cf86e5-c787-4f83-9170-c4a93da16d06")
 		(property "Reference" "IDC2"
-			(at 25.4 56.896 0)
+			(at 25.4 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4034,8 +3433,8 @@
 				)
 			)
 		)
-		(property "Value" "71600-020LF"
-			(at 25.4 62.738 0)
+		(property "Value" "71600-010LF"
+			(at 25.4 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4045,7 +3444,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 78.232 0)
+			(at 25.4 68.072 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4056,7 +3455,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_quickie.pdf"
-			(at 25.4 70.866 0)
+			(at 25.4 60.706 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4066,8 +3465,8 @@
 				)
 			)
 		)
-		(property "Description" "20 Position Rectangular Receptacle Connector IDC Gold 28-30 AWG"
-			(at 25.4 66.04 0)
+		(property "Description" "10 Position Rectangular Receptacle Connector IDC Gold 28-30 AWG"
+			(at 25.4 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4077,8 +3476,8 @@
 				)
 			)
 		)
-		(property "Part" "Amphenol 71600-020LF"
-			(at 25.4 73.406 0)
+		(property "Part" "Amphenol 71600-010LF"
+			(at 25.4 63.246 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4088,8 +3487,8 @@
 				)
 			)
 		)
-		(property "Note" "BoM Part to go with Amphenol 86130202114345E1LF"
-			(at 25.4 68.58 0)
+		(property "Note" "BoM Part to go with Amphenol 86130102324345E1LF"
+			(at 25.4 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4109,8 +3508,8 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:3M 3365/20")
-		(at 25.4 72.39 0)
+		(lib_id "mr-parts:3M 3365/10")
+		(at 25.4 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4120,7 +3519,7 @@
 		(dnp no)
 		(uuid "59479fe4-177a-4531-b6a7-23b78e13f66c")
 		(property "Reference" "RC1"
-			(at 25.4 66.04 0)
+			(at 25.4 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4129,8 +3528,8 @@
 				)
 			)
 		)
-		(property "Value" "3365/20"
-			(at 25.4 78.994 0)
+		(property "Value" "3365/10"
+			(at 25.4 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4140,7 +3539,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 90.932 0)
+			(at 25.4 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4151,7 +3550,7 @@
 			)
 		)
 		(property "Datasheet" "https://multimedia.3m.com/mws/media/22052O/3m-round-conductor-flat-cable-050in-3365-series-ts0080.pdf"
-			(at 25.4 87.122 0)
+			(at 25.4 76.962 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4161,8 +3560,8 @@
 				)
 			)
 		)
-		(property "Description" "Flat Ribbon Cable Gray 20 Conductors 0.050\" (1.27mm) Flat Cable Enter Number of Feet in Order Quantity"
-			(at 25.4 82.296 0)
+		(property "Description" "Flat Ribbon Cable Gray 10 Conductors 0.050\" (1.27mm) Flat Cable Enter Number of Feet in Order Quantity"
+			(at 25.4 72.136 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4172,8 +3571,8 @@
 				)
 			)
 		)
-		(property "Part" "3M 3365/20"
-			(at 25.4 89.662 0)
+		(property "Part" "3M 3365/10"
+			(at 25.4 79.502 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4183,8 +3582,8 @@
 				)
 			)
 		)
-		(property "Note" "BoM Part to go with 2x Amphenol 71600-020LF"
-			(at 25.4 84.836 0)
+		(property "Note" "BoM Part to go with 2x Amphenol 71600-010LF"
+			(at 25.4 74.676 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,7 +3594,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 25.4 91.694 0)
+			(at 25.4 81.534 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4216,7 +3615,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 133.35 49.53 0)
+		(at 184.15 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4227,7 +3626,7 @@
 		(dnp no)
 		(uuid "5a326669-f88f-4291-b2b7-8d944eb58afb")
 		(property "Reference" "LED10"
-			(at 133.35 46.482 0)
+			(at 184.15 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4237,7 +3636,7 @@
 			)
 		)
 		(property "Value" "Pump Off"
-			(at 133.35 52.07 0)
+			(at 184.15 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4247,7 +3646,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 133.35 59.944 0)
+			(at 184.15 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4258,7 +3657,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 133.35 62.23 0)
+			(at 184.15 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4269,7 +3668,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 133.35 57.912 0)
+			(at 184.15 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4280,7 +3679,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 133.35 55.88 0)
+			(at 184.15 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4307,7 +3706,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 67.31 0)
+		(at 210.82 62.23 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4318,7 +3717,7 @@
 		(dnp no)
 		(uuid "5ab1e2b8-e12a-4b12-be0c-9e392385bbf8")
 		(property "Reference" "LED17"
-			(at 175.26 64.262 0)
+			(at 210.82 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4328,7 +3727,7 @@
 			)
 		)
 		(property "Value" "10KW Selected"
-			(at 175.26 69.85 0)
+			(at 210.82 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4338,7 +3737,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 77.724 0)
+			(at 210.82 72.644 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4349,7 +3748,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 80.01 0)
+			(at 210.82 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4360,7 +3759,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 75.692 0)
+			(at 210.82 70.612 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4371,7 +3770,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 73.66 0)
+			(at 210.82 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4398,7 +3797,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 120.65 0)
+		(at 210.82 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4409,7 +3808,7 @@
 		(dnp no)
 		(uuid "61d1ac83-5d46-49b6-8aaa-82f4c80c511d")
 		(property "Reference" "LED25"
-			(at 175.26 117.602 0)
+			(at 210.82 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4419,7 +3818,7 @@
 			)
 		)
 		(property "Value" "10KW General Alarm"
-			(at 175.26 123.19 0)
+			(at 210.82 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4429,7 +3828,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 131.064 0)
+			(at 210.82 45.974 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4440,7 +3839,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 133.35 0)
+			(at 210.82 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4451,7 +3850,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 129.032 0)
+			(at 210.82 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4462,7 +3861,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 127 0)
+			(at 210.82 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4489,7 +3888,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 110.49 58.42 0)
+		(at 153.67 62.23 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4500,7 +3899,7 @@
 		(dnp no)
 		(uuid "61d2d2e5-23e2-48d0-9911-fd3999bdb8c7")
 		(property "Reference" "LED7"
-			(at 110.49 55.372 0)
+			(at 153.67 59.182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4510,7 +3909,7 @@
 			)
 		)
 		(property "Value" "Blower Status"
-			(at 110.49 60.96 0)
+			(at 153.67 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4520,7 +3919,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 110.49 68.834 0)
+			(at 153.67 72.644 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4531,7 +3930,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 110.49 71.12 0)
+			(at 153.67 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4542,7 +3941,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 110.49 66.802 0)
+			(at 153.67 70.612 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4553,7 +3952,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 110.49 64.77 0)
+			(at 153.67 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4580,7 +3979,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 67.31 173.99 0)
+		(at 95.25 104.14 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4591,7 +3990,7 @@
 		(dnp no)
 		(uuid "63fe943f-ddbc-4dc8-bd96-3c6ae7a332e2")
 		(property "Reference" "LED50"
-			(at 67.31 170.942 0)
+			(at 95.25 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4601,7 +4000,7 @@
 			)
 		)
 		(property "Value" "Locate Mode"
-			(at 67.31 176.53 0)
+			(at 95.25 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4611,7 +4010,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 67.31 184.404 0)
+			(at 95.25 114.554 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4622,7 +4021,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 67.31 186.69 0)
+			(at 95.25 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4633,7 +4032,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 67.31 182.372 0)
+			(at 95.25 112.522 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4644,7 +4043,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 67.31 180.34 0)
+			(at 95.25 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4671,7 +4070,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 40.64 55.88 0)
+		(at 40.64 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4682,7 +4081,7 @@
 		(fields_autoplaced yes)
 		(uuid "68d1ae84-1e04-4207-95b9-10945a2b0867")
 		(property "Reference" "H1"
-			(at 43.18 54.6099 0)
+			(at 43.18 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4693,7 +4092,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 43.18 57.1499 0)
+			(at 43.18 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4704,7 +4103,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
-			(at 40.64 55.88 0)
+			(at 40.64 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4715,7 +4114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 55.88 0)
+			(at 40.64 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4726,7 +4125,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 40.64 55.88 0)
+			(at 40.64 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4747,7 +4146,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 133.35 31.75 0)
+		(at 184.15 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4758,7 +4157,7 @@
 		(dnp no)
 		(uuid "7fc11398-0e28-4b61-a40c-693decf86762")
 		(property "Reference" "LED8"
-			(at 133.35 28.702 0)
+			(at 184.15 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4768,7 +4167,7 @@
 			)
 		)
 		(property "Value" "Pump On"
-			(at 133.35 34.29 0)
+			(at 184.15 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4778,7 +4177,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 133.35 42.164 0)
+			(at 184.15 45.974 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4789,7 +4188,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 133.35 44.45 0)
+			(at 184.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4800,7 +4199,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 133.35 40.132 0)
+			(at 184.15 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4811,7 +4210,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 133.35 38.1 0)
+			(at 184.15 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4838,7 +4237,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 102.87 0)
+		(at 210.82 72.39 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4849,7 +4248,7 @@
 		(dnp no)
 		(uuid "8231103e-2f5f-491b-8df2-a3bedbd1fe99")
 		(property "Reference" "LED22"
-			(at 175.26 99.822 0)
+			(at 210.82 69.342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4859,7 +4258,7 @@
 			)
 		)
 		(property "Value" "10KW Enabled"
-			(at 175.26 105.41 0)
+			(at 210.82 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4869,7 +4268,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 113.284 0)
+			(at 210.82 82.804 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4880,7 +4279,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 115.57 0)
+			(at 210.82 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4891,7 +4290,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 111.252 0)
+			(at 210.82 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4902,7 +4301,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 109.22 0)
+			(at 210.82 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4929,7 +4328,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 85.09 0)
+		(at 95.25 72.39 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4940,7 +4339,7 @@
 		(dnp no)
 		(uuid "83c8e262-2ca5-473a-b718-482a8cc33c4a")
 		(property "Reference" "LED15"
-			(at 153.67 82.042 0)
+			(at 95.25 69.342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4950,7 +4349,7 @@
 			)
 		)
 		(property "Value" "5KW Speed Mid"
-			(at 153.67 87.63 0)
+			(at 95.25 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4960,7 +4359,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 95.504 0)
+			(at 95.25 82.804 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4971,7 +4370,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 97.79 0)
+			(at 95.25 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4982,7 +4381,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 93.472 0)
+			(at 95.25 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4993,7 +4392,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 91.44 0)
+			(at 95.25 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5020,7 +4419,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 64.77 109.22 0)
+		(at 210.82 22.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5031,7 +4430,7 @@
 		(dnp no)
 		(uuid "83ca128f-a687-4b93-9f8b-5a805589c019")
 		(property "Reference" "LED34"
-			(at 64.77 106.172 0)
+			(at 210.82 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5041,7 +4440,7 @@
 			)
 		)
 		(property "Value" "Helm Heartbeat"
-			(at 64.77 111.76 0)
+			(at 210.82 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5051,7 +4450,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 64.77 119.634 0)
+			(at 210.82 33.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5062,7 +4461,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 64.77 121.92 0)
+			(at 210.82 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5073,7 +4472,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 64.77 117.602 0)
+			(at 210.82 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5084,7 +4483,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 64.77 115.57 0)
+			(at 210.82 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5111,7 +4510,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 67.31 156.21 0)
+		(at 73.66 113.03 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5122,7 +4521,7 @@
 		(dnp no)
 		(uuid "89dd36d5-21ed-4850-b407-be1bd700c936")
 		(property "Reference" "LED48"
-			(at 67.31 153.162 0)
+			(at 73.66 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5132,7 +4531,7 @@
 			)
 		)
 		(property "Value" "Steaming"
-			(at 67.31 158.75 0)
+			(at 73.66 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5142,7 +4541,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 67.31 166.624 0)
+			(at 73.66 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5153,7 +4552,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 67.31 168.91 0)
+			(at 73.66 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5164,7 +4563,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 67.31 164.592 0)
+			(at 73.66 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5175,7 +4574,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 67.31 162.56 0)
+			(at 73.66 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5202,7 +4601,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 133.35 40.64 0)
+		(at 184.15 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5213,7 +4612,7 @@
 		(dnp no)
 		(uuid "901bf52b-512b-4127-b95b-3d0c641cd8f2")
 		(property "Reference" "LED9"
-			(at 133.35 37.592 0)
+			(at 184.15 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5223,7 +4622,7 @@
 			)
 		)
 		(property "Value" "Pump Auto"
-			(at 133.35 43.18 0)
+			(at 184.15 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5233,7 +4632,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 133.35 51.054 0)
+			(at 184.15 54.864 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5244,7 +4643,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 133.35 53.34 0)
+			(at 184.15 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5255,7 +4654,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 133.35 49.022 0)
+			(at 184.15 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,7 +4665,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 133.35 46.99 0)
+			(at 184.15 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5293,7 +4692,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 111.76 0)
+		(at 73.66 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5304,7 +4703,7 @@
 		(dnp no)
 		(uuid "9024ab37-90eb-4985-b1b4-f730d0e06c8d")
 		(property "Reference" "LED12"
-			(at 153.67 108.712 0)
+			(at 73.66 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5314,7 +4713,7 @@
 			)
 		)
 		(property "Value" "5KW Comms Lost"
-			(at 153.67 114.3 0)
+			(at 73.66 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5324,7 +4723,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 122.174 0)
+			(at 73.66 54.864 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5335,7 +4734,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 124.46 0)
+			(at 73.66 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5346,7 +4745,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 120.142 0)
+			(at 73.66 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5357,7 +4756,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 118.11 0)
+			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5383,162 +4782,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 48.26 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "93bdad5d-7d45-4374-a375-9a4262c2f599")
-		(property "Reference" "#PWR0251"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 48.26 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 48.26 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "84c288b2-6de8-44db-93b1-9e15ddf88cfb")
-		)
-		(instances
-			(project "HLMC LED Display"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0251")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 618.49 -160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9eb58d41-c2fa-4584-9dd2-284558c52262")
-		(property "Reference" "#PWR0248"
-			(at 618.49 -153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 618.49 -156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 618.49 -160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 618.49 -160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 618.49 -160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7c131ec-bfc7-4570-9313-8a2a6feeb418")
-		)
-		(instances
-			(project "HLMC LED Display"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0248")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 49.53 0)
+		(at 95.25 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5549,7 +4794,7 @@
 		(dnp no)
 		(uuid "a13a7d87-5f02-40b5-9e04-706587249ffa")
 		(property "Reference" "LED41"
-			(at 153.67 46.482 0)
+			(at 95.25 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5559,7 +4804,7 @@
 			)
 		)
 		(property "Value" "5KW Astern"
-			(at 153.67 52.07 0)
+			(at 95.25 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5569,7 +4814,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 59.944 0)
+			(at 95.25 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5580,7 +4825,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 62.23 0)
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5591,7 +4836,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 57.912 0)
+			(at 95.25 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5602,7 +4847,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 55.88 0)
+			(at 95.25 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5628,8 +4873,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 45.72 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3796eef-898b-44b9-a066-eb48da422ac7")
+		(property "Reference" "#FLG01"
+			(at 45.72 20.955 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 45.72 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 45.72 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dffd7d29-5271-4523-8300-352e71542920")
+		)
+		(instances
+			(project "HLMC LED Display"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 129.54 0)
+		(at 210.82 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5640,7 +4962,7 @@
 		(dnp no)
 		(uuid "a4296060-e073-40c7-b77c-91b7b2f898e8")
 		(property "Reference" "LED36"
-			(at 175.26 126.492 0)
+			(at 210.82 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5650,7 +4972,7 @@
 			)
 		)
 		(property "Value" "10KW Throttled"
-			(at 175.26 132.08 0)
+			(at 210.82 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5660,7 +4982,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 139.954 0)
+			(at 210.82 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +4993,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 142.24 0)
+			(at 210.82 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5682,7 +5004,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 137.922 0)
+			(at 210.82 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5693,7 +5015,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 135.89 0)
+			(at 210.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5720,7 +5042,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 87.63 40.64 0)
+		(at 95.25 22.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5731,7 +5053,7 @@
 		(dnp no)
 		(uuid "a8ccaddd-8c6e-4b9d-8c3b-2a220fb78200")
 		(property "Reference" "LED2"
-			(at 87.63 37.592 0)
+			(at 95.25 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5741,7 +5063,7 @@
 			)
 		)
 		(property "Value" "Alarm Silence"
-			(at 87.63 43.18 0)
+			(at 95.25 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5751,7 +5073,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 87.63 51.054 0)
+			(at 95.25 33.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5762,7 +5084,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 87.63 53.34 0)
+			(at 95.25 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,7 +5095,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 87.63 49.022 0)
+			(at 95.25 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5784,7 +5106,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 87.63 46.99 0)
+			(at 95.25 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5810,85 +5132,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 648.97 -137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a8d96605-de60-41c4-b754-df32fd5c0ebd")
-		(property "Reference" "#PWR0247"
-			(at 648.97 -130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 648.97 -133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 648.97 -137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 648.97 -137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 648.97 -137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "acde645b-0775-4677-8403-529c28f324ee")
-		)
-		(instances
-			(project "HLMC LED Display"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0247")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 110.49 40.64 0)
+		(at 153.67 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5899,7 +5144,7 @@
 		(dnp no)
 		(uuid "ac5c8d6b-2eea-440c-b57d-9be09423233e")
 		(property "Reference" "LED5"
-			(at 110.49 37.592 0)
+			(at 153.67 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5909,7 +5154,7 @@
 			)
 		)
 		(property "Value" "Blower Auto"
-			(at 110.49 43.18 0)
+			(at 153.67 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5919,7 +5164,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 110.49 51.054 0)
+			(at 153.67 54.864 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5930,7 +5175,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 110.49 53.34 0)
+			(at 153.67 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5941,7 +5186,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 110.49 49.022 0)
+			(at 153.67 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5952,7 +5197,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 110.49 46.99 0)
+			(at 153.67 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5978,8 +5223,8 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Amphenol 71600-020LF")
-		(at 25.4 85.09 0)
+		(lib_id "mr-parts:Amphenol 71600-010LF")
+		(at 25.4 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5989,7 +5234,7 @@
 		(dnp no)
 		(uuid "ad4596d0-e555-4201-8590-56d3beec46fb")
 		(property "Reference" "IDC3"
-			(at 25.4 82.296 0)
+			(at 25.4 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5998,8 +5243,8 @@
 				)
 			)
 		)
-		(property "Value" "71600-020LF"
-			(at 25.4 88.138 0)
+		(property "Value" "71600-010LF"
+			(at 25.4 77.978 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6009,7 +5254,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 103.632 0)
+			(at 25.4 93.472 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6020,7 +5265,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_quickie.pdf"
-			(at 25.4 96.266 0)
+			(at 25.4 86.106 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6030,8 +5275,8 @@
 				)
 			)
 		)
-		(property "Description" "20 Position Rectangular Receptacle Connector IDC Gold 28-30 AWG"
-			(at 25.4 91.44 0)
+		(property "Description" "10 Position Rectangular Receptacle Connector IDC Gold 28-30 AWG"
+			(at 25.4 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6041,8 +5286,8 @@
 				)
 			)
 		)
-		(property "Part" "Amphenol 71600-020LF"
-			(at 25.4 98.806 0)
+		(property "Part" "Amphenol 71600-010LF"
+			(at 25.4 88.646 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6052,8 +5297,8 @@
 				)
 			)
 		)
-		(property "Note" "BoM Part to go with Amphenol 86130202114345E1LF"
-			(at 25.4 93.98 0)
+		(property "Note" "BoM Part to go with Amphenol 86130102324345E1LF"
+			(at 25.4 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,7 +5319,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 58.42 0)
+		(at 73.66 82.55 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6085,7 +5330,7 @@
 		(dnp no)
 		(uuid "b17e2e1d-d1d5-4352-916a-5d44a4d612b8")
 		(property "Reference" "LED37"
-			(at 153.67 55.372 0)
+			(at 73.66 79.502 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6095,7 +5340,7 @@
 			)
 		)
 		(property "Value" "5KW Regen"
-			(at 153.67 60.96 0)
+			(at 73.66 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6105,7 +5350,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 68.834 0)
+			(at 73.66 92.964 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6116,7 +5361,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 71.12 0)
+			(at 73.66 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6127,7 +5372,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 66.802 0)
+			(at 73.66 90.932 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6138,7 +5383,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 64.77 0)
+			(at 73.66 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6165,7 +5410,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 31.75 0)
+		(at 234.95 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6176,7 +5421,7 @@
 		(dnp no)
 		(uuid "b1aa69f8-c176-4753-a4bb-095716849359")
 		(property "Reference" "LED40"
-			(at 175.26 28.702 0)
+			(at 234.95 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6186,7 +5431,7 @@
 			)
 		)
 		(property "Value" "10KW Forward"
-			(at 175.26 34.29 0)
+			(at 234.95 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6196,7 +5441,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 42.164 0)
+			(at 234.95 45.974 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6207,7 +5452,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 44.45 0)
+			(at 234.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6218,7 +5463,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 40.132 0)
+			(at 234.95 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6229,7 +5474,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 38.1 0)
+			(at 234.95 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,7 +5501,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 120.65 0)
+		(at 73.66 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6267,7 +5512,7 @@
 		(dnp no)
 		(uuid "b35ba7a2-b337-4016-9501-42c690773e6f")
 		(property "Reference" "LED24"
-			(at 153.67 117.602 0)
+			(at 73.66 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6277,7 +5522,7 @@
 			)
 		)
 		(property "Value" "5KW General Alarm"
-			(at 153.67 123.19 0)
+			(at 73.66 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6287,7 +5532,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 131.064 0)
+			(at 73.66 45.974 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6298,7 +5543,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 133.35 0)
+			(at 73.66 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,7 +5554,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 129.032 0)
+			(at 73.66 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +5565,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 127 0)
+			(at 73.66 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6347,7 +5592,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 120.65 118.11 0)
+		(at 124.46 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6358,7 +5603,7 @@
 		(dnp no)
 		(uuid "b45d269a-6787-4c95-9ecb-fadf8c7987b3")
 		(property "Reference" "LED28"
-			(at 120.65 115.062 0)
+			(at 124.46 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6368,7 +5613,7 @@
 			)
 		)
 		(property "Value" "Bilge 4KGM"
-			(at 120.65 120.65 0)
+			(at 124.46 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6378,7 +5623,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 120.65 128.524 0)
+			(at 124.46 54.864 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6389,7 +5634,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 120.65 130.81 0)
+			(at 124.46 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,7 +5645,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 120.65 126.492 0)
+			(at 124.46 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6411,7 +5656,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 120.65 124.46 0)
+			(at 124.46 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6438,7 +5683,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 40.64 0)
+		(at 95.25 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6449,7 +5694,7 @@
 		(dnp no)
 		(uuid "b500d4be-be2d-40f7-a0f3-5d1b04f8f95f")
 		(property "Reference" "LED31"
-			(at 153.67 37.592 0)
+			(at 95.25 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6459,7 +5704,7 @@
 			)
 		)
 		(property "Value" "5KW Neutral"
-			(at 153.67 43.18 0)
+			(at 95.25 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6469,7 +5714,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 51.054 0)
+			(at 95.25 54.864 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6480,7 +5725,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 53.34 0)
+			(at 95.25 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6491,7 +5736,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 49.022 0)
+			(at 95.25 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6502,7 +5747,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 46.99 0)
+			(at 95.25 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6528,229 +5773,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 17.78 21.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c49c02e8-7114-4c01-9ad4-16e4b12611dc")
-		(property "Reference" "#PWR0249"
-			(at 17.78 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 17.78 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 17.78 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 17.78 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 17.78 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e47cb6e-6c02-4d03-a4e2-b53570d4f46f")
-		)
-		(instances
-			(project "HLMC LED Display"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0249")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Amphenol 86130202114345E1LF")
-		(at 635 -148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c6332bd6-f0b6-40fa-ac29-75af89ee6b09")
-		(property "Reference" "IDC6"
-			(at 635 -162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "86130202114345E1LF"
-			(at 635 -134.366 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Amphenol 86130202114345E1LF"
-			(at 635 -134.366 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_quickie.pdf"
-			(at 635 -138.938 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Through Hole 20 position 0.100\" (2.54mm) Latch Lock/Eject Hooks, Long"
-			(at 635 -132.334 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Amphenol 86130202114345E1LF"
-			(at 635 -136.652 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "10"
-			(uuid "501567d9-bed2-4162-8fd2-7f39602a0dd6")
-		)
-		(pin "9"
-			(uuid "325e48ca-ab08-42c7-aa78-8ef4e14ea164")
-		)
-		(pin "8"
-			(uuid "d4582e83-02fb-4186-a2e3-f48d8df8a6ab")
-		)
-		(pin "6"
-			(uuid "8fc29622-38f8-4842-9277-ea2bb1b487c6")
-		)
-		(pin "7"
-			(uuid "a7c5eb33-c3fc-419e-b6da-9c9a653be092")
-		)
-		(pin "5"
-			(uuid "210ba9d7-44a3-45fc-8b94-47ef33df08dc")
-		)
-		(pin "4"
-			(uuid "807e7ee4-ab75-4507-ab72-9272c7cb989b")
-		)
-		(pin "3"
-			(uuid "11bd5cb9-ba48-44bb-b43c-b55b1078d467")
-		)
-		(pin "2"
-			(uuid "7bf3b829-abdd-474a-8bdc-eb351065d2f3")
-		)
-		(pin "1"
-			(uuid "39b6fe2a-e5b0-4542-b5c2-87b0e82db56f")
-		)
-		(pin "13"
-			(uuid "eb64f81a-0a7c-4deb-972a-6606f1611d14")
-		)
-		(pin "11"
-			(uuid "f531757d-deb0-4704-bd85-3d8abf2d1d4a")
-		)
-		(pin "12"
-			(uuid "8d1bf378-3668-4e9c-95a3-4b446ec9884a")
-		)
-		(pin "14"
-			(uuid "97695cd0-cd37-47d7-83f4-83776458e43e")
-		)
-		(pin "20"
-			(uuid "9e1e3558-e67b-443d-9263-5e28e6ca6f77")
-		)
-		(pin "16"
-			(uuid "056fcacc-b6ff-4782-98d8-768cf68ecb43")
-		)
-		(pin "15"
-			(uuid "0bfbab5f-b6e4-4226-8c3e-754b2891c5b4")
-		)
-		(pin "19"
-			(uuid "ebd34e5f-9f66-4cb9-8ff7-faa5b676ea71")
-		)
-		(pin "17"
-			(uuid "f9312105-a8de-4ac1-b9de-437e00b6af5a")
-		)
-		(pin "18"
-			(uuid "36352c9f-14df-43be-9f4f-7e721782cbc2")
-		)
-		(instances
-			(project "HLMC LED Display"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "IDC6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 40.64 74.93 0)
+		(at 40.64 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6761,7 +5785,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9ca43c0-03f6-43c8-b156-224ca5e9dcdf")
 		(property "Reference" "H4"
-			(at 43.18 73.6599 0)
+			(at 43.18 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6772,7 +5796,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 43.18 76.1999 0)
+			(at 43.18 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6783,7 +5807,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
-			(at 40.64 74.93 0)
+			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6794,7 +5818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 74.93 0)
+			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6805,7 +5829,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 40.64 74.93 0)
+			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6826,7 +5850,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 31.75 0)
+		(at 95.25 35.56 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6837,7 +5861,7 @@
 		(dnp no)
 		(uuid "d02335e7-585d-4b16-b659-4e2028cd9eaf")
 		(property "Reference" "LED39"
-			(at 153.67 28.702 0)
+			(at 95.25 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6847,7 +5871,7 @@
 			)
 		)
 		(property "Value" "5KW Forward"
-			(at 153.67 34.29 0)
+			(at 95.25 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6857,7 +5881,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 42.164 0)
+			(at 95.25 45.974 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6868,7 +5892,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 44.45 0)
+			(at 95.25 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6879,7 +5903,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 40.132 0)
+			(at 95.25 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6890,7 +5914,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 38.1 0)
+			(at 95.25 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6917,7 +5941,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 67.31 165.1 0)
+		(at 95.25 113.03 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6928,7 +5952,7 @@
 		(dnp no)
 		(uuid "d368bc3f-21dd-4b50-8fe2-49d7ee13594d")
 		(property "Reference" "LED49"
-			(at 67.31 162.052 0)
+			(at 95.25 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6938,7 +5962,7 @@
 			)
 		)
 		(property "Value" "Deck Light"
-			(at 67.31 167.64 0)
+			(at 95.25 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6948,7 +5972,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 67.31 175.514 0)
+			(at 95.25 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6959,7 +5983,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 67.31 177.8 0)
+			(at 95.25 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6970,7 +5994,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 67.31 173.482 0)
+			(at 95.25 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6981,7 +6005,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 67.31 171.45 0)
+			(at 95.25 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7008,7 +6032,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 111.76 0)
+		(at 210.82 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7019,7 +6043,7 @@
 		(dnp no)
 		(uuid "ddcdc4a5-d1e4-4b7d-abf2-bc3e0c114b36")
 		(property "Reference" "LED23"
-			(at 175.26 108.712 0)
+			(at 210.82 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7029,7 +6053,7 @@
 			)
 		)
 		(property "Value" "10KW Comms Lost"
-			(at 175.26 114.3 0)
+			(at 210.82 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7039,7 +6063,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 122.174 0)
+			(at 210.82 54.864 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7050,7 +6074,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 124.46 0)
+			(at 210.82 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7061,7 +6085,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 120.142 0)
+			(at 210.82 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7072,7 +6096,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 118.11 0)
+			(at 210.82 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7099,7 +6123,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 40.64 62.23 0)
+		(at 40.64 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7110,7 +6134,7 @@
 		(fields_autoplaced yes)
 		(uuid "e422ec38-f8e6-4fa6-b4c2-dedf6ff28b04")
 		(property "Reference" "H2"
-			(at 43.18 60.9599 0)
+			(at 43.18 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7121,7 +6145,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 43.18 63.4999 0)
+			(at 43.18 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7132,7 +6156,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:MountingHole_5mm_M4_with_Keepout"
-			(at 40.64 62.23 0)
+			(at 40.64 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7143,7 +6167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 62.23 0)
+			(at 40.64 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7154,7 +6178,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 40.64 62.23 0)
+			(at 40.64 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7175,7 +6199,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 110.49 49.53 0)
+		(at 153.67 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7186,7 +6210,7 @@
 		(dnp no)
 		(uuid "e65537e6-6b2a-4f10-9dca-d3447ba530bb")
 		(property "Reference" "LED6"
-			(at 110.49 46.482 0)
+			(at 153.67 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7196,7 +6220,7 @@
 			)
 		)
 		(property "Value" "Blower Off"
-			(at 110.49 52.07 0)
+			(at 153.67 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7206,7 +6230,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 110.49 59.944 0)
+			(at 153.67 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7217,7 +6241,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 110.49 62.23 0)
+			(at 153.67 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7228,7 +6252,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 110.49 57.912 0)
+			(at 153.67 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7239,7 +6263,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 110.49 55.88 0)
+			(at 153.67 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7266,7 +6290,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 85.09 0)
+		(at 234.95 71.12 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7277,7 +6301,7 @@
 		(dnp no)
 		(uuid "f8291e2c-1dcd-4023-898d-e0924e449e62")
 		(property "Reference" "LED19"
-			(at 175.26 82.042 0)
+			(at 234.95 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7287,7 +6311,7 @@
 			)
 		)
 		(property "Value" "10KW Speed Mid"
-			(at 175.26 87.63 0)
+			(at 234.95 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7297,7 +6321,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 95.504 0)
+			(at 234.95 81.534 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7308,7 +6332,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 97.79 0)
+			(at 234.95 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7319,7 +6343,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 93.472 0)
+			(at 234.95 79.502 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7330,7 +6354,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 91.44 0)
+			(at 234.95 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7357,7 +6381,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 67.31 147.32 0)
+		(at 73.66 104.14 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7368,7 +6392,7 @@
 		(dnp no)
 		(uuid "fd0df57a-80dd-4b74-8751-c4222bba6084")
 		(property "Reference" "LED47"
-			(at 67.31 144.272 0)
+			(at 73.66 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7378,7 +6402,7 @@
 			)
 		)
 		(property "Value" "Tricolour Light"
-			(at 67.31 149.86 0)
+			(at 73.66 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7388,7 +6412,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 67.31 157.734 0)
+			(at 73.66 114.554 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,7 +6423,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 67.31 160.02 0)
+			(at 73.66 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7410,7 +6434,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 67.31 155.702 0)
+			(at 73.66 112.522 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7421,7 +6445,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 67.31 153.67 0)
+			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7448,7 +6472,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 153.67 129.54 0)
+		(at 73.66 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7459,7 +6483,7 @@
 		(dnp no)
 		(uuid "fdec7b33-592a-4aa5-a9a6-b5e9735d88d7")
 		(property "Reference" "LED35"
-			(at 153.67 126.492 0)
+			(at 73.66 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7469,7 +6493,7 @@
 			)
 		)
 		(property "Value" "5KW Throttled"
-			(at 153.67 132.08 0)
+			(at 73.66 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7479,7 +6503,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 153.67 139.954 0)
+			(at 73.66 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7490,7 +6514,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 153.67 142.24 0)
+			(at 73.66 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7501,7 +6525,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 153.67 137.922 0)
+			(at 73.66 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7512,7 +6536,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 153.67 135.89 0)
+			(at 73.66 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7539,7 +6563,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 175.26 49.53 0)
+		(at 234.95 53.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7550,7 +6574,7 @@
 		(dnp no)
 		(uuid "fe5d3046-aaa3-48f1-965f-b30f875d44c3")
 		(property "Reference" "LED42"
-			(at 175.26 46.482 0)
+			(at 234.95 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7560,7 +6584,7 @@
 			)
 		)
 		(property "Value" "10KW Astern"
-			(at 175.26 52.07 0)
+			(at 234.95 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7570,7 +6594,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 175.26 59.944 0)
+			(at 234.95 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +6605,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 175.26 62.23 0)
+			(at 234.95 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7592,7 +6616,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 175.26 57.912 0)
+			(at 234.95 61.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7603,7 +6627,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 175.26 55.88 0)
+			(at 234.95 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7630,7 +6654,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 64.77 118.11 0)
+		(at 234.95 22.86 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7641,7 +6665,7 @@
 		(dnp no)
 		(uuid "fe919590-52c9-4555-ba96-e6d05846e10e")
 		(property "Reference" "LED45"
-			(at 64.77 115.062 0)
+			(at 234.95 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7651,7 +6675,7 @@
 			)
 		)
 		(property "Value" "Helm N2K OK"
-			(at 64.77 120.65 0)
+			(at 234.95 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7661,7 +6685,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 64.77 128.524 0)
+			(at 234.95 33.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7672,7 +6696,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 64.77 130.81 0)
+			(at 234.95 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7683,7 +6707,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 64.77 126.492 0)
+			(at 234.95 31.242 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7694,7 +6718,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 64.77 124.46 0)
+			(at 234.95 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
