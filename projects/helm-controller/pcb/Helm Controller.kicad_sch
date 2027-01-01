@@ -3522,7 +3522,7 @@
 					)
 				)
 			)
-			(property "Part" "Adam Tech PH2-10-UA "
+			(property "Part" "Adam Tech PH2-10-UA"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -32646,7 +32646,7 @@
 	)
 	(text "Pos."
 		(exclude_from_sim no)
-		(at 424.18 24.384 0)
+		(at 424.18 28.194 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32711,7 +32711,7 @@
 	)
 	(text "Neg."
 		(exclude_from_sim no)
-		(at 416.56 24.13 0)
+		(at 416.306 28.194 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32933,12 +32933,6 @@
 		(uuid "0f6e6854-c156-493d-8eec-972b73eaf8df")
 	)
 	(junction
-		(at 416.56 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "10ed8392-5deb-432e-a251-e6fef01f7ab3")
-	)
-	(junction
 		(at 314.96 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -32973,6 +32967,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16318fe4-cb43-4e8c-9b23-a10dd2102f81")
+	)
+	(junction
+		(at 416.56 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17c41799-6a47-44c1-8dfe-cbdffe42f02a")
 	)
 	(junction
 		(at 132.08 160.02)
@@ -35099,6 +35099,10 @@
 		(uuid "5bc7c723-5a2a-4db0-b581-5ebcf4a9e862")
 	)
 	(no_connect
+		(at 420.37 26.67)
+		(uuid "6a74739c-7122-4ae5-a985-af97915c3fcc")
+	)
+	(no_connect
 		(at 405.13 405.13)
 		(uuid "707ad680-2c84-4894-adc7-0bc0994d96e9")
 	)
@@ -37148,7 +37152,7 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 29.21) (xy 416.56 34.29)
+			(xy 416.56 30.48) (xy 416.56 34.29)
 		)
 		(stroke
 			(width 0)
@@ -42668,16 +42672,6 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 27.94) (xy 421.64 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c6ed0e4-9a99-4b5f-9fa7-bf3c90b77aa2")
-	)
-	(wire
-		(pts
 			(xy 758.19 81.28) (xy 758.19 85.09)
 		)
 		(stroke
@@ -43278,16 +43272,6 @@
 	)
 	(wire
 		(pts
-			(xy 421.64 29.21) (xy 424.18 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "636f07e8-084c-407a-82f9-dfce68e21ec6")
-	)
-	(wire
-		(pts
 			(xy 289.56 161.29) (xy 290.83 161.29)
 		)
 		(stroke
@@ -43375,6 +43359,16 @@
 			(type default)
 		)
 		(uuid "646a04b8-f54c-49f3-89c4-26fd45bc0db9")
+	)
+	(wire
+		(pts
+			(xy 417.83 26.67) (xy 417.83 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6472513f-0d16-4989-810f-787344942fbe")
 	)
 	(wire
 		(pts
@@ -44015,6 +44009,16 @@
 			(type default)
 		)
 		(uuid "6af99218-d40c-4051-8c45-a181dfdf38d0")
+	)
+	(wire
+		(pts
+			(xy 416.56 30.48) (xy 417.83 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b1ead52-fd8e-4e1a-b614-f7cf43803f05")
 	)
 	(wire
 		(pts
@@ -45165,6 +45169,16 @@
 			(type default)
 		)
 		(uuid "78715286-6bb2-42f3-959a-aefca28fef69")
+	)
+	(wire
+		(pts
+			(xy 422.91 26.67) (xy 422.91 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "787ef103-0b32-4793-98b6-14c86aa615cf")
 	)
 	(wire
 		(pts
@@ -48008,16 +48022,6 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 29.21) (xy 419.1 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cbc9b3e-0af7-4d22-b65e-96826f7fd0bb")
-	)
-	(wire
-		(pts
 			(xy 100.33 375.92) (xy 102.87 375.92)
 		)
 		(stroke
@@ -50415,6 +50419,16 @@
 			(type default)
 		)
 		(uuid "bb8e3d79-e08c-4624-a920-a2243953cae1")
+	)
+	(wire
+		(pts
+			(xy 422.91 30.48) (xy 424.18 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb97314d-4222-4b36-b096-2dadfec648c0")
 	)
 	(wire
 		(pts
@@ -54598,16 +54612,6 @@
 	)
 	(wire
 		(pts
-			(xy 419.1 29.21) (xy 419.1 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f17d389b-354b-4955-aee4-f2f2c4ada27b")
-	)
-	(wire
-		(pts
 			(xy 214.63 397.51) (xy 218.44 397.51)
 		)
 		(stroke
@@ -54858,7 +54862,7 @@
 	)
 	(wire
 		(pts
-			(xy 424.18 29.21) (xy 424.18 34.29)
+			(xy 424.18 30.48) (xy 424.18 34.29)
 		)
 		(stroke
 			(width 0)
@@ -63580,6 +63584,99 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Molex 0022112032")
+		(at 420.37 21.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05d30a99-6767-46d9-bbf1-ed37f2fc05c0")
+		(property "Reference" "HDR32"
+			(at 420.37 17.018 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022112032"
+			(at 420.37 19.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Molex 0022112032"
+			(at 434.34 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112032_sd.pdf"
+			(at 430.022 21.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 3 position 0.100\" (2.54mm)"
+			(at 427.736 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022112032"
+			(at 432.308 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8b0ac9ff-051a-4bf5-a8a7-f28bb6b67377")
+		)
+		(pin "1"
+			(uuid "ae474eed-562e-4876-a1dd-85c71c235e4e")
+		)
+		(pin "3"
+			(uuid "5490e826-6c72-43cc-aa80-2294900fd0e9")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "HDR32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 SL005")
 		(at 904.24 267.97 0)
 		(unit 1)
@@ -66026,7 +66123,7 @@
 				)
 			)
 		)
-		(property "Value" "PH2-10-UA"
+		(property "Value" "CAN Buses"
 			(at 628.65 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66069,7 +66166,7 @@
 				)
 			)
 		)
-		(property "Part" "Adam Tech PH2-10-UA "
+		(property "Part" "Adam Tech PH2-10-UA"
 			(at 628.65 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -100633,88 +100730,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 421.64 22.86 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7066a495-73fe-4110-9774-cb8af473127c")
-		(property "Reference" "J3"
-			(at 421.386 21.59 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 421.6399 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
-			(at 421.64 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 421.64 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 421.64 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "87bf9365-a090-4f3c-b5d8-e37b333b6487")
-		)
-		(pin "1"
-			(uuid "91444c39-f277-4387-aab4-1345ffd4c3c6")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
 		(at 720.09 162.56 0)
 		(unit 1)
@@ -109435,7 +109450,7 @@
 				)
 			)
 		)
-		(property "Value" "PH2-10-UA"
+		(property "Value" "ADC Inputs"
 			(at 628.65 114.554 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109478,7 +109493,7 @@
 				)
 			)
 		)
-		(property "Part" "Adam Tech PH2-10-UA "
+		(property "Part" "Adam Tech PH2-10-UA"
 			(at 628.65 119.38 0)
 			(hide yes)
 			(show_name no)
