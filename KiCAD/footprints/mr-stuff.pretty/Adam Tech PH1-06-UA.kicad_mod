@@ -1,0 +1,250 @@
+(footprint "Adam Tech PH1-06-UA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.1 0)
+		(layer "F.SilkS")
+		(uuid "e3a95dbb-0400-4780-a6c9-c8fa80216e2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Adam Tech PH1-06-UA"
+		(at 0 2.54 0)
+		(layer "F.Fab")
+		(uuid "ff94f250-6778-4d55-a434-073e4f14fd3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66230a9b-b84b-4dba-b730-dc8a58267f55")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1c6ec6c-6b31-4099-aa80-8d90b4f49e2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.62 -1.25)
+		(end 7.62 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e877c472-eace-42bf-8852-3831d2d2a14a")
+	)
+	(fp_line
+		(start -7.62 1.25)
+		(end -7.62 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6196d5d-9614-45ee-8298-4cfb27196a03")
+	)
+	(fp_line
+		(start 7.62 -1.25)
+		(end 7.62 1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a20b1401-7a87-48d9-ba07-0bb4bae83fb6")
+	)
+	(fp_line
+		(start 7.62 1.25)
+		(end -7.62 1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9dbe6a53-ea27-47da-85a7-6f6338444ea4")
+	)
+	(fp_line
+		(start -7.87 -1.5)
+		(end 7.87 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d6284a45-03f7-4bfe-8846-c7ce1c479336")
+	)
+	(fp_line
+		(start -7.87 1.5)
+		(end -7.87 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "58133432-3b43-4827-b4c7-c48846224688")
+	)
+	(fp_line
+		(start 7.87 -1.5)
+		(end 7.87 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7ae13efc-a3f9-461a-bf37-b612003f6cab")
+	)
+	(fp_line
+		(start 7.87 1.5)
+		(end -7.87 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b9725eac-ff5a-4f2c-a390-015efba2da18")
+	)
+	(fp_line
+		(start -7.62 -1.25)
+		(end 7.62 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "28cb987a-575a-464c-8e3a-c38ec5e6bc0d")
+	)
+	(fp_line
+		(start -7.62 1.25)
+		(end -7.62 -1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7713b9a1-4319-420b-b66e-a2a1eda57a25")
+	)
+	(fp_line
+		(start 7.62 -1.25)
+		(end 7.62 1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "15f3141c-790f-45e1-93bb-4aaa0e286984")
+	)
+	(fp_line
+		(start 7.62 1.25)
+		(end -7.62 1.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c0b2100b-23e6-417a-937f-fd42c794e3c6")
+	)
+	(fp_text user "*"
+		(at -6.35 2.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9a1541d6-1193-49d3-8094-d50e42df176c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -6.35 0)
+		(size 1.53 1.53)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "5b551c88-651f-4f5f-b81b-16ae0eb7da5f")
+	)
+	(pad "2" thru_hole circle
+		(at -3.81 0)
+		(size 1.53 1.53)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "93454e05-76b2-4e22-80d1-b5090b6c6d92")
+	)
+	(pad "3" thru_hole circle
+		(at -1.27 0)
+		(size 1.53 1.53)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "16d01157-1a87-4b4d-a6dc-8c21195334db")
+	)
+	(pad "4" thru_hole circle
+		(at 1.27 0)
+		(size 1.53 1.53)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "96c0c5b8-581d-48c1-a014-9056760b9b78")
+	)
+	(pad "5" thru_hole circle
+		(at 3.81 0)
+		(size 1.53 1.53)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "2f94eaf8-3b6b-4501-991f-afb87b2875a5")
+	)
+	(pad "6" thru_hole circle
+		(at 6.35 0)
+		(size 1.53 1.53)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "959ef9a5-23d9-4895-9c37-c24e709869c8")
+	)
+	(embedded_fonts no)
+	(model "${MY_3DMODELS}/Adam Tech PH1-06-UA/PH1-06-UA.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
