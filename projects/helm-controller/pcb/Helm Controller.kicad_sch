@@ -14193,7 +14193,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Connector Header Through Hole 6 position 0.100\" (2.54mm)"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -29712,7 +29712,7 @@
 	)
 	(rectangle
 		(start 561.34 157.48)
-		(end 835.66 241.3)
+		(end 760.73 240.03)
 		(stroke
 			(width 0)
 			(type default)
@@ -30425,7 +30425,7 @@
 		)
 		(uuid "7be61260-e5c7-4215-8b3a-432e4f7474e2")
 	)
-	(text "Bilge High Water Alarm Circuit"
+	(text "Bilge Pump Monitoring and High Water Alarm Circuits"
 		(exclude_from_sim no)
 		(at 561.594 156.718 0)
 		(effects
@@ -31098,6 +31098,12 @@
 		(uuid "0292394a-733e-417b-adf9-9bd94bd3ecdf")
 	)
 	(junction
+		(at 712.47 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02c2d4b9-19d5-4e52-9023-e5ef286c4be1")
+	)
+	(junction
 		(at 843.28 492.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -31110,7 +31116,7 @@
 		(uuid "02f118c6-c1c6-465e-8034-a024e036c518")
 	)
 	(junction
-		(at 811.53 199.39)
+		(at 736.6 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03a95616-0d3f-40ff-91e4-cb7909c50b3f")
@@ -31120,12 +31126,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03bd7af3-96a3-4b8b-bd12-49567b256bb3")
-	)
-	(junction
-		(at 716.28 199.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "04d7309f-6d20-4afc-a903-900f01503b7f")
 	)
 	(junction
 		(at 146.05 458.47)
@@ -31164,13 +31164,13 @@
 		(uuid "0964ef62-3438-4559-b3c1-8d013681777e")
 	)
 	(junction
-		(at 787.4 185.42)
+		(at 712.47 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09c7d816-fde1-4004-a248-f0c4f9fea853")
 	)
 	(junction
-		(at 740.41 199.39)
+		(at 736.6 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09ee4c7d-754a-4b5d-a828-5c9ec7b35dbe")
@@ -31242,7 +31242,7 @@
 		(uuid "0f50db62-4e8d-4e1f-b4d8-f55ca5c98abc")
 	)
 	(junction
-		(at 811.53 207.01)
+		(at 736.6 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f6e6854-c156-493d-8eec-972b73eaf8df")
@@ -31416,13 +31416,7 @@
 		(uuid "2432c379-9be0-4e00-855f-b65b4995aeb1")
 	)
 	(junction
-		(at 787.4 199.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "26a9a920-4a55-4e1a-a012-308fef78eea7")
-	)
-	(junction
-		(at 787.4 191.77)
+		(at 712.47 207.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "26aaccc5-e672-443d-beac-2837c85430ba")
@@ -31518,7 +31512,7 @@
 		(uuid "33228b62-c9d4-4373-b834-505ed2080476")
 	)
 	(junction
-		(at 716.28 185.42)
+		(at 712.47 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33813469-2375-43dd-ad1b-99e19d744f89")
@@ -31716,7 +31710,7 @@
 		(uuid "4c61a43d-a611-4285-afbe-b9279a837d55")
 	)
 	(junction
-		(at 673.1 199.39)
+		(at 675.64 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d345393-53b5-486d-b0cf-c788a5d9a8a2")
@@ -31758,7 +31752,7 @@
 		(uuid "518c5d0a-7386-4eff-aa65-b4a8d7535b25")
 	)
 	(junction
-		(at 716.28 191.77)
+		(at 712.47 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "519c2d89-7fb9-4e80-a26d-729bf69a35a0")
@@ -32406,7 +32400,7 @@
 		(uuid "a6f5f009-34f1-43a9-a56e-303917c9ac3d")
 	)
 	(junction
-		(at 800.1 199.39)
+		(at 725.17 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a77a6df5-e3ee-4595-8df0-6f9615fb8b54")
@@ -32508,7 +32502,7 @@
 		(uuid "b427a963-b093-428e-b26a-5319b0f2883d")
 	)
 	(junction
-		(at 728.98 199.39)
+		(at 725.17 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b42a46f5-fa05-4b2c-a5ff-7abc498f2825")
@@ -32790,7 +32784,7 @@
 		(uuid "d1a2bfff-e509-4a5b-add5-8dd6bc78a93c")
 	)
 	(junction
-		(at 740.41 207.01)
+		(at 736.6 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d1b5c80c-0d62-432c-a8e0-454cd4fec7b4")
@@ -33034,6 +33028,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7701e03-f243-4e72-8aa3-8d54a32ccf57")
+	)
+	(junction
+		(at 712.47 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7dc4f56-f1f7-408c-8cd6-72118a7e2178")
 	)
 	(junction
 		(at 88.9 266.7)
@@ -33292,7 +33292,7 @@
 		(uuid "1382293e-e8ca-4453-86de-ecab59e9c68a")
 	)
 	(no_connect
-		(at 732.79 215.9)
+		(at 722.63 185.42)
 		(uuid "146b8743-8639-476b-be1a-440cc3ae81b9")
 	)
 	(no_connect
@@ -33384,7 +33384,7 @@
 		(uuid "76392cae-4385-4063-becd-8ed8da3c1196")
 	)
 	(no_connect
-		(at 803.91 215.9)
+		(at 722.63 223.52)
 		(uuid "77ce44c9-0edb-4bb9-adac-8b73efc5440c")
 	)
 	(no_connect
@@ -33404,7 +33404,7 @@
 		(uuid "8e12c864-6a22-466f-b2c8-55bcc4711bf2")
 	)
 	(no_connect
-		(at 679.45 226.06)
+		(at 679.45 203.2)
 		(uuid "9da37497-b732-4f85-ad9c-a41a227f89b5")
 	)
 	(no_connect
@@ -33693,7 +33693,7 @@
 	)
 	(wire
 		(pts
-			(xy 740.41 199.39) (xy 745.49 199.39)
+			(xy 736.6 176.53) (xy 741.68 176.53)
 		)
 		(stroke
 			(width 0)
@@ -34053,7 +34053,7 @@
 	)
 	(wire
 		(pts
-			(xy 787.4 199.39) (xy 791.21 199.39)
+			(xy 712.47 214.63) (xy 716.28 214.63)
 		)
 		(stroke
 			(width 0)
@@ -34733,7 +34733,7 @@
 	)
 	(wire
 		(pts
-			(xy 787.4 185.42) (xy 791.21 185.42)
+			(xy 712.47 200.66) (xy 716.28 200.66)
 		)
 		(stroke
 			(width 0)
@@ -35553,7 +35553,7 @@
 	)
 	(wire
 		(pts
-			(xy 660.4 199.39) (xy 662.94 199.39)
+			(xy 662.94 222.25) (xy 665.48 222.25)
 		)
 		(stroke
 			(width 0)
@@ -36463,7 +36463,7 @@
 	)
 	(wire
 		(pts
-			(xy 716.28 213.36) (xy 716.28 199.39)
+			(xy 706.12 182.88) (xy 706.12 176.53)
 		)
 		(stroke
 			(width 0)
@@ -36533,7 +36533,7 @@
 	)
 	(wire
 		(pts
-			(xy 708.66 218.44) (xy 717.55 218.44)
+			(xy 698.5 187.96) (xy 707.39 187.96)
 		)
 		(stroke
 			(width 0)
@@ -36753,7 +36753,7 @@
 	)
 	(wire
 		(pts
-			(xy 784.86 223.52) (xy 784.86 218.44)
+			(xy 703.58 231.14) (xy 703.58 226.06)
 		)
 		(stroke
 			(width 0)
@@ -37093,7 +37093,7 @@
 	)
 	(wire
 		(pts
-			(xy 739.14 191.77) (xy 745.49 191.77)
+			(xy 735.33 168.91) (xy 741.68 168.91)
 		)
 		(stroke
 			(width 0)
@@ -37713,7 +37713,7 @@
 	)
 	(wire
 		(pts
-			(xy 787.4 213.36) (xy 788.67 213.36)
+			(xy 706.12 220.98) (xy 707.39 220.98)
 		)
 		(stroke
 			(width 0)
@@ -38423,7 +38423,7 @@
 	)
 	(wire
 		(pts
-			(xy 787.4 199.39) (xy 787.4 213.36)
+			(xy 706.12 214.63) (xy 706.12 220.98)
 		)
 		(stroke
 			(width 0)
@@ -38753,7 +38753,7 @@
 	)
 	(wire
 		(pts
-			(xy 740.41 207.01) (xy 745.49 207.01)
+			(xy 736.6 184.15) (xy 741.68 184.15)
 		)
 		(stroke
 			(width 0)
@@ -38923,7 +38923,7 @@
 	)
 	(wire
 		(pts
-			(xy 728.98 207.01) (xy 728.98 199.39)
+			(xy 725.17 184.15) (xy 725.17 176.53)
 		)
 		(stroke
 			(width 0)
@@ -39313,7 +39313,7 @@
 	)
 	(wire
 		(pts
-			(xy 784.86 185.42) (xy 787.4 185.42)
+			(xy 709.93 200.66) (xy 712.47 200.66)
 		)
 		(stroke
 			(width 0)
@@ -39863,7 +39863,7 @@
 	)
 	(wire
 		(pts
-			(xy 787.4 185.42) (xy 787.4 199.39)
+			(xy 712.47 200.66) (xy 712.47 214.63)
 		)
 		(stroke
 			(width 0)
@@ -40170,6 +40170,16 @@
 			(type default)
 		)
 		(uuid "57661d06-b874-4555-bc78-72dd67c0d0bd")
+	)
+	(wire
+		(pts
+			(xy 706.12 176.53) (xy 712.47 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57a55461-2d31-40c3-b822-19069ce85dd4")
 	)
 	(wire
 		(pts
@@ -41113,7 +41123,7 @@
 	)
 	(wire
 		(pts
-			(xy 798.83 191.77) (xy 801.37 191.77)
+			(xy 723.9 207.01) (xy 726.44 207.01)
 		)
 		(stroke
 			(width 0)
@@ -41903,7 +41913,7 @@
 	)
 	(wire
 		(pts
-			(xy 670.56 199.39) (xy 673.1 199.39)
+			(xy 673.1 222.25) (xy 675.64 222.25)
 		)
 		(stroke
 			(width 0)
@@ -41993,7 +42003,7 @@
 	)
 	(wire
 		(pts
-			(xy 661.67 223.52) (xy 664.21 223.52)
+			(xy 661.67 200.66) (xy 664.21 200.66)
 		)
 		(stroke
 			(width 0)
@@ -42343,7 +42353,7 @@
 	)
 	(wire
 		(pts
-			(xy 811.53 207.01) (xy 821.69 207.01)
+			(xy 736.6 222.25) (xy 746.76 222.25)
 		)
 		(stroke
 			(width 0)
@@ -42363,7 +42373,7 @@
 	)
 	(wire
 		(pts
-			(xy 791.21 191.77) (xy 787.4 191.77)
+			(xy 716.28 207.01) (xy 712.47 207.01)
 		)
 		(stroke
 			(width 0)
@@ -42973,7 +42983,7 @@
 	)
 	(wire
 		(pts
-			(xy 730.25 207.01) (xy 728.98 207.01)
+			(xy 726.44 184.15) (xy 725.17 184.15)
 		)
 		(stroke
 			(width 0)
@@ -43333,7 +43343,7 @@
 	)
 	(wire
 		(pts
-			(xy 716.28 191.77) (xy 720.09 191.77)
+			(xy 712.47 168.91) (xy 716.28 168.91)
 		)
 		(stroke
 			(width 0)
@@ -43733,7 +43743,7 @@
 	)
 	(wire
 		(pts
-			(xy 713.74 185.42) (xy 716.28 185.42)
+			(xy 709.93 162.56) (xy 712.47 162.56)
 		)
 		(stroke
 			(width 0)
@@ -43773,7 +43783,7 @@
 	)
 	(wire
 		(pts
-			(xy 655.32 228.6) (xy 664.21 228.6)
+			(xy 655.32 205.74) (xy 664.21 205.74)
 		)
 		(stroke
 			(width 0)
@@ -43913,7 +43923,7 @@
 	)
 	(wire
 		(pts
-			(xy 808.99 207.01) (xy 811.53 207.01)
+			(xy 734.06 222.25) (xy 736.6 222.25)
 		)
 		(stroke
 			(width 0)
@@ -44023,7 +44033,7 @@
 	)
 	(wire
 		(pts
-			(xy 800.1 207.01) (xy 800.1 199.39)
+			(xy 725.17 222.25) (xy 725.17 214.63)
 		)
 		(stroke
 			(width 0)
@@ -44043,7 +44053,7 @@
 	)
 	(wire
 		(pts
-			(xy 716.28 213.36) (xy 717.55 213.36)
+			(xy 706.12 182.88) (xy 707.39 182.88)
 		)
 		(stroke
 			(width 0)
@@ -46433,7 +46443,7 @@
 	)
 	(wire
 		(pts
-			(xy 716.28 199.39) (xy 720.09 199.39)
+			(xy 712.47 176.53) (xy 716.28 176.53)
 		)
 		(stroke
 			(width 0)
@@ -47183,7 +47193,7 @@
 	)
 	(wire
 		(pts
-			(xy 727.71 199.39) (xy 728.98 199.39)
+			(xy 723.9 176.53) (xy 725.17 176.53)
 		)
 		(stroke
 			(width 0)
@@ -47383,7 +47393,7 @@
 	)
 	(wire
 		(pts
-			(xy 716.28 185.42) (xy 716.28 199.39)
+			(xy 712.47 162.56) (xy 712.47 176.53)
 		)
 		(stroke
 			(width 0)
@@ -47443,7 +47453,7 @@
 	)
 	(wire
 		(pts
-			(xy 798.83 199.39) (xy 800.1 199.39)
+			(xy 723.9 214.63) (xy 725.17 214.63)
 		)
 		(stroke
 			(width 0)
@@ -49113,7 +49123,7 @@
 	)
 	(wire
 		(pts
-			(xy 808.99 191.77) (xy 816.61 191.77)
+			(xy 734.06 207.01) (xy 741.68 207.01)
 		)
 		(stroke
 			(width 0)
@@ -49233,7 +49243,7 @@
 	)
 	(wire
 		(pts
-			(xy 811.53 199.39) (xy 816.61 199.39)
+			(xy 736.6 214.63) (xy 741.68 214.63)
 		)
 		(stroke
 			(width 0)
@@ -49293,7 +49303,7 @@
 	)
 	(wire
 		(pts
-			(xy 740.41 207.01) (xy 737.87 207.01)
+			(xy 736.6 184.15) (xy 734.06 184.15)
 		)
 		(stroke
 			(width 0)
@@ -49383,7 +49393,7 @@
 	)
 	(wire
 		(pts
-			(xy 673.1 199.39) (xy 673.1 200.66)
+			(xy 675.64 222.25) (xy 675.64 223.52)
 		)
 		(stroke
 			(width 0)
@@ -49513,7 +49523,7 @@
 	)
 	(wire
 		(pts
-			(xy 727.71 191.77) (xy 731.52 191.77)
+			(xy 723.9 168.91) (xy 727.71 168.91)
 		)
 		(stroke
 			(width 0)
@@ -50343,7 +50353,7 @@
 	)
 	(wire
 		(pts
-			(xy 673.1 208.28) (xy 673.1 209.55)
+			(xy 675.64 231.14) (xy 675.64 232.41)
 		)
 		(stroke
 			(width 0)
@@ -50770,6 +50780,16 @@
 			(type default)
 		)
 		(uuid "e49ec80c-6520-4f22-8b6e-115b326e5768")
+	)
+	(wire
+		(pts
+			(xy 706.12 214.63) (xy 712.47 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4a2be4b-14e3-4edd-9d31-a1d3628482e2")
 	)
 	(wire
 		(pts
@@ -51253,7 +51273,7 @@
 	)
 	(wire
 		(pts
-			(xy 655.32 229.87) (xy 655.32 228.6)
+			(xy 655.32 207.01) (xy 655.32 205.74)
 		)
 		(stroke
 			(width 0)
@@ -51323,7 +51343,7 @@
 	)
 	(wire
 		(pts
-			(xy 800.1 199.39) (xy 811.53 199.39)
+			(xy 725.17 214.63) (xy 736.6 214.63)
 		)
 		(stroke
 			(width 0)
@@ -51333,7 +51353,7 @@
 	)
 	(wire
 		(pts
-			(xy 728.98 199.39) (xy 740.41 199.39)
+			(xy 725.17 176.53) (xy 736.6 176.53)
 		)
 		(stroke
 			(width 0)
@@ -51543,7 +51563,7 @@
 	)
 	(wire
 		(pts
-			(xy 716.28 185.42) (xy 720.09 185.42)
+			(xy 712.47 162.56) (xy 716.28 162.56)
 		)
 		(stroke
 			(width 0)
@@ -51663,7 +51683,7 @@
 	)
 	(wire
 		(pts
-			(xy 727.71 185.42) (xy 730.25 185.42)
+			(xy 723.9 162.56) (xy 726.44 162.56)
 		)
 		(stroke
 			(width 0)
@@ -51823,7 +51843,7 @@
 	)
 	(wire
 		(pts
-			(xy 798.83 185.42) (xy 801.37 185.42)
+			(xy 723.9 200.66) (xy 726.44 200.66)
 		)
 		(stroke
 			(width 0)
@@ -51843,7 +51863,7 @@
 	)
 	(wire
 		(pts
-			(xy 801.37 207.01) (xy 800.1 207.01)
+			(xy 726.44 222.25) (xy 725.17 222.25)
 		)
 		(stroke
 			(width 0)
@@ -51863,7 +51883,7 @@
 	)
 	(wire
 		(pts
-			(xy 673.1 199.39) (xy 676.91 199.39)
+			(xy 675.64 222.25) (xy 679.45 222.25)
 		)
 		(stroke
 			(width 0)
@@ -52713,7 +52733,7 @@
 	)
 	(wire
 		(pts
-			(xy 784.86 218.44) (xy 788.67 218.44)
+			(xy 703.58 226.06) (xy 707.39 226.06)
 		)
 		(stroke
 			(width 0)
@@ -53342,7 +53362,7 @@
 		(uuid "199dffdc-207f-4325-8069-ac1b8838c34f")
 	)
 	(label "BILGE_PUMP2_PLUG"
-		(at 801.37 185.42 0)
+		(at 726.44 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53442,7 +53462,7 @@
 		(uuid "1e84e58e-1261-44d6-a495-e54333807c3b")
 	)
 	(label "BILGE_HWA_PLUG"
-		(at 661.67 223.52 180)
+		(at 661.67 200.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55822,7 +55842,7 @@
 		(uuid "8b8936f9-4296-48cf-bad4-a60bec45085b")
 	)
 	(label "BILGE_HWA_IN"
-		(at 676.91 199.39 0)
+		(at 679.45 222.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56032,7 +56052,7 @@
 		(uuid "9c75d6ca-f31c-4550-b388-64f72b69cfb4")
 	)
 	(label "BILGE_PUMP1_SENSE"
-		(at 713.74 185.42 180)
+		(at 709.93 162.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56072,7 +56092,7 @@
 		(uuid "9e2d69df-207e-4c86-9ed4-e642e49206e0")
 	)
 	(label "BILGE_PUMP2_IN"
-		(at 816.61 199.39 0)
+		(at 741.68 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57372,7 +57392,7 @@
 		(uuid "e7b0b559-b5c9-41c8-a464-f48e746094fb")
 	)
 	(label "BILGE_HWA_PLUG"
-		(at 660.4 199.39 180)
+		(at 662.94 222.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57772,7 +57792,7 @@
 		(uuid "f890ffca-b8a3-4082-aea2-f0f7d246e95d")
 	)
 	(label "BILGE_PUMP2_SENSE"
-		(at 784.86 185.42 180)
+		(at 709.93 200.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57802,7 +57822,7 @@
 		(uuid "f926d46c-245c-45f8-8d16-3f81a300fe55")
 	)
 	(label "BILGE_PUMP1_PLUG"
-		(at 730.25 185.42 0)
+		(at 726.44 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57812,7 +57832,7 @@
 		(uuid "f97830c6-f0fa-4b39-b39f-3a8063cf1c66")
 	)
 	(label "BILGE_PUMP1_IN"
-		(at 745.49 199.39 0)
+		(at 741.68 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -60278,7 +60298,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 816.61 191.77 0)
+		(at 741.68 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -60288,7 +60308,7 @@
 		(dnp no)
 		(uuid "07b95414-f0ab-412b-8dba-d6f20ae0b22f")
 		(property "Reference" "#PWR0399"
-			(at 816.61 195.58 0)
+			(at 741.68 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60299,7 +60319,7 @@
 			)
 		)
 		(property "Value" "+5V_SHIP"
-			(at 816.61 187.96 0)
+			(at 741.68 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -60309,7 +60329,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 816.61 191.77 0)
+			(at 741.68 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60320,7 +60340,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 816.61 191.77 0)
+			(at 741.68 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60331,7 +60351,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 816.61 191.77 0)
+			(at 741.68 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61337,7 +61357,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 811.53 203.2 0)
+		(at 736.6 218.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -61347,7 +61367,7 @@
 		(dnp no)
 		(uuid "0a3455d2-bf01-45f7-b3f4-2af6a235a73b")
 		(property "Reference" "C98"
-			(at 811.784 200.914 0)
+			(at 736.854 216.154 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -61358,7 +61378,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 812.038 205.486 0)
+			(at 737.108 220.726 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -61369,7 +61389,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 811.53 216.916 0)
+			(at 736.6 232.156 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61380,7 +61400,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
-			(at 811.53 220.98 0)
+			(at 736.6 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61391,7 +61411,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 811.53 218.948 0)
+			(at 736.6 234.188 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61402,7 +61422,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 811.53 214.63 0)
+			(at 736.6 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61413,7 +61433,7 @@
 			)
 		)
 		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 811.53 223.266 0)
+			(at 736.6 238.506 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66772,7 +66792,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 734.06 207.01 0)
+		(at 730.25 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -66782,7 +66802,7 @@
 		(dnp no)
 		(uuid "1dae378b-2c4a-4eee-b1b8-da70d48fe94e")
 		(property "Reference" "R163"
-			(at 734.06 207.01 0)
+			(at 730.25 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66792,7 +66812,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 734.06 204.978 0)
+			(at 730.25 182.118 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66802,7 +66822,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 734.06 216.408 0)
+			(at 730.25 193.548 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66813,7 +66833,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 734.06 218.694 0)
+			(at 730.25 195.834 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66824,7 +66844,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 734.06 214.122 0)
+			(at 730.25 191.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66835,7 +66855,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 734.06 211.836 0)
+			(at 730.25 188.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66862,7 +66882,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 805.18 191.77 0)
+		(at 730.25 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -66872,7 +66892,7 @@
 		(dnp no)
 		(uuid "1dcf592f-2841-49fc-99c6-5ad8cb588a19")
 		(property "Reference" "R160"
-			(at 805.18 191.77 0)
+			(at 730.25 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66882,7 +66902,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 805.18 189.738 0)
+			(at 730.25 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66892,7 +66912,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 805.18 201.168 0)
+			(at 730.25 216.408 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66903,7 +66923,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 805.18 203.454 0)
+			(at 730.25 218.694 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66914,7 +66934,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 805.18 198.882 0)
+			(at 730.25 214.122 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66925,7 +66945,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 805.18 196.596 0)
+			(at 730.25 211.836 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69834,7 +69854,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Nexperia BAS416-QF")
-		(at 795.02 191.77 0)
+		(at 720.09 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -69844,7 +69864,7 @@
 		(dnp no)
 		(uuid "270301d3-aba1-4816-8e9b-c0ec30ff6bb1")
 		(property "Reference" "D9"
-			(at 795.02 189.23 0)
+			(at 720.09 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -69854,7 +69874,7 @@
 			)
 		)
 		(property "Value" "BAS416-QF"
-			(at 795.02 194.564 0)
+			(at 720.09 209.804 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -69864,7 +69884,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Nexperia BAS416-QF"
-			(at 795.02 203.454 0)
+			(at 720.09 218.694 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69875,7 +69895,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAS416-Q.pdf"
-			(at 795.02 199.39 0)
+			(at 720.09 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69886,7 +69906,7 @@
 			)
 		)
 		(property "Description" "Diode 75 V 200mA Surface Mount SOD-323"
-			(at 795.02 197.358 0)
+			(at 720.09 212.598 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69897,7 +69917,7 @@
 			)
 		)
 		(property "Part" "Nexperia BAS416-QF"
-			(at 795.02 201.422 0)
+			(at 720.09 216.662 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74316,7 +74336,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 745.49 191.77 0)
+		(at 741.68 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -74326,7 +74346,7 @@
 		(dnp no)
 		(uuid "31a35645-5350-4d03-a34a-47ef850daa21")
 		(property "Reference" "#PWR0398"
-			(at 745.49 195.58 0)
+			(at 741.68 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74337,7 +74357,7 @@
 			)
 		)
 		(property "Value" "+5V_SHIP"
-			(at 745.49 187.96 0)
+			(at 741.68 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -74347,7 +74367,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 745.49 191.77 0)
+			(at 741.68 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74358,7 +74378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 745.49 191.77 0)
+			(at 741.68 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74369,7 +74389,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 745.49 191.77 0)
+			(at 741.68 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78353,7 +78373,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 673.1 204.47 0)
+		(at 675.64 227.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -78363,7 +78383,7 @@
 		(dnp no)
 		(uuid "3fc67331-3743-4dc4-8028-77f3c1f10e4c")
 		(property "Reference" "C78"
-			(at 673.354 202.184 0)
+			(at 675.894 225.044 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -78374,7 +78394,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 673.608 206.756 0)
+			(at 676.148 229.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -78385,7 +78405,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 673.1 218.186 0)
+			(at 675.64 241.046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78396,7 +78416,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
-			(at 673.1 222.25 0)
+			(at 675.64 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78407,7 +78427,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 673.1 220.218 0)
+			(at 675.64 243.078 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78418,7 +78438,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 673.1 215.9 0)
+			(at 675.64 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78429,7 +78449,7 @@
 			)
 		)
 		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 673.1 224.536 0)
+			(at 675.64 247.396 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80245,7 +80265,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 740.41 203.2 0)
+		(at 736.6 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -80255,7 +80275,7 @@
 		(dnp no)
 		(uuid "453d2165-d39a-48a8-b686-d0ae4366a474")
 		(property "Reference" "C97"
-			(at 740.664 200.914 0)
+			(at 736.854 178.054 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80266,7 +80286,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 740.664 205.486 0)
+			(at 736.854 182.626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80277,7 +80297,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 740.41 216.916 0)
+			(at 736.6 194.056 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80288,7 +80308,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.waldomemea.com/productfiles/mf-avx/avx-06035c331k4z2a-58994113.pdf"
-			(at 740.41 220.98 0)
+			(at 736.6 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80299,7 +80319,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 740.41 218.948 0)
+			(at 736.6 196.088 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80310,7 +80330,7 @@
 			)
 		)
 		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 740.41 214.63 0)
+			(at 736.6 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80321,7 +80341,7 @@
 			)
 		)
 		(property "Datasheet2" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 740.41 223.266 0)
+			(at 736.6 200.406 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80673,7 +80693,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Onsemi SZMMBZ27VCLT1G")
-		(at 796.29 215.9 0)
+		(at 715.01 223.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -80683,7 +80703,7 @@
 		(dnp no)
 		(uuid "4601285f-9172-4bb5-8ef5-8b50e5cac45f")
 		(property "Reference" "TVS17"
-			(at 796.29 209.55 0)
+			(at 715.01 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80693,7 +80713,7 @@
 			)
 		)
 		(property "Value" "SZMMBZ27VCLT1G"
-			(at 796.29 222.504 0)
+			(at 715.01 230.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80703,7 +80723,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Onsemi SZMMBZ27"
-			(at 796.798 234.188 0)
+			(at 715.518 241.808 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80715,7 +80735,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MMBZ15VDLT1-D.PDF"
-			(at 796.29 229.362 0)
+			(at 715.01 236.982 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80727,7 +80747,7 @@
 			)
 		)
 		(property "Description" "38V Clamp 1A Ipp Tvs Diode Surface Mount SOT-23-3 (TO-236)"
-			(at 796.29 226.822 0)
+			(at 715.01 234.442 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80739,7 +80759,7 @@
 			)
 		)
 		(property "Part" "Onsemi SZMMBZ27VCLT1G"
-			(at 796.29 231.14 0)
+			(at 715.01 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83926,7 +83946,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
-		(at 795.02 185.42 0)
+		(at 720.09 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -83936,7 +83956,7 @@
 		(dnp no)
 		(uuid "4ea0da37-70ef-4b85-b61b-81c8e2879f3c")
 		(property "Reference" "R158"
-			(at 795.02 185.42 0)
+			(at 720.09 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -83946,7 +83966,7 @@
 			)
 		)
 		(property "Value" "1kR"
-			(at 795.02 183.388 0)
+			(at 720.09 198.628 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -83956,7 +83976,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 795.02 194.818 0)
+			(at 720.09 210.058 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83967,7 +83987,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 795.02 197.104 0)
+			(at 720.09 212.344 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83978,7 +83998,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 795.02 192.532 0)
+			(at 720.09 207.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83989,7 +84009,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT1K00-HP"
-			(at 795.02 190.246 0)
+			(at 720.09 205.486 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85168,7 +85188,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 708.66 218.44 0)
+		(at 698.5 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -85178,7 +85198,7 @@
 		(dnp no)
 		(uuid "521f67a9-511e-4ffe-ad78-9fdddc3f9081")
 		(property "Reference" "#PWR0402"
-			(at 708.66 224.79 0)
+			(at 698.5 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85189,7 +85209,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 708.66 222.25 0)
+			(at 698.5 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85199,7 +85219,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 708.66 218.44 0)
+			(at 698.5 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85210,7 +85230,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 708.66 218.44 0)
+			(at 698.5 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85221,7 +85241,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 708.66 218.44 0)
+			(at 698.5 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91579,7 +91599,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Onsemi SZMMBZ27VCLT1G")
-		(at 725.17 215.9 0)
+		(at 715.01 185.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -91589,7 +91609,7 @@
 		(dnp no)
 		(uuid "6794621f-b1a5-4952-a6e6-c39ff7809dfa")
 		(property "Reference" "TVS16"
-			(at 725.17 209.55 0)
+			(at 715.01 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -91599,7 +91619,7 @@
 			)
 		)
 		(property "Value" "SZMMBZ27VCLT1G"
-			(at 725.17 222.504 0)
+			(at 715.01 192.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -91609,7 +91629,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Onsemi SZMMBZ27"
-			(at 725.678 234.188 0)
+			(at 715.518 203.708 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91621,7 +91641,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MMBZ15VDLT1-D.PDF"
-			(at 725.17 229.362 0)
+			(at 715.01 198.882 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91633,7 +91653,7 @@
 			)
 		)
 		(property "Description" "38V Clamp 1A Ipp Tvs Diode Surface Mount SOT-23-3 (TO-236)"
-			(at 725.17 226.822 0)
+			(at 715.01 196.342 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91645,7 +91665,7 @@
 			)
 		)
 		(property "Part" "Onsemi SZMMBZ27VCLT1G"
-			(at 725.17 231.14 0)
+			(at 715.01 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94317,7 +94337,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
-		(at 723.9 185.42 0)
+		(at 720.09 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -94327,7 +94347,7 @@
 		(dnp no)
 		(uuid "70b48ff5-f4c8-44cc-902f-48a115bcd673")
 		(property "Reference" "R157"
-			(at 723.9 185.42 0)
+			(at 720.09 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -94337,7 +94357,7 @@
 			)
 		)
 		(property "Value" "1kR"
-			(at 723.9 183.388 0)
+			(at 720.09 160.528 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -94347,7 +94367,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 723.9 194.818 0)
+			(at 720.09 171.958 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94358,7 +94378,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 723.9 197.104 0)
+			(at 720.09 174.244 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94369,7 +94389,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 723.9 192.532 0)
+			(at 720.09 169.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94380,7 +94400,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT1K00-HP"
-			(at 723.9 190.246 0)
+			(at 720.09 167.386 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95768,7 +95788,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 745.49 207.01 0)
+		(at 741.68 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -95778,7 +95798,7 @@
 		(dnp no)
 		(uuid "74c4a795-c356-45fc-9307-32f92436b688")
 		(property "Reference" "#PWR0400"
-			(at 745.49 213.36 0)
+			(at 741.68 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95789,7 +95809,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 745.49 210.82 0)
+			(at 741.68 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -95799,7 +95819,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 745.49 207.01 0)
+			(at 741.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95810,7 +95830,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 745.49 207.01 0)
+			(at 741.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95821,7 +95841,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 745.49 207.01 0)
+			(at 741.68 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98954,7 +98974,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 655.32 229.87 0)
+		(at 655.32 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -98964,7 +98984,7 @@
 		(dnp no)
 		(uuid "7d0311f5-f78d-454f-b6c4-138029b8cd22")
 		(property "Reference" "#PWR0391"
-			(at 655.32 236.22 0)
+			(at 655.32 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98975,7 +98995,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 655.32 233.68 0)
+			(at 655.32 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98985,7 +99005,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 655.32 229.87 0)
+			(at 655.32 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98996,7 +99016,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 655.32 229.87 0)
+			(at 655.32 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99007,7 +99027,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 655.32 229.87 0)
+			(at 655.32 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100468,7 +100488,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 805.18 207.01 0)
+		(at 730.25 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -100478,7 +100498,7 @@
 		(dnp no)
 		(uuid "80789cc7-5628-4e86-875f-d82487d1d424")
 		(property "Reference" "R164"
-			(at 805.18 207.01 0)
+			(at 730.25 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -100488,7 +100508,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 805.18 204.978 0)
+			(at 730.25 220.218 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -100498,7 +100518,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 805.18 216.408 0)
+			(at 730.25 231.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100509,7 +100529,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 805.18 218.694 0)
+			(at 730.25 233.934 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100520,7 +100540,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 805.18 214.122 0)
+			(at 730.25 229.362 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100531,7 +100551,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 805.18 211.836 0)
+			(at 730.25 227.076 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103610,7 +103630,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 821.69 207.01 0)
+		(at 746.76 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -103620,7 +103640,7 @@
 		(dnp no)
 		(uuid "88cb2f25-2eb7-48da-be5d-96e306ecd99c")
 		(property "Reference" "#PWR0401"
-			(at 821.69 213.36 0)
+			(at 746.76 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103631,7 +103651,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 821.69 210.82 0)
+			(at 746.76 226.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -103641,7 +103661,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 821.69 207.01 0)
+			(at 746.76 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103652,7 +103672,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 821.69 207.01 0)
+			(at 746.76 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103663,7 +103683,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 821.69 207.01 0)
+			(at 746.76 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108034,7 +108054,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 666.75 199.39 0)
+		(at 669.29 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -108044,7 +108064,7 @@
 		(dnp no)
 		(uuid "97199647-da61-4428-b190-d631a8302eab")
 		(property "Reference" "R155"
-			(at 666.75 199.39 0)
+			(at 669.29 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -108054,7 +108074,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 666.75 197.104 0)
+			(at 669.29 219.964 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -108064,7 +108084,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 666.75 208.788 0)
+			(at 669.29 231.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108075,7 +108095,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 666.75 211.074 0)
+			(at 669.29 233.934 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108086,7 +108106,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 666.75 206.502 0)
+			(at 669.29 229.362 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108097,7 +108117,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 666.75 204.216 0)
+			(at 669.29 227.076 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109235,7 +109255,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Onsemi SZMMBZ27VCLT1G")
-		(at 671.83 226.06 0)
+		(at 671.83 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -109245,7 +109265,7 @@
 		(dnp no)
 		(uuid "9b7f146d-2e2d-420d-a2ea-c90ef56bc0b1")
 		(property "Reference" "TVS15"
-			(at 671.83 219.71 0)
+			(at 671.83 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -109255,7 +109275,7 @@
 			)
 		)
 		(property "Value" "SZMMBZ27VCLT1G"
-			(at 671.83 232.664 0)
+			(at 671.83 209.804 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -109265,7 +109285,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Onsemi SZMMBZ27"
-			(at 672.338 244.348 0)
+			(at 672.338 221.488 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109277,7 +109297,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MMBZ15VDLT1-D.PDF"
-			(at 671.83 239.522 0)
+			(at 671.83 216.662 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109289,7 +109309,7 @@
 			)
 		)
 		(property "Description" "38V Clamp 1A Ipp Tvs Diode Surface Mount SOT-23-3 (TO-236)"
-			(at 671.83 236.982 0)
+			(at 671.83 214.122 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109301,7 +109321,7 @@
 			)
 		)
 		(property "Part" "Onsemi SZMMBZ27VCLT1G"
-			(at 671.83 241.3 0)
+			(at 671.83 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109485,7 +109505,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 784.86 223.52 0)
+		(at 703.58 231.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -109495,7 +109515,7 @@
 		(dnp no)
 		(uuid "9c46fea0-3b49-4c74-8b19-28b7cc7deb7d")
 		(property "Reference" "#PWR0397"
-			(at 784.86 229.87 0)
+			(at 703.58 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109506,7 +109526,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 784.86 227.33 0)
+			(at 703.58 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -109516,7 +109536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 784.86 223.52 0)
+			(at 703.58 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109527,7 +109547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 784.86 223.52 0)
+			(at 703.58 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109538,7 +109558,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 784.86 223.52 0)
+			(at 703.58 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111009,7 +111029,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 673.1 209.55 0)
+		(at 675.64 232.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -111019,7 +111039,7 @@
 		(dnp no)
 		(uuid "9fb4d335-af2f-4940-b426-bfe21c91af79")
 		(property "Reference" "#PWR0393"
-			(at 673.1 215.9 0)
+			(at 675.64 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111030,7 +111050,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 673.1 213.36 0)
+			(at 675.64 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -111040,7 +111060,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 673.1 209.55 0)
+			(at 675.64 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111051,7 +111071,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 673.1 209.55 0)
+			(at 675.64 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111062,7 +111082,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 673.1 209.55 0)
+			(at 675.64 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116981,7 +117001,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT100K-HP")
-		(at 795.02 199.39 0)
+		(at 720.09 214.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -116991,7 +117011,7 @@
 		(dnp no)
 		(uuid "b0d2e4fd-333f-4c9d-8b71-f8270876eec7")
 		(property "Reference" "R162"
-			(at 795.02 199.39 0)
+			(at 720.09 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -117001,7 +117021,7 @@
 			)
 		)
 		(property "Value" "100kR"
-			(at 795.02 197.104 0)
+			(at 720.09 212.344 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -117011,7 +117031,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 795.02 208.788 0)
+			(at 720.09 224.028 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117022,7 +117042,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 795.02 211.074 0)
+			(at 720.09 226.314 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117033,7 +117053,7 @@
 			)
 		)
 		(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 795.02 206.502 0)
+			(at 720.09 221.742 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117044,7 +117064,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT100K-HP"
-			(at 795.02 204.216 0)
+			(at 720.09 219.456 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117243,7 +117263,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT100K-HP")
-		(at 723.9 199.39 0)
+		(at 720.09 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -117253,7 +117273,7 @@
 		(dnp no)
 		(uuid "b1582817-08c1-4386-b8bc-e14f2d7d5bd3")
 		(property "Reference" "R161"
-			(at 723.9 199.39 0)
+			(at 720.09 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -117263,7 +117283,7 @@
 			)
 		)
 		(property "Value" "100kR"
-			(at 723.9 197.104 0)
+			(at 720.09 174.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -117273,7 +117293,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 723.9 208.788 0)
+			(at 720.09 185.928 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117284,7 +117304,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 723.9 211.074 0)
+			(at 720.09 188.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117295,7 +117315,7 @@
 			)
 		)
 		(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 723.9 206.502 0)
+			(at 720.09 183.642 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117306,7 +117326,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT100K-HP"
-			(at 723.9 204.216 0)
+			(at 720.09 181.356 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118676,7 +118696,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Nexperia BAS416-QF")
-		(at 723.9 191.77 0)
+		(at 720.09 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -118686,7 +118706,7 @@
 		(dnp no)
 		(uuid "b853dee4-964e-4146-804a-e6d6c51b129d")
 		(property "Reference" "D8"
-			(at 723.9 189.23 0)
+			(at 720.09 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -118696,7 +118716,7 @@
 			)
 		)
 		(property "Value" "BAS416-QF"
-			(at 723.9 194.564 0)
+			(at 720.09 171.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -118706,7 +118726,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Nexperia BAS416-QF"
-			(at 723.9 203.454 0)
+			(at 720.09 180.594 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118717,7 +118737,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAS416-Q.pdf"
-			(at 723.9 199.39 0)
+			(at 720.09 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118728,7 +118748,7 @@
 			)
 		)
 		(property "Description" "Diode 75 V 200mA Surface Mount SOD-323"
-			(at 723.9 197.358 0)
+			(at 720.09 174.498 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118739,7 +118759,7 @@
 			)
 		)
 		(property "Part" "Nexperia BAS416-QF"
-			(at 723.9 201.422 0)
+			(at 720.09 178.562 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131651,7 +131671,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 735.33 191.77 0)
+		(at 731.52 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -131661,7 +131681,7 @@
 		(dnp no)
 		(uuid "d81c0e24-7f4d-4022-9408-bfba705aa4cf")
 		(property "Reference" "R159"
-			(at 735.33 191.77 0)
+			(at 731.52 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -131671,7 +131691,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 735.33 189.738 0)
+			(at 731.52 166.878 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -131681,7 +131701,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 735.33 201.168 0)
+			(at 731.52 178.308 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131692,7 +131712,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 735.33 203.454 0)
+			(at 731.52 180.594 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131703,7 +131723,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 735.33 198.882 0)
+			(at 731.52 176.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131714,7 +131734,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 735.33 196.596 0)
+			(at 731.52 173.736 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
