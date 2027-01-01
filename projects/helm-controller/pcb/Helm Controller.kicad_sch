@@ -5920,172 +5920,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:BD33C0AFP-CE2"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LVR"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "BD33C0AFP-CE2"
-				(at 0 -5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Rohm BD33C0"
-				(at 0 -16.256 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/bdxxc0axxxx-c-e.pdf"
-				(at 0 -13.716 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "Linear Voltage Regulator IC Positive Fixed 1 Output 3.3V 1A TO-252-3"
-				(at -0.254 -7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Rohm BD33C0AFP-CE2"
-				(at 0 -11.176 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "BD33C0AFP-CE2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO252-3_ROM TO252-3_ROM-M TO252-3_ROM-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BD33C0AFP-CE2_1_1"
-				(rectangle
-					(start -5.08 3.81)
-					(end 5.08 -3.81)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at -7.62 1.27 0)
-					(length 2.54)
-					(name "Vcc"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 -1.27 0)
-					(length 2.54)
-					(name "Gnd"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 1.27 180)
-					(length 2.54)
-					(name "Vout"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Bel Fuse 0679L0750-05"
 			(pin_numbers
 				(hide yes)
@@ -6304,347 +6138,6 @@
 					(at 3.81 0 180)
 					(length 1.27)
 					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:Bourns SMBJ20A-Q"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TVS"
-				(at 0 2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SMBJ20A-Q"
-				(at 0.508 -2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Bourns SMBJ20"
-				(at 0 -11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SMBJ-Q.pdf"
-				(at 0 -7.366 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "32.4V Clamp 18.6A Ipp Tvs Diode Surface Mount DO-214AA (SMB)"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Bourns SMBJ20A-Q"
-				(at 0 -9.652 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Bourns SMBJ20A-Q_0_1"
-				(polyline
-					(pts
-						(xy -1.2711 0.842) (xy -1.6958 1.1937)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0.8422) (xy -1.2721 -0.8357)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8435 -1.1979) (xy -1.2682 -0.8462)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Bourns SMBJ20A-Q_1_1"
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:Bourns SRP2512PA-2R2M"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "2.2uH"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Bourns SRP2512PA"
-				(at 0 -4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8948/SRP2512PA.pdf"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "2.2 µH Shielded Molded Inductor 2.5 A 89mOhm Max 1008 (2520 Metric)"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Bourns SRP2512PA-2R2M"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Bourns SRP2512PA-2R2M_0_1"
-				(arc
-					(start -2.54 0)
-					(mid -1.905 0.6323)
-					(end -1.27 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.27 0)
-					(mid -0.635 0.6323)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.635 0.6323)
-					(end 1.27 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.27 0)
-					(mid 1.905 0.6323)
-					(end 2.54 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Bourns SRP2512PA-2R2M_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10860,172 +10353,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Knowles Syfer 2211JA250102JKTSYX"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "1000pF"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "mr-stuff:Knowles Syfer 2211JA25"
-				(at 0 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/3001/2211JA250102JKTSYX.pdf"
-				(at 0 -18.796 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1000 pF ±5% 250VAC Ceramic Capacitor C0G, NP0 (1B) 2211 (5728 Metric)"
-				(at 0 -14.224 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Knowles Syfer 2211JA250102JKTSYX"
-				(at 0 -11.938 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Knowles Syfer 2211JA250102JKTSYX_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Knowles Syfer 2211JA250102JKTSYX_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Kyocera 08051C103J4Z2A"
 			(pin_numbers
 				(hide yes)
@@ -13251,221 +12578,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:Meanwell SPBW06F-05"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IDCB"
-				(at 0 12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Value" "SPBW06F-05"
-				(at 0 -10.922 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify top)
-				)
-			)
-			(property "Footprint" "mr-stuff:Meanwell SPBW06F05"
-				(at 21.59 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.meanwell-web.com/content/files/pdfs/productPdfs/MW/SPBW06/SPBW06,DPBW06-spec.pdf"
-				(at 21.59 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Isolated Module DC DC Converter 1 Output 5V 1.2A 9V - 36V Input , 8-SIP , -40C ~ 85C"
-				(at 0 -14.478 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Meanwell SPBW06F-05"
-				(at 0 -16.764 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Meanwell SPBW06F-05_1_1"
-				(rectangle
-					(start -3.81 10.16)
-					(end 3.81 -10.16)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at -6.35 7.62 0)
-					(length 2.54)
-					(name "-VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -6.35 5.08 0)
-					(length 2.54)
-					(name "+VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -6.35 2.54 0)
-					(length 2.54)
-					(name "R.C."
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -6.35 0 0)
-					(length 2.54)
-					(name "N.C._1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at -6.35 -2.54 0)
-					(length 2.54)
-					(name "+VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at -6.35 -5.08 0)
-					(length 2.54)
-					(name "-VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -6.35 -7.62 0)
-					(length 2.54)
-					(name "N.C._2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -16579,172 +15691,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Murata GCJ32ER71C226KE01L"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "22uF"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "mr-stuff:Murata GCJ32ER71C"
-				(at 0 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ32ER71C226KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
-				(at 0 -18.796 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "22 µF ±10% 16V Ceramic Capacitor X7R 1210 (3225 Metric)"
-				(at 0 -14.224 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Murata GCJ32ER71C226KE01L"
-				(at 0 -11.938 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Murata GCJ32ER71C226KE01L_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Murata GCJ32ER71C226KE01L_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:NMB 06015VE-12P-CT-00"
 			(pin_names
 				(offset 0)
@@ -18348,183 +17294,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Onsemi NRVBA340NT3G"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "NRVBA340NT3G"
-				(at 0 -2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Onsemi NRVBA340NT3G"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mbra340t3-d.pdf"
-				(at 0 -7.112 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode 40 V 3A Surface Mount SMA"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Onsemi NRVBA340NT3G"
-				(at 0 -9.398 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Onsemi NRVBA340NT3G_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Onsemi NRVBA340NT3G_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Onsemi SZMMBZ27VCLT1G"
 			(pin_names
 				(offset 1.016)
@@ -19350,350 +18119,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:Pulse PA4340.103NLT"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "10uH"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Pulse PA4340.103NLT"
-				(at 0 -4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://yageogroup.com/download/datasheet/PA4340.103NLT"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "10 µH Shielded Molded Inductor 2.75 A 128mOhm Max Nonstandard"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Pulse PA4340.103NLT"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Pulse PA4340.103NLT_0_1"
-				(arc
-					(start -2.54 0)
-					(mid -1.905 0.6323)
-					(end -1.27 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.27 0)
-					(mid -0.635 0.6323)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.635 0.6323)
-					(end 1.27 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.27 0)
-					(mid 1.905 0.6323)
-					(end 2.54 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Pulse PA4340.103NLT_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:Rohm BD450S5FP-CE2"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LVR"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "BD450S5FP-CE2"
-				(at 0 -5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Rohm BD4xxS5 TO252-3"
-				(at 0 -14.478 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/bd4xxs5efj-e.pdf"
-				(at 0 -12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "Linear Voltage Regulator IC Positive Fixed 1 Output 500mA TO-252-3"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Rohm BD450S5FP-CE2"
-				(at 0 -8.128 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "BD450S5FP-CE2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO252-3_ROM TO252-3_ROM-M TO252-3_ROM-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Rohm BD450S5FP-CE2_1_1"
-				(rectangle
-					(start -5.08 3.81)
-					(end 5.08 -3.81)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at -7.62 1.27 0)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 1.27 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 -1.27 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -27373,208 +25798,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:TI TLV61047QDDCRQ1"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "BC"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "TLV61047QDDCRQ1"
-				(at 0 -6.604 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:TI TLV61047-Q1"
-				(at 0 -14.478 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv61047-q1"
-				(at 0 -16.764 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "Boost Switching Regulator IC Positive Adjustable 4.5V 1 Output 2.2A (Switch) SOT-23-5 Thin, TSOT-23-5"
-				(at 0 -9.398 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "TI TLV61047QDDCRQ1"
-				(at 0 -12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TLV61047QDDCRQ1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DDC0005A-IPC_A DDC0005A-IPC_B DDC0005A-IPC_C DDC0005A-MFG"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TI TLV61047QDDCRQ1_1_1"
-				(rectangle
-					(start -3.81 4.826)
-					(end 3.81 -4.826)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin open_collector line
-					(at -6.35 2.54 0)
-					(length 2.54)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -6.35 0 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -6.35 -2.54 0)
-					(length 2.54)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 6.35 -2.54 180)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 6.35 2.54 180)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:TI TPD2E2U06QDBZRQ1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -31218,30 +29441,6 @@
 		(uuid "43d658ad-8738-4d04-82a9-baeb325b0756")
 	)
 	(rectangle
-		(start 529.59 -40.64)
-		(end 608.33 -5.08)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "48eb3d2a-0bf1-4d8e-b7b2-f44ded25fbaa")
-	)
-	(rectangle
-		(start 577.85 106.68)
-		(end 618.49 132.715)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "5bfa3f25-4b75-4870-879f-ac0c180fd141")
-	)
-	(rectangle
 		(start 735.33 12.7)
 		(end 845.82 52.705)
 		(stroke
@@ -31300,18 +29499,6 @@
 			(type none)
 		)
 		(uuid "6d0e4d80-a2f2-4dd2-b7f9-d40347892044")
-	)
-	(rectangle
-		(start 577.85 139.7)
-		(end 654.05 177.8)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "6ee3f15e-3d66-40e6-bf6a-af1d7e101486")
 	)
 	(rectangle
 		(start 473.71 116.078)
@@ -31626,18 +29813,6 @@
 		(uuid "f849cc2b-2acb-429d-831c-f9cda361c944")
 	)
 	(rectangle
-		(start 623.57 -54.61)
-		(end 674.37 -8.89)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f9d6e2ba-37a1-463b-863e-e97b6737faf0")
-	)
-	(rectangle
 		(start 473.71 12.7)
 		(end 574.04 111.76)
 		(stroke
@@ -31671,17 +29846,6 @@
 			(justify left bottom)
 		)
 		(uuid "060af4e9-9cba-442a-8dc0-4c1afa8c8260")
-	)
-	(text "Isolated 5v to 3.3v"
-		(exclude_from_sim no)
-		(at 577.85 106.426 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1a2349de-2ea5-49d2-b0f7-24ee1866dd2c")
 	)
 	(text "Keep M5KW_ALARM_ISOLATED's \nDMN6075S close to nettie."
 		(exclude_from_sim no)
@@ -31750,17 +29914,6 @@
 		)
 		(uuid "1fb68567-bf87-46c8-aef7-b36ee9f78d67")
 	)
-	(text "This supply powers the\nCANBus isolator's N2K side"
-		(exclude_from_sim no)
-		(at 530.098 -37.084 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2406dd5a-5bde-453b-9942-87a733a7d26e")
-	)
 	(text "A0: 0x60"
 		(exclude_from_sim no)
 		(at 517.144 438.404 0)
@@ -31792,17 +29945,6 @@
 			(justify left bottom)
 		)
 		(uuid "2acdce2a-eb9b-4535-86e2-9bf9805aec56")
-	)
-	(text "12v to 5v - Non-isolated"
-		(exclude_from_sim no)
-		(at 529.844 -41.656 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "36b42954-8e6d-4d70-8c6a-f298fa635e67")
 	)
 	(text "Independent headers used to enable domain clearances and prevent creepage."
 		(exclude_from_sim no)
@@ -31964,17 +30106,6 @@
 			)
 		)
 		(uuid "5bc9e96b-4bf5-449f-912f-63d0ebe1aa2f")
-	)
-	(text "Place 1uF close tp the diode's cathode and connected to BC1.2 (GND)."
-		(exclude_from_sim no)
-		(at 578.612 175.768 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "5d610ecf-0dee-4b1a-8cf8-cd37f4cb1b33")
 	)
 	(text "5KW I^{2}C Isolation"
 		(exclude_from_sim no)
@@ -32158,17 +30289,6 @@
 			(justify left bottom)
 		)
 		(uuid "96154c68-f450-4bb9-8c1b-bd7bbacf6eea")
-	)
-	(text "5V to 12V Boost Converter"
-		(exclude_from_sim no)
-		(at 578.104 139.192 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "970c1a18-21ff-4757-b6f4-ef5672e20e1a")
 	)
 	(text "Helm Console Cooling - Fan 2"
 		(exclude_from_sim no)
@@ -32481,17 +30601,6 @@
 		)
 		(uuid "cb88f184-d8bb-49e0-8209-90d1cdfd373d")
 	)
-	(text "Pin 4 tied to GND for thermal dissipation. ~110mm^2 GND_SHIP copper on\nboth sides, joined with vias around the tab."
-		(exclude_from_sim no)
-		(at 530.606 -9.652 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "cbc4d665-4ed2-40fc-83b2-c8e25f461667")
-	)
 	(text "Program Header"
 		(exclude_from_sim no)
 		(at 632.46 89.662 0)
@@ -32634,17 +30743,6 @@
 			)
 		)
 		(uuid "ed656ff6-9560-414f-9baf-b7451cddfdaa")
-	)
-	(text "12v to 5v - Isolated"
-		(exclude_from_sim no)
-		(at 623.57 -55.118 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f2f5a603-cff1-49dd-8eba-a03eb621bc3f")
 	)
 	(text "Place as close to MCU pins as possible.\nAdd ground ring with vias as Faraday cage."
 		(exclude_from_sim no)
@@ -32935,12 +31033,6 @@
 		(uuid "17c41799-6a47-44c1-8dfe-cbdffe42f02a")
 	)
 	(junction
-		(at 590.55 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "18b25d95-5354-4ccf-b82e-83420e9441ec")
-	)
-	(junction
 		(at 1268.73 267.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33047,12 +31139,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22acd05b-9d43-49c4-9ef5-f68cb4205002")
-	)
-	(junction
-		(at 654.05 -31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23106c95-b88b-4dc7-ba93-e2a6c855d9c4")
 	)
 	(junction
 		(at 1301.75 336.55)
@@ -33211,12 +31297,6 @@
 		(uuid "36eef67a-4fab-4265-8163-29bf90baec64")
 	)
 	(junction
-		(at 582.93 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37001f36-d7cd-4c49-a9f1-9cda79b87e2c")
-	)
-	(junction
 		(at 669.29 368.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33257,12 +31337,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b4b58f5-b931-4c92-9ba6-34f0ab12507c")
-	)
-	(junction
-		(at 581.66 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c45f313-fba4-4752-a2c3-225e00cfd8f6")
 	)
 	(junction
 		(at 594.36 361.95)
@@ -33395,12 +31469,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d71a9cc-0684-410f-8b00-c45dfb5320c9")
-	)
-	(junction
-		(at 646.43 -45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d738c18-629b-48bb-b4ac-c6c94464f097")
 	)
 	(junction
 		(at 817.88 246.38)
@@ -33541,12 +31609,6 @@
 		(uuid "60db47c5-f817-45e7-bcf6-58e6f3f418a3")
 	)
 	(junction
-		(at 629.92 -21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6130a1d4-8ca0-49b9-a228-5365e107ba21")
-	)
-	(junction
 		(at 1268.73 299.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33589,12 +31651,6 @@
 		(uuid "63e3447b-d106-4c5a-a278-a17c460e355a")
 	)
 	(junction
-		(at 627.38 -45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "658a1511-ffa7-4492-9b95-ddc5b3135c78")
-	)
-	(junction
 		(at 640.08 412.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33631,12 +31687,6 @@
 		(uuid "6a6c952f-fbd2-4ccf-9cdf-4a5843c39b23")
 	)
 	(junction
-		(at 601.98 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a7b68f3-37bf-4291-a6cb-48e8f63dd8db")
-	)
-	(junction
 		(at 1267.46 411.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33653,12 +31703,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6be0475d-580d-4fac-9914-60b7125a6d64")
-	)
-	(junction
-		(at 637.54 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d24762d-bac1-4249-ae2e-29e2902c3136")
 	)
 	(junction
 		(at 660.4 110.49)
@@ -33775,12 +31819,6 @@
 		(uuid "7aad7bc5-ef33-41c4-bfe5-fababa3041ad")
 	)
 	(junction
-		(at 567.69 -27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b111644-6ad1-4e93-b5f8-dedcdca8d8d7")
-	)
-	(junction
 		(at 1301.75 389.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33821,12 +31859,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ed1e560-9ae6-49c8-9a10-399fac965579")
-	)
-	(junction
-		(at 619.76 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f76bb69-31e3-4e62-97ab-970f29ac3bdf")
 	)
 	(junction
 		(at 500.38 438.15)
@@ -33877,12 +31909,6 @@
 		(uuid "84f6838f-8efe-4e90-afb8-793c6464e541")
 	)
 	(junction
-		(at 646.43 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "858dc19a-0a56-43d2-a3fa-3d2c7c14660a")
-	)
-	(junction
 		(at 941.07 321.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33919,12 +31945,6 @@
 		(uuid "8bec8784-3372-42b9-a185-a25bf006886c")
 	)
 	(junction
-		(at 598.17 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c1e28ce-2788-4e9c-befa-a96c32ec990a")
-	)
-	(junction
 		(at 1268.73 276.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33953,12 +31973,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e701679-411e-4d03-a36b-5b7f5ea98043")
-	)
-	(junction
-		(at 612.14 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91881af4-f688-43a6-bf31-33b7282810ee")
 	)
 	(junction
 		(at 571.5 314.96)
@@ -34069,12 +32083,6 @@
 		(uuid "a1b021a4-1159-4f24-b7df-240065302d49")
 	)
 	(junction
-		(at 627.38 -33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a5bdf7d8-5f6a-49e2-9cdf-93f8f52fb021")
-	)
-	(junction
 		(at 694.69 368.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -34087,22 +32095,10 @@
 		(uuid "a77a6df5-e3ee-4595-8df0-6f9615fb8b54")
 	)
 	(junction
-		(at 598.17 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a83e5895-012d-44f1-8168-f9e9863169d0")
-	)
-	(junction
 		(at 662.94 320.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9e5c6fa-122a-455f-80eb-c8b04909580c")
-	)
-	(junction
-		(at 582.93 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aa538117-d968-4773-8215-85031a85da94")
 	)
 	(junction
 		(at 816.61 194.31)
@@ -34175,12 +32171,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b3d6793a-0736-4d10-b861-5af2d2c850b4")
-	)
-	(junction
-		(at 594.36 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b427a963-b093-428e-b26a-5319b0f2883d")
 	)
 	(junction
 		(at 1183.64 173.99)
@@ -34633,12 +32623,6 @@
 		(uuid "e31e408b-8ff0-4a54-850a-20788d05beb4")
 	)
 	(junction
-		(at 535.94 -17.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e3537687-58d5-4736-89be-26788ff0190a")
-	)
-	(junction
 		(at 694.69 350.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -34759,22 +32743,10 @@
 		(uuid "efeb09c7-25bd-4862-ba53-8ebb8026ff6f")
 	)
 	(junction
-		(at 640.08 -45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f003f62b-ee79-4818-9244-de13816b7147")
-	)
-	(junction
 		(at 966.47 238.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f07dc083-a324-4257-9675-e3199456204e")
-	)
-	(junction
-		(at 590.55 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f100398b-f4d4-4824-baab-97ac6cf3e63f")
 	)
 	(junction
 		(at 665.48 394.97)
@@ -34927,12 +32899,6 @@
 		(uuid "fd9553b4-2a14-42b9-bd91-5fbbc8fa472b")
 	)
 	(junction
-		(at 535.94 -27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe640655-00c8-4294-bce3-e2031436f612")
-	)
-	(junction
 		(at 1026.16 201.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -35079,10 +33045,6 @@
 	(no_connect
 		(at 548.64 350.52)
 		(uuid "84d5ab16-8f53-4646-97ac-ae8ce2f35832")
-	)
-	(no_connect
-		(at 660.4 -39.37)
-		(uuid "8625c61c-0af5-4a8c-84e3-223b53ec6a16")
 	)
 	(no_connect
 		(at 890.27 180.34)
@@ -35356,16 +33318,6 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 -19.05) (xy 535.94 -17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0185a1b1-2d3b-4aa4-a713-5da3fdbc5adb")
-	)
-	(wire
-		(pts
 			(xy 1046.48 443.23) (xy 1045.21 443.23)
 		)
 		(stroke
@@ -35436,16 +33388,6 @@
 	)
 	(wire
 		(pts
-			(xy 612.14 170.18) (xy 614.68 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "025d6524-fc4e-47c0-a467-5abfd5d35aaf")
-	)
-	(wire
-		(pts
 			(xy 859.79 177.8) (xy 887.73 177.8)
 		)
 		(stroke
@@ -35453,16 +33395,6 @@
 			(type default)
 		)
 		(uuid "025e131a-e909-473d-9bab-4f011f6e73d6")
-	)
-	(wire
-		(pts
-			(xy 612.14 124.46) (xy 612.14 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "026a6034-b9ab-42ca-b2c6-e78d37eec96d")
 	)
 	(wire
 		(pts
@@ -35926,16 +33858,6 @@
 	)
 	(wire
 		(pts
-			(xy 543.56 -25.4) (xy 543.56 -17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08b99b02-8f5a-4a6e-bccb-d3933eee891b")
-	)
-	(wire
-		(pts
 			(xy 919.48 53.34) (xy 915.67 53.34)
 		)
 		(stroke
@@ -36076,16 +33998,6 @@
 	)
 	(wire
 		(pts
-			(xy 637.54 -45.72) (xy 640.08 -45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09d4d3b2-6e66-4a25-8604-2f99e71b7ab1")
-	)
-	(wire
-		(pts
 			(xy 1267.46 458.47) (xy 1267.46 459.74)
 		)
 		(stroke
@@ -36113,16 +34025,6 @@
 			(type default)
 		)
 		(uuid "0a2009fa-7c1b-41d1-9edf-2c8e10d8a297")
-	)
-	(wire
-		(pts
-			(xy 642.62 -31.75) (xy 654.05 -31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a28783e-c7b6-4228-9caa-2eea50e62fd3")
 	)
 	(wire
 		(pts
@@ -36196,16 +34098,6 @@
 	)
 	(wire
 		(pts
-			(xy 582.93 157.48) (xy 582.93 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b472b50-f294-4bbc-9d2e-774f4770c718")
-	)
-	(wire
-		(pts
 			(xy 774.7 335.28) (xy 777.24 335.28)
 		)
 		(stroke
@@ -36223,16 +34115,6 @@
 			(type default)
 		)
 		(uuid "0b7ceebf-e340-4b77-8c25-792495e900c5")
-	)
-	(wire
-		(pts
-			(xy 598.17 147.32) (xy 598.17 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bab1be3-371f-4967-8caf-01ae171452b8")
 	)
 	(wire
 		(pts
@@ -36816,16 +34698,6 @@
 	)
 	(wire
 		(pts
-			(xy 601.98 -24.13) (xy 601.98 -25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "142c88f9-6056-4cea-aafc-7ff927020a86")
-	)
-	(wire
-		(pts
 			(xy 952.5 161.29) (xy 952.5 160.02)
 		)
 		(stroke
@@ -36876,16 +34748,6 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 -29.21) (xy 535.94 -27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1531b4d9-b9bf-48c2-a048-d88f7367d5d2")
-	)
-	(wire
-		(pts
 			(xy 1137.92 374.65) (xy 1136.65 374.65)
 		)
 		(stroke
@@ -36903,16 +34765,6 @@
 			(type default)
 		)
 		(uuid "156bedb3-eb78-4731-b016-72e3c4264ead")
-	)
-	(wire
-		(pts
-			(xy 594.36 147.32) (xy 598.17 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "158eb42c-bf48-4038-b84f-7d723dee765b")
 	)
 	(wire
 		(pts
@@ -36953,16 +34805,6 @@
 			(type default)
 		)
 		(uuid "15ed2f24-02d4-4d3b-ae39-c1280dccb2ae")
-	)
-	(wire
-		(pts
-			(xy 660.4 -52.07) (xy 654.05 -52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15f3a3ee-9475-424c-8e91-ef6945ce4e20")
 	)
 	(wire
 		(pts
@@ -37066,16 +34908,6 @@
 	)
 	(wire
 		(pts
-			(xy 654.05 -31.75) (xy 660.4 -31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16f0d8fc-9063-40bb-97ee-6a7de0221613")
-	)
-	(wire
-		(pts
 			(xy 551.18 193.04) (xy 553.72 193.04)
 		)
 		(stroke
@@ -37163,16 +34995,6 @@
 			(type default)
 		)
 		(uuid "1812516e-3b05-47bf-b24e-323876eac50b")
-	)
-	(wire
-		(pts
-			(xy 635 162.56) (xy 641.35 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "184a6ee9-e9f3-4c44-9df9-f38ee6f53bda")
 	)
 	(wire
 		(pts
@@ -37626,16 +35448,6 @@
 	)
 	(wire
 		(pts
-			(xy 614.68 147.32) (xy 619.76 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dd3fc0d-485d-443f-8977-15b7b284e86f")
-	)
-	(wire
-		(pts
 			(xy 647.7 426.72) (xy 650.24 426.72)
 		)
 		(stroke
@@ -37663,16 +35475,6 @@
 			(type default)
 		)
 		(uuid "1df93c9a-3767-4c35-bf01-d63b187e17bd")
-	)
-	(wire
-		(pts
-			(xy 535.94 -17.78) (xy 543.56 -17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dfe52af-5f7a-43ac-aa89-2256161a4fac")
 	)
 	(wire
 		(pts
@@ -37833,16 +35635,6 @@
 			(type default)
 		)
 		(uuid "20062149-7254-4006-bd86-d709cff16686")
-	)
-	(wire
-		(pts
-			(xy 598.17 160.02) (xy 622.3 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "202da9be-1954-42d4-b7ae-828d8d12214e")
 	)
 	(wire
 		(pts
@@ -38566,16 +36358,6 @@
 	)
 	(wire
 		(pts
-			(xy 601.98 170.18) (xy 604.52 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29589e33-6592-43c0-a9b9-11b8a6314898")
-	)
-	(wire
-		(pts
 			(xy 822.96 20.32) (xy 826.77 20.32)
 		)
 		(stroke
@@ -38713,16 +36495,6 @@
 			(type default)
 		)
 		(uuid "2a68b1e9-7894-40e2-89e3-884b0ab50a70")
-	)
-	(wire
-		(pts
-			(xy 627.38 -33.02) (xy 627.38 -21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a6f2fce-b37b-4cf5-9a2e-b01fb3c756d6")
 	)
 	(wire
 		(pts
@@ -39006,16 +36778,6 @@
 	)
 	(wire
 		(pts
-			(xy 629.92 -21.59) (xy 629.92 -20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2dae7f6f-f08a-480a-9690-7877eb9ca90b")
-	)
-	(wire
-		(pts
 			(xy 783.59 436.88) (xy 783.59 429.26)
 		)
 		(stroke
@@ -39063,16 +36825,6 @@
 			(type default)
 		)
 		(uuid "2ed2b949-9f77-4437-9afc-615e2c24c068")
-	)
-	(wire
-		(pts
-			(xy 582.93 147.32) (xy 582.93 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2eefe89b-0784-4e20-84e7-a7d707f4afee")
 	)
 	(wire
 		(pts
@@ -39223,16 +36975,6 @@
 			(type default)
 		)
 		(uuid "31757810-9c60-4bf4-83ab-203265d82cf7")
-	)
-	(wire
-		(pts
-			(xy 590.55 147.32) (xy 594.36 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "317e0124-3c5e-4942-ba50-248678d17ef3")
 	)
 	(wire
 		(pts
@@ -39406,16 +37148,6 @@
 	)
 	(wire
 		(pts
-			(xy 585.47 -27.94) (xy 594.36 -27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33cd27b1-6311-45c6-b1f1-6bb78c9b00d6")
-	)
-	(wire
-		(pts
 			(xy 481.33 39.37) (xy 483.87 39.37)
 		)
 		(stroke
@@ -39496,16 +37228,6 @@
 	)
 	(wire
 		(pts
-			(xy 629.92 -21.59) (xy 642.62 -21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34e8dea0-3160-4208-b7dc-34a27a0311d0")
-	)
-	(wire
-		(pts
 			(xy 688.34 24.13) (xy 690.88 24.13)
 		)
 		(stroke
@@ -39513,16 +37235,6 @@
 			(type default)
 		)
 		(uuid "3529c025-a041-44ac-ae72-dab529233b1c")
-	)
-	(wire
-		(pts
-			(xy 622.3 162.56) (xy 601.98 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3564f83e-a927-4783-93ca-e888671dbf10")
 	)
 	(wire
 		(pts
@@ -39613,16 +37325,6 @@
 			(type default)
 		)
 		(uuid "3690826d-09af-450b-8c6b-2c83105a8648")
-	)
-	(wire
-		(pts
-			(xy 619.76 147.32) (xy 619.76 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36a6dfd0-3676-4aff-8dcc-5f4a3785fee3")
 	)
 	(wire
 		(pts
@@ -39816,16 +37518,6 @@
 	)
 	(wire
 		(pts
-			(xy 627.38 -45.72) (xy 629.92 -45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a503661-d0c9-4985-9ebb-e842c72094e8")
-	)
-	(wire
-		(pts
 			(xy 497.84 252.73) (xy 500.38 252.73)
 		)
 		(stroke
@@ -39953,16 +37645,6 @@
 			(type default)
 		)
 		(uuid "3b569088-fa59-4a91-99f2-dcfc6b7cee0c")
-	)
-	(wire
-		(pts
-			(xy 660.4 -44.45) (xy 660.4 -52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b599c44-f145-434d-9a14-f09a0e205309")
 	)
 	(wire
 		(pts
@@ -40216,16 +37898,6 @@
 	)
 	(wire
 		(pts
-			(xy 582.93 147.32) (xy 590.55 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d83d4c1-ec6d-4ac9-98d6-ddd7797e85a2")
-	)
-	(wire
-		(pts
 			(xy 1094.74 378.46) (xy 1094.74 377.19)
 		)
 		(stroke
@@ -40316,16 +37988,6 @@
 	)
 	(wire
 		(pts
-			(xy 640.08 -45.72) (xy 640.08 -43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f3fb806-a01e-4f96-a3e9-7b870773958c")
-	)
-	(wire
-		(pts
 			(xy 933.45 422.91) (xy 941.07 422.91)
 		)
 		(stroke
@@ -40393,16 +38055,6 @@
 			(type default)
 		)
 		(uuid "3fda0e07-cce7-4509-a18f-d2315d7450c0")
-	)
-	(wire
-		(pts
-			(xy 567.69 -20.32) (xy 567.69 -16.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "400df35d-af95-42ce-b054-9976ab825bcb")
 	)
 	(wire
 		(pts
@@ -40886,16 +38538,6 @@
 	)
 	(wire
 		(pts
-			(xy 632.46 148.59) (xy 637.54 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46215aa3-a748-4f5f-a96d-3aabf441e21c")
-	)
-	(wire
-		(pts
 			(xy 643.89 447.04) (xy 650.24 447.04)
 		)
 		(stroke
@@ -41143,16 +38785,6 @@
 			(type default)
 		)
 		(uuid "48a00956-7ec5-4009-bb74-57e151cb6a52")
-	)
-	(wire
-		(pts
-			(xy 607.06 115.57) (xy 612.14 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48a46ce2-a1d5-4e19-985d-ab2d9c58706d")
 	)
 	(wire
 		(pts
@@ -42056,16 +39688,6 @@
 	)
 	(wire
 		(pts
-			(xy 601.98 -25.4) (xy 585.47 -25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52ddc868-1adc-4abb-a2d6-8e15fb18c9e9")
-	)
-	(wire
-		(pts
 			(xy 849.63 177.8) (xy 852.17 177.8)
 		)
 		(stroke
@@ -42156,16 +39778,6 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 -17.78) (xy 535.94 -16.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54e448a8-8f80-455e-9c66-bf4e1278b009")
-	)
-	(wire
-		(pts
 			(xy 636.27 436.88) (xy 643.89 436.88)
 		)
 		(stroke
@@ -42213,16 +39825,6 @@
 			(type default)
 		)
 		(uuid "55a75deb-f406-49c1-b532-fa527ab3cf2c")
-	)
-	(wire
-		(pts
-			(xy 619.76 157.48) (xy 622.3 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55e9833e-0694-41be-a432-a85f62f34607")
 	)
 	(wire
 		(pts
@@ -42283,16 +39885,6 @@
 			(type default)
 		)
 		(uuid "5737a77c-1f54-4b57-8913-19f682489e56")
-	)
-	(wire
-		(pts
-			(xy 598.17 147.32) (xy 607.06 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "574f0d2d-8eed-40fe-9936-d7b0aa211f68")
 	)
 	(wire
 		(pts
@@ -42906,16 +40498,6 @@
 	)
 	(wire
 		(pts
-			(xy 582.93 156.21) (xy 582.93 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fe57acb-2ada-4b42-9717-264f0fa59880")
-	)
-	(wire
-		(pts
 			(xy 1264.92 426.72) (xy 1267.46 426.72)
 		)
 		(stroke
@@ -43013,16 +40595,6 @@
 			(type default)
 		)
 		(uuid "61926d9c-c875-4769-9730-fb98a591dbb8")
-	)
-	(wire
-		(pts
-			(xy 586.74 170.18) (xy 591.82 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "619fe39b-7349-403a-848b-7fde19e3877c")
 	)
 	(wire
 		(pts
@@ -43173,16 +40745,6 @@
 			(type default)
 		)
 		(uuid "62b059d1-9a91-4a24-88b9-31d6138348c1")
-	)
-	(wire
-		(pts
-			(xy 647.7 -15.24) (xy 650.24 -15.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62b4d1b1-f37d-4fdb-b997-4078be5ef075")
 	)
 	(wire
 		(pts
@@ -44316,16 +41878,6 @@
 	)
 	(wire
 		(pts
-			(xy 599.44 170.18) (xy 601.98 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f30d3b8-53f3-44e3-a420-c944b30da081")
-	)
-	(wire
-		(pts
 			(xy 1177.29 293.37) (xy 1181.1 293.37)
 		)
 		(stroke
@@ -44716,16 +42268,6 @@
 	)
 	(wire
 		(pts
-			(xy 640.08 -33.02) (xy 627.38 -33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73fd56d2-385d-4bc1-aa65-25f3675b09bc")
-	)
-	(wire
-		(pts
 			(xy 1174.75 260.35) (xy 1174.75 261.62)
 		)
 		(stroke
@@ -44766,16 +42308,6 @@
 	)
 	(wire
 		(pts
-			(xy 657.86 -15.24) (xy 666.75 -15.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74ad5400-23c0-48f6-a9c4-ddb5954f1395")
-	)
-	(wire
-		(pts
 			(xy 534.67 485.14) (xy 537.21 485.14)
 		)
 		(stroke
@@ -44806,16 +42338,6 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 -26.67) (xy 535.94 -27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "753bfd65-eed1-4bbb-bc53-b7d997d713b7")
-	)
-	(wire
-		(pts
 			(xy 942.34 227.33) (xy 947.42 227.33)
 		)
 		(stroke
@@ -44823,16 +42345,6 @@
 			(type default)
 		)
 		(uuid "754e1b36-0329-49ce-ab1f-b37f304504fa")
-	)
-	(wire
-		(pts
-			(xy 637.54 148.59) (xy 637.54 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "755c0264-7e4e-40ad-a8a5-125001afed02")
 	)
 	(wire
 		(pts
@@ -44853,16 +42365,6 @@
 			(type default)
 		)
 		(uuid "757d5e69-1dd5-4015-a271-b54eb3499ec2")
-	)
-	(wire
-		(pts
-			(xy 594.36 146.05) (xy 594.36 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75ae6455-882e-4d8f-a8a6-f82659ebbcf0")
 	)
 	(wire
 		(pts
@@ -45286,16 +42788,6 @@
 	)
 	(wire
 		(pts
-			(xy 562.61 -27.94) (xy 567.69 -27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a447b73-2383-4e45-80e0-4b3d21176e96")
-	)
-	(wire
-		(pts
 			(xy 1108.71 312.42) (xy 1107.44 312.42)
 		)
 		(stroke
@@ -45333,16 +42825,6 @@
 			(type default)
 		)
 		(uuid "7bb089b9-179e-40c3-adec-ba1c5792ff99")
-	)
-	(wire
-		(pts
-			(xy 640.08 -35.56) (xy 640.08 -33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bc6e8c2-2124-486e-af57-2518d35893dd")
 	)
 	(wire
 		(pts
@@ -45986,16 +43468,6 @@
 	)
 	(wire
 		(pts
-			(xy 590.55 147.32) (xy 590.55 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8390719b-a5fe-4a52-9b9a-b8685adc82ca")
-	)
-	(wire
-		(pts
 			(xy 604.52 455.93) (xy 604.52 461.01)
 		)
 		(stroke
@@ -46013,16 +43485,6 @@
 			(type default)
 		)
 		(uuid "83e9d95a-4f22-492d-83a2-8036bc4eebce")
-	)
-	(wire
-		(pts
-			(xy 612.14 115.57) (xy 612.14 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83ffa65f-970f-48e2-a47f-7e8bbdc74155")
 	)
 	(wire
 		(pts
@@ -46053,16 +43515,6 @@
 			(type default)
 		)
 		(uuid "848029b7-969d-444f-bc09-f4557e46850e")
-	)
-	(wire
-		(pts
-			(xy 627.38 -45.72) (xy 627.38 -46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84819b12-4df1-4405-abc7-66fd4a9b0fdf")
 	)
 	(wire
 		(pts
@@ -46346,16 +43798,6 @@
 	)
 	(wire
 		(pts
-			(xy 590.55 160.02) (xy 598.17 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8816721d-a2b1-4c3e-b159-731884275887")
-	)
-	(wire
-		(pts
 			(xy 798.83 78.74) (xy 803.91 78.74)
 		)
 		(stroke
@@ -46376,16 +43818,6 @@
 	)
 	(wire
 		(pts
-			(xy 627.38 -21.59) (xy 629.92 -21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "886f11c8-cf30-4789-ae79-5ca16e5192e4")
-	)
-	(wire
-		(pts
 			(xy 1267.46 396.24) (xy 1276.35 396.24)
 		)
 		(stroke
@@ -46393,16 +43825,6 @@
 			(type default)
 		)
 		(uuid "887085ca-f95d-4550-a409-accba410efcc")
-	)
-	(wire
-		(pts
-			(xy 588.01 -19.05) (xy 594.36 -19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88a55f28-234c-4138-866c-b0917d54fd7d")
 	)
 	(wire
 		(pts
@@ -46433,16 +43855,6 @@
 			(type default)
 		)
 		(uuid "88eedd5e-746d-49e4-a77d-8140bd7f7810")
-	)
-	(wire
-		(pts
-			(xy 588.01 -22.86) (xy 588.01 -19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8901becf-21ab-40c8-8250-315a86354766")
 	)
 	(wire
 		(pts
@@ -46916,16 +44328,6 @@
 	)
 	(wire
 		(pts
-			(xy 627.38 -35.56) (xy 627.38 -33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e85877b-878a-4612-8d96-4988e8e2a162")
-	)
-	(wire
-		(pts
 			(xy 1300.48 519.43) (xy 1301.75 519.43)
 		)
 		(stroke
@@ -47156,16 +44558,6 @@
 	)
 	(wire
 		(pts
-			(xy 590.55 157.48) (xy 590.55 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9141c5ce-4bf1-4390-ad21-51e706333cd8")
-	)
-	(wire
-		(pts
 			(xy 918.21 443.23) (xy 915.67 443.23)
 		)
 		(stroke
@@ -47256,16 +44648,6 @@
 	)
 	(wire
 		(pts
-			(xy 589.28 118.11) (xy 589.28 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9278228c-9429-45b8-af50-075857f9fcb3")
-	)
-	(wire
-		(pts
 			(xy 942.34 227.33) (xy 942.34 232.41)
 		)
 		(stroke
@@ -47323,16 +44705,6 @@
 			(type default)
 		)
 		(uuid "93a4e12e-f828-401f-a6bc-6c51b51ce763")
-	)
-	(wire
-		(pts
-			(xy 646.43 147.32) (xy 646.43 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9405cc8f-852f-4eda-a162-31d6ba4d63a3")
 	)
 	(wire
 		(pts
@@ -47846,16 +45218,6 @@
 	)
 	(wire
 		(pts
-			(xy 590.55 156.21) (xy 590.55 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b59006a-bb1d-47af-89ce-2bd8fed9287e")
-	)
-	(wire
-		(pts
 			(xy 476.25 170.18) (xy 476.25 137.16)
 		)
 		(stroke
@@ -48186,16 +45548,6 @@
 	)
 	(wire
 		(pts
-			(xy 581.66 124.46) (xy 581.66 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f65ccde-7805-4e83-bd1c-d5341ae1d082")
-	)
-	(wire
-		(pts
 			(xy 521.97 101.6) (xy 524.51 101.6)
 		)
 		(stroke
@@ -48383,16 +45735,6 @@
 			(type default)
 		)
 		(uuid "a0c2fd66-76c8-46ad-885d-6b5c56ddd4f2")
-	)
-	(wire
-		(pts
-			(xy 635 157.48) (xy 637.54 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a15b7ca0-ce45-4f04-b03e-d40e6af06074")
 	)
 	(wire
 		(pts
@@ -49346,16 +46688,6 @@
 	)
 	(wire
 		(pts
-			(xy 654.05 -31.75) (xy 654.05 -29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae80318b-cddc-4253-a850-ca2cdffceb7c")
-	)
-	(wire
-		(pts
 			(xy 845.82 443.23) (xy 844.55 443.23)
 		)
 		(stroke
@@ -49966,16 +47298,6 @@
 	)
 	(wire
 		(pts
-			(xy 654.05 -52.07) (xy 654.05 -50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b65b9341-5dae-449a-873c-f27c598d0ab6")
-	)
-	(wire
-		(pts
 			(xy 1291.59 259.08) (xy 1301.75 259.08)
 		)
 		(stroke
@@ -50546,16 +47868,6 @@
 	)
 	(wire
 		(pts
-			(xy 581.66 115.57) (xy 591.82 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd8ad5d8-d347-4dc1-8afa-ab53cb615dae")
-	)
-	(wire
-		(pts
 			(xy 1173.48 78.74) (xy 1176.02 78.74)
 		)
 		(stroke
@@ -50756,16 +48068,6 @@
 	)
 	(wire
 		(pts
-			(xy 654.05 -35.56) (xy 654.05 -34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c028bbd9-e0b4-4fb6-aa9d-51d9fd0c3c77")
-	)
-	(wire
-		(pts
 			(xy 814.07 138.43) (xy 784.86 138.43)
 		)
 		(stroke
@@ -50886,16 +48188,6 @@
 	)
 	(wire
 		(pts
-			(xy 585.47 -22.86) (xy 588.01 -22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1fab3e1-b240-40dc-ae33-e095f9756f51")
-	)
-	(wire
-		(pts
 			(xy 476.25 414.02) (xy 496.57 414.02)
 		)
 		(stroke
@@ -50903,16 +48195,6 @@
 			(type default)
 		)
 		(uuid "c22138b6-03f2-4433-8e6c-2b35e692ad43")
-	)
-	(wire
-		(pts
-			(xy 582.93 146.05) (xy 582.93 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c228be6b-b9b7-4126-82fc-16e6c49d9fc7")
 	)
 	(wire
 		(pts
@@ -51206,16 +48488,6 @@
 	)
 	(wire
 		(pts
-			(xy 535.94 -27.94) (xy 547.37 -27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5ca46c6-1178-4a16-ad60-a4950ca3c878")
-	)
-	(wire
-		(pts
 			(xy 1300.48 293.37) (xy 1301.75 293.37)
 		)
 		(stroke
@@ -51296,16 +48568,6 @@
 	)
 	(wire
 		(pts
-			(xy 646.43 -46.99) (xy 646.43 -45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6e9de69-369f-4d98-a130-39ff6d174c77")
-	)
-	(wire
-		(pts
 			(xy 1290.32 402.59) (xy 1301.75 402.59)
 		)
 		(stroke
@@ -51336,16 +48598,6 @@
 	)
 	(wire
 		(pts
-			(xy 646.43 146.05) (xy 646.43 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c728050e-652c-40d2-b1b3-f3777eac35a8")
-	)
-	(wire
-		(pts
 			(xy 684.53 312.42) (xy 688.34 312.42)
 		)
 		(stroke
@@ -51363,16 +48615,6 @@
 			(type default)
 		)
 		(uuid "c75ede19-84fa-4e62-888d-9fd4ffac644d")
-	)
-	(wire
-		(pts
-			(xy 637.54 147.32) (xy 646.43 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c780b150-c6ba-4b4e-b607-7f21037fd4ec")
 	)
 	(wire
 		(pts
@@ -51406,16 +48648,6 @@
 	)
 	(wire
 		(pts
-			(xy 619.76 148.59) (xy 624.84 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c83e36ba-f352-42a5-a7db-130224b69956")
-	)
-	(wire
-		(pts
 			(xy 1207.77 300.99) (xy 1207.77 302.26)
 		)
 		(stroke
@@ -51423,16 +48655,6 @@
 			(type default)
 		)
 		(uuid "c85e604d-2675-4402-a5f9-98dc63dad35e")
-	)
-	(wire
-		(pts
-			(xy 591.82 118.11) (xy 589.28 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c85f6822-6a62-48f5-a102-6d0a44a5b913")
 	)
 	(wire
 		(pts
@@ -51736,16 +48958,6 @@
 	)
 	(wire
 		(pts
-			(xy 567.69 -29.21) (xy 567.69 -27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc26018a-600a-4366-ad8a-31afd1b19de2")
-	)
-	(wire
-		(pts
 			(xy 607.06 215.9) (xy 608.33 215.9)
 		)
 		(stroke
@@ -51973,16 +49185,6 @@
 			(type default)
 		)
 		(uuid "cea047be-4817-414d-83b5-c14b204adec0")
-	)
-	(wire
-		(pts
-			(xy 582.93 157.48) (xy 590.55 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef0a739-3b61-429a-8f22-8d0c649976ad")
 	)
 	(wire
 		(pts
@@ -52356,16 +49558,6 @@
 	)
 	(wire
 		(pts
-			(xy 612.14 114.3) (xy 612.14 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d43befc6-8eff-455f-99eb-4c53513e2f6f")
-	)
-	(wire
-		(pts
 			(xy 1283.97 297.18) (xy 1276.35 297.18)
 		)
 		(stroke
@@ -52423,16 +49615,6 @@
 			(type default)
 		)
 		(uuid "d4bc8bea-e094-4ada-9b91-93834918953f")
-	)
-	(wire
-		(pts
-			(xy 581.66 114.3) (xy 581.66 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4f2f24c-c749-4a12-b184-880f344f2720")
 	)
 	(wire
 		(pts
@@ -52656,16 +49838,6 @@
 	)
 	(wire
 		(pts
-			(xy 646.43 156.21) (xy 646.43 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9167367-347b-4391-a46f-c67d236e2d7b")
-	)
-	(wire
-		(pts
 			(xy 1113.79 276.86) (xy 1116.33 276.86)
 		)
 		(stroke
@@ -52853,16 +50025,6 @@
 			(type default)
 		)
 		(uuid "db1606c1-dc3e-40fd-b6fc-0e7290c66ca4")
-	)
-	(wire
-		(pts
-			(xy 642.62 -21.59) (xy 642.62 -24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db1f83fe-0d98-424a-9198-504c19484b6e")
 	)
 	(wire
 		(pts
@@ -53216,16 +50378,6 @@
 	)
 	(wire
 		(pts
-			(xy 543.56 -25.4) (xy 547.37 -25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df3f670a-a17c-4429-9a00-d1e791575611")
-	)
-	(wire
-		(pts
 			(xy 774.7 33.02) (xy 777.24 33.02)
 		)
 		(stroke
@@ -53516,26 +50668,6 @@
 	)
 	(wire
 		(pts
-			(xy 646.43 -41.91) (xy 660.4 -41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e32f72ae-fae6-45b5-9a1a-b7f370dc9ab6")
-	)
-	(wire
-		(pts
-			(xy 627.38 -43.18) (xy 627.38 -45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3303a6a-37c7-4c83-a904-764c4e0cd000")
-	)
-	(wire
-		(pts
 			(xy 609.6 325.12) (xy 609.6 327.66)
 		)
 		(stroke
@@ -53553,16 +50685,6 @@
 			(type default)
 		)
 		(uuid "e3739004-ade6-43bf-bf63-c0fd7163a29e")
-	)
-	(wire
-		(pts
-			(xy 598.17 156.21) (xy 598.17 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e37f3824-c853-42b9-8299-23815e59336c")
 	)
 	(wire
 		(pts
@@ -53653,16 +50775,6 @@
 			(type default)
 		)
 		(uuid "e41f645b-18c2-4758-8437-23b173ec803a")
-	)
-	(wire
-		(pts
-			(xy 581.66 115.57) (xy 581.66 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e488265b-a08c-4644-b3e7-36a29820e62e")
 	)
 	(wire
 		(pts
@@ -53926,16 +51038,6 @@
 	)
 	(wire
 		(pts
-			(xy 654.05 -34.29) (xy 660.4 -34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7ab4877-68f3-4ed1-b03d-f30fda4265fa")
-	)
-	(wire
-		(pts
 			(xy 929.64 463.55) (xy 938.53 463.55)
 		)
 		(stroke
@@ -54023,16 +51125,6 @@
 			(type default)
 		)
 		(uuid "e913dbce-7257-4af4-b217-0aafc83d27f9")
-	)
-	(wire
-		(pts
-			(xy 637.54 157.48) (xy 637.54 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e91f1584-a473-4a60-b5f1-9015c4870dab")
 	)
 	(wire
 		(pts
@@ -54166,16 +51258,6 @@
 	)
 	(wire
 		(pts
-			(xy 619.76 157.48) (xy 619.76 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebe78457-15b2-4d44-84ac-5d75139bedbf")
-	)
-	(wire
-		(pts
 			(xy 575.31 314.96) (xy 575.31 316.23)
 		)
 		(stroke
@@ -54263,16 +51345,6 @@
 			(type default)
 		)
 		(uuid "ecb23c17-8a5c-4eee-8b9c-a76c6b4170d4")
-	)
-	(wire
-		(pts
-			(xy 646.43 -45.72) (xy 646.43 -41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecb5234d-6a97-4664-bd97-0c9ac8fe220d")
 	)
 	(wire
 		(pts
@@ -54993,16 +52065,6 @@
 			(type default)
 		)
 		(uuid "f642b694-d5bd-46a3-ba6d-c4cadcbd518e")
-	)
-	(wire
-		(pts
-			(xy 640.08 -45.72) (xy 646.43 -45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f65bbd3a-05a4-46e9-9989-d2c74ec0c968")
 	)
 	(wire
 		(pts
@@ -55823,16 +52885,6 @@
 			(type default)
 		)
 		(uuid "ff69f892-2ce0-496e-a938-ca1b00e91739")
-	)
-	(wire
-		(pts
-			(xy 601.98 162.56) (xy 601.98 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff6ce628-50e5-45da-8b97-8a7833355793")
 	)
 	(wire
 		(pts
@@ -59204,16 +56256,6 @@
 		)
 		(uuid "8bd3da92-f34c-4db0-a72e-350f0f02697e")
 	)
-	(label "V_IN_ISO"
-		(at 657.86 -41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8c4ff067-ea6c-40af-95f2-f289de26a073")
-	)
 	(label "LCD_SPI_CS"
 		(at 777.24 25.4 0)
 		(effects
@@ -59763,16 +56805,6 @@
 			(justify right bottom)
 		)
 		(uuid "a698fe6b-9ba0-4ecf-a1c0-ede7525dd123")
-	)
-	(label "V_IN_ISO"
-		(at 647.7 -15.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a6ce9808-8ddf-4f3a-871d-58a44b8e890f")
 	)
 	(label "BILGE_I2C_SCL"
 		(at 1137.92 69.85 0)
@@ -64680,98 +61712,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 646.43 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0922c3c2-60be-46be-ac11-fd7926a51b7d")
-		(property "Reference" "C39"
-			(at 646.684 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 646.938 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 646.43 165.862 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 646.43 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 646.43 167.894 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 646.43 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18ad7e11-59ac-487a-b5f1-e8ceffa0add0")
-		)
-		(pin "2"
-			(uuid "e3d1686f-87b8-4179-897b-f38ef09996db")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 1092.2 205.74 0)
 		(unit 1)
@@ -66272,96 +63212,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0296")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Onsemi NRVBA340NT3G")
-		(at 610.87 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0cae57e8-84e6-4170-83a6-de3066acfb1e")
-		(property "Reference" "D1"
-			(at 610.87 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NRVBA340NT3G"
-			(at 610.87 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Onsemi NRVBA340NT3G"
-			(at 610.87 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mbra340t3-d.pdf"
-			(at 610.87 154.432 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode 40 V 3A Surface Mount SMA"
-			(at 610.87 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Onsemi NRVBA340NT3G"
-			(at 610.87 156.718 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3301e2b8-7f7e-4fdf-8a42-9ae9b61c880d")
-		)
-		(pin "1"
-			(uuid "f2dd4529-d1a8-47ce-b31d-fdc1ec4a16d1")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -68571,83 +65421,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 567.69 -16.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "120eb7d0-aea1-468e-9f3a-c9b65e257780")
-		(property "Reference" "#PWR088"
-			(at 567.69 -10.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 567.69 -12.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 567.69 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 567.69 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 567.69 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c06797a0-951c-4ca2-9185-3310cfddbfbd")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR088")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 525.78 346.71 0)
 		(unit 1)
 		(body_style 1)
@@ -70462,83 +67235,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 581.66 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "197c92de-f1c2-4241-a42b-ec1c3b5bec22")
-		(property "Reference" "#PWR061"
-			(at 581.66 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 581.66 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 581.66 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 581.66 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 581.66 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "244c5bd0-ff72-44ea-b208-24f93e6e4886")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 483.87 147.32 0)
 		(unit 1)
@@ -70702,98 +67398,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 612.14 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1aa6ba2c-2396-4cd6-8b42-1321648d4f52")
-		(property "Reference" "C30"
-			(at 612.394 118.364 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 612.394 122.936 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 613.1052 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 612.14 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 612.14 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 612.14 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0b80302-b00d-4c8f-8247-28b9a6d98b47")
-		)
-		(pin "2"
-			(uuid "86f018e1-76f6-4775-88b4-40607f21384a")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -71530,96 +68134,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Bourns SMBJ20A-Q")
-		(at 654.05 -15.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1d605934-5541-4c45-adc7-e3467494dbbd")
-		(property "Reference" "TVS2"
-			(at 654.05 -17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SMBJ20A-Q"
-			(at 654.05 -12.446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Bourns SMBJ20"
-			(at 654.05 -3.556 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SMBJ-Q.pdf"
-			(at 654.05 -7.874 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "32.4V Clamp 18.6A Ipp Tvs Diode Surface Mount DO-214AA (SMB)"
-			(at 654.05 -10.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Bourns SMBJ20A-Q"
-			(at 654.05 -5.588 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58191cd0-878e-441a-85ce-0c0284236dc7")
-		)
-		(pin "2"
-			(uuid "b0bbf16e-783c-48c8-a216-81f5f045c781")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "TVS2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5VA")
 		(at 1178.56 49.53 0)
 		(unit 1)
@@ -72205,98 +68719,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "ZT2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Knowles Syfer 2211JA250102JKTSYX")
-		(at 642.62 -27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "1f63b371-f28a-489f-837a-1071fff5d033")
-		(property "Reference" "C28"
-			(at 643.128 -30.226 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1000pF"
-			(at 642.874 -25.908 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Knowles Syfer 2211JA25"
-			(at 643.5852 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/3001/2211JA250102JKTSYX.pdf"
-			(at 642.62 -27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1000 pF ±5% 250VAC Ceramic Capacitor C0G, NP0 (1B) 2211 (5728 Metric)"
-			(at 642.62 -27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Knowles Syfer 2211JA250102JKTSYX"
-			(at 642.62 -27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "584a1c0f-2b05-4bac-821b-e45a249b089a")
-		)
-		(pin "2"
-			(uuid "82817cf0-183a-4232-8cb8-a0387416e78d")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -73146,83 +69568,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 646.43 -46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "221cc75a-e4fc-427b-acb7-0023446261e7")
-		(property "Reference" "#FLG06"
-			(at 646.43 -48.895 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 646.43 -50.546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 646.43 -46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 646.43 -46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 646.43 -46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b229422-c2b9-48ff-a4c4-cd756eb3e55d")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -75949,83 +72294,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 614.68 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "29e24e8f-4da0-4e27-aeaf-27389a26a0b3")
-		(property "Reference" "#PWR086"
-			(at 614.68 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 614.68 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 614.68 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 614.68 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 614.68 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53dcd74b-ec93-4486-8792-28a339da2964")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR086")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 1108.71 318.77 0)
 		(unit 1)
 		(body_style 1)
@@ -76096,96 +72364,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0299")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Stackpole RMCA0805FT100K-HP")
-		(at 595.63 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "29efabcb-0f9f-4358-a0bc-d54a8222612c")
-		(property "Reference" "R15"
-			(at 595.63 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100kR"
-			(at 595.63 168.148 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 597.408 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 595.63 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 595.63 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RMCA0805FT100K-HP"
-			(at 595.63 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "521870c3-08c8-4695-a9af-f04dd91e9017")
-		)
-		(pin "2"
-			(uuid "58600a31-ae6c-43b5-a3f8-b87614c2bc1e")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -77978,98 +74156,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 627.38 -39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2ceddc52-0bb9-4520-b4fa-3bdd6259b961")
-		(property "Reference" "C21"
-			(at 627.634 -41.656 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 627.888 -36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 627.38 -25.908 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 627.38 -21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 627.38 -23.876 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 627.38 -27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0458c40-1fa0-42c8-9884-e9b220a74edd")
-		)
-		(pin "2"
-			(uuid "ef932a62-acb3-4e66-a2d9-3c9222b40066")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 669.29 372.11 0)
 		(unit 1)
@@ -78761,98 +74847,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Kyocera 08051C105K4Z2A")
-		(at 598.17 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2ed06a00-4060-4fd9-a010-5ddf0c206dab")
-		(property "Reference" "C29"
-			(at 598.678 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF"
-			(at 598.678 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 598.17 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C105K4Z2A"
-			(at 598.17 171.196 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 598.17 166.624 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kyocera 08051C105K4Z2A"
-			(at 598.17 164.338 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fe299314-3666-4130-a84b-157774a5b522")
-		)
-		(pin "1"
-			(uuid "f09e6318-37e3-483a-a952-d5f70b5188d0")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 1052.83 267.97 0)
 		(unit 1)
@@ -79185,83 +75179,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 589.28 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2ff56a6e-298a-4135-8244-4fa9bd43b435")
-		(property "Reference" "#PWR073"
-			(at 589.28 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 589.28 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 589.28 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 589.28 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 589.28 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "380ee88b-ba41-46fd-bc10-7cf58253d9d4")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -80189,98 +76106,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 590.55 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3314f552-e12d-4878-9694-a64be878ff0f")
-		(property "Reference" "C25"
-			(at 590.804 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 591.058 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 590.55 165.862 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 590.55 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 590.55 167.894 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 590.55 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ea4e065-ce49-46e9-a109-c22c072cdca5")
-		)
-		(pin "2"
-			(uuid "9ec08c2c-b3cc-40e3-9e3d-69a05017eb27")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -81585,98 +77410,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 640.08 -39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3979e603-628f-4d08-905c-71e548fae2c5")
-		(property "Reference" "C27"
-			(at 640.588 -41.656 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 640.588 -36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 641.0452 -35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 640.08 -39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 640.08 -39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 640.08 -39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "25fe3759-e6f7-4117-a250-1fa6f4487d7a")
-		)
-		(pin "1"
-			(uuid "8905ef49-ca0c-40e9-ab71-0601262eeefd")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Geyer 12.60050")
 		(at 683.26 370.84 0)
 		(unit 1)
@@ -82267,83 +78000,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0172")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 646.43 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3b5b5e12-1136-4fa9-9d90-8aa8515935cf")
-		(property "Reference" "#PWR0103"
-			(at 646.43 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 646.43 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 646.43 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 646.43 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 646.43 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eefff57b-9fa6-4bbe-90b4-af820bf17918")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -84185,83 +79841,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C87")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 641.35 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fe7bb62-8480-44b2-93d2-a6f25eb37984")
-		(property "Reference" "#PWR0102"
-			(at 641.35 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 641.35 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 641.35 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 641.35 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 641.35 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f0b746a2-918c-4877-92b0-818d5debde00")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -86234,83 +81813,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 646.43 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "45579c0a-16d6-4fa4-a62f-82cf6f708306")
-		(property "Reference" "#PWR0104"
-			(at 646.43 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 646.43 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 646.43 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 646.43 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 646.43 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b067218-ffee-4431-8293-e03b73a1b2d5")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:MCC SMBJP6KE18CAQ-TP")
 		(at 762 125.73 0)
 		(unit 1)
@@ -87661,83 +83163,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 654.05 -35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "488827e2-8b89-40a9-bf47-c25e68a98e65")
-		(property "Reference" "#PWR081"
-			(at 654.05 -31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 654.05 -39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 654.05 -35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 654.05 -35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 654.05 -35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4ad0c97-5e0e-49e5-9507-7411eb8c3440")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -89283,83 +84708,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "NTC2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 535.94 -29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4c934963-7d9c-4b68-8b23-556b0109cc67")
-		(property "Reference" "#PWR066"
-			(at 535.94 -25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_RAW"
-			(at 535.94 -33.274 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 535.94 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 535.94 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 535.94 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f41b8018-058d-4c91-a730-9947c01198f2")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -100663,83 +96011,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 627.38 -46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6fa4cefa-bb98-423c-9790-a718527dd9cf")
-		(property "Reference" "#PWR060"
-			(at 627.38 -43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_RAW"
-			(at 627.38 -50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 627.38 -46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 627.38 -46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 627.38 -46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db6e063b-2e08-4a4f-aa23-46854ef21c55")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 782.32 44.45 0)
 		(unit 1)
@@ -101922,100 +97193,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "SD3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Adam Tech PH1-03-UA")
-		(at 580.39 -25.4 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7367a9ae-c63d-4f90-adf4-fb21c73c2e0a")
-		(property "Reference" "TP8"
-			(at 580.39 -30.734 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Ship Power"
-			(at 577.85 -25.4 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Adam Tech PH1-03-UA"
-			(at 580.39 -25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/201605/ph1-xx-ua-data-sheet.pdf"
-			(at 580.39 -25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Through Hole 3 position 0.100\" (2.54mm)"
-			(at 580.39 -25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Adam Tech PH1-03-UA"
-			(at 580.39 -15.494 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "ef3bb199-a110-46f4-8b52-ded610b4b0bd")
-		)
-		(pin "2"
-			(uuid "bc3b3043-3a9e-492a-beff-0b2846389610")
-		)
-		(pin "1"
-			(uuid "63ed6a30-668f-43e7-88a2-fee387b6fdc1")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -104872,83 +100049,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 582.93 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7acd34ee-18dd-4985-813d-d2a1197f13a0")
-		(property "Reference" "#PWR064"
-			(at 582.93 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 582.93 162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 582.93 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 582.93 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 582.93 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "723478fa-d9ef-4850-8f20-74544e14576e")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Carling Tech 2M1-SP1-T6-B1-M1QE")
 		(at 1346.2 482.6 0)
 		(unit 1)
@@ -105394,83 +100494,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R159")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 666.75 -15.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7bb1c900-30f9-42c6-86b3-904a39487a34")
-		(property "Reference" "#PWR045"
-			(at 666.75 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 666.75 -11.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 666.75 -15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 666.75 -15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 666.75 -15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6dba8487-be86-4092-b86d-8d0e094c66a9")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -107306,83 +102329,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "OI1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 594.36 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7fd2f9dc-2a96-4da4-b8f3-4e2208dada22")
-		(property "Reference" "#FLG05"
-			(at 594.36 144.145 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 594.36 142.494 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 594.36 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 594.36 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 594.36 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0a27947-a00c-4735-a3c4-08adc9b9731e")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -113782,83 +108728,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 601.98 -24.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "91f7386f-bb45-4e7e-bc31-b5f0fe1d4e1c")
-		(property "Reference" "#PWR0324"
-			(at 601.98 -17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 601.98 -20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 601.98 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 601.98 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 601.98 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b8ee43b1-964b-4350-8245-c586ab127be5")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0324")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Molex 0022112122")
 		(at 782.32 360.68 0)
 		(unit 1)
@@ -116819,83 +111688,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 581.66 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b0c41de-fba9-418c-835c-193a3a82971f")
-		(property "Reference" "#PWR062"
-			(at 581.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 581.66 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 581.66 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 581.66 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 581.66 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b3dbc5a1-4c70-49ac-8c6b-a69032658db0")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Onsemi SZMMBZ27VCLT1G")
 		(at 1130.3 200.66 0)
 		(unit 1)
@@ -118901,83 +113693,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 582.93 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a0234f34-3f38-4c8f-b398-33492728c80e")
-		(property "Reference" "#PWR063"
-			(at 582.93 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V_ISO"
-			(at 582.93 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 582.93 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 582.93 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 582.93 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "504937d6-09a0-422f-8105-ed96c3fecc74")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Molex 0022112032")
 		(at 1195.07 433.07 0)
 		(unit 1)
@@ -120305,101 +115020,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:BD33C0AFP-CE2")
-		(at 599.44 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a4c458e8-88cb-4b3d-a890-78a26547a639")
-		(property "Reference" "LVR1"
-			(at 599.44 111.506 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "BD33C0AFP-CE2"
-			(at 599.44 122.174 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Rohm BD33C0"
-			(at 599.44 133.096 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/bdxxc0axxxx-c-e.pdf"
-			(at 599.44 130.556 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Linear Voltage Regulator IC Positive Fixed 1 Output 3.3V 1A TO-252-3"
-			(at 599.186 124.714 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Rohm BD33C0AFP-CE2"
-			(at 599.44 128.016 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bc10c576-a862-4f62-982b-db9eddd5bb5e")
-		)
-		(pin "3"
-			(uuid "c01cc65d-8d1c-4011-b28b-0cdc244fe237")
-		)
-		(pin "1"
-			(uuid "682425c9-6efc-408d-8e17-4ca1e8644d9a")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "LVR1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 1164.59 359.41 0)
 		(unit 1)
@@ -120897,96 +115517,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Pulse PA4340.103NLT")
-		(at 633.73 -45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a615a1b6-58d7-433d-8451-c45c16b2bd37")
-		(property "Reference" "L1"
-			(at 633.73 -47.498 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uH"
-			(at 633.73 -44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Pulse PA4340.103NLT"
-			(at 633.73 -45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/download/datasheet/PA4340.103NLT"
-			(at 633.73 -45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µH Shielded Molded Inductor 2.75 A 128mOhm Max Nonstandard"
-			(at 633.73 -45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Pulse PA4340.103NLT"
-			(at 633.73 -45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "518754aa-bbdd-481f-a1ca-0ce7957db1f7")
-		)
-		(pin "1"
-			(uuid "c6892a49-493f-401c-a29e-7df451c4af84")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:PUI AW-10PR-NSVC")
 		(at 1123.95 392.43 0)
 		(unit 1)
@@ -121151,83 +115681,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR092")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 586.74 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a715cabd-a702-4818-a24c-6303d80366ab")
-		(property "Reference" "#PWR069"
-			(at 586.74 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V_ISO"
-			(at 586.74 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 586.74 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 586.74 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 586.74 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f76be489-e028-4ced-8ee8-c1613bbb980c")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -122217,83 +116670,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0149")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 629.92 -20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa4e8879-83ea-4b91-a1b0-bbc3cbcc9ab0")
-		(property "Reference" "#PWR068"
-			(at 629.92 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 629.92 -16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 629.92 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 629.92 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 629.92 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2f83689-db08-43c3-9cd6-dfe9bf45328b")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -126622,83 +120998,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 594.36 -19.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6f246e5-a0ec-44ee-824d-b8809b91c9b2")
-		(property "Reference" "#PWR0318"
-			(at 594.36 -15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V_SHIP"
-			(at 594.614 -22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 594.36 -19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 594.36 -19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 594.36 -19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f22b491-02fc-4673-ae1c-02ba803776c4")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0318")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 789.94 405.13 180)
 		(unit 1)
@@ -127198,96 +121497,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 608.33 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b9107c58-417c-4d3e-909b-1337d0bc4663")
-		(property "Reference" "R19"
-			(at 608.33 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10kR"
-			(at 608.33 172.212 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 610.108 170.18 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 608.33 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 608.33 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 608.33 170.18 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "31cb67b9-b310-4ef8-a435-5afc01dcb6f4")
-		)
-		(pin "1"
-			(uuid "0b7ff5f1-41c9-4d7c-8efc-6c429fa93111")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -128638,98 +122847,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 581.66 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bb06a0e3-ced2-4f89-84d2-9c873e9ec6d1")
-		(property "Reference" "C22"
-			(at 581.914 118.364 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 582.168 122.936 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 582.6252 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 581.66 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 581.66 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 581.66 120.65 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c8ecb47e-229d-4d7b-9cba-c048d9ee853e")
-		)
-		(pin "2"
-			(uuid "60a5db1c-ad7f-4456-8e08-14e52daf9507")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Spectra HP-L-0150-103-1%-ST")
 		(at 960.12 111.76 0)
 		(unit 1)
@@ -129812,101 +123929,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "TVS23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Rohm BD450S5FP-CE2")
-		(at 554.99 -26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bdf1700e-4042-4271-abaf-57ef7fc5fc1f")
-		(property "Reference" "LVR2"
-			(at 554.99 -31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "BD450S5FP-CE2"
-			(at 554.99 -21.336 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Rohm BD4xxS5 TO252-3"
-			(at 554.99 -12.192 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/bd4xxs5efj-e.pdf"
-			(at 554.99 -14.478 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Linear Voltage Regulator IC Positive Fixed 1 Output 500mA TO-252-3"
-			(at 554.99 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Rohm BD450S5FP-CE2"
-			(at 554.99 -18.542 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "4e23fd3c-601e-49fc-8d85-83623d061427")
-		)
-		(pin "1"
-			(uuid "cd380ade-aaee-4d20-87fc-0cb176224ac8")
-		)
-		(pin "3"
-			(uuid "4caee3bf-94ac-4bf9-826c-ac7c4e6cd37a")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "LVR2")
 					(unit 1)
 				)
 			)
@@ -132396,107 +126418,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0309")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:TI TLV61047QDDCRQ1")
-		(at 628.65 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c329cbfb-c281-4972-9084-ddcea6fab666")
-		(property "Reference" "BC1"
-			(at 628.65 153.924 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "TLV61047QDDCRQ1"
-			(at 628.65 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:TI TLV61047-Q1"
-			(at 628.65 174.498 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv61047-q1"
-			(at 628.65 176.784 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Boost Switching Regulator IC Positive Adjustable 4.5V 1 Output 2.2A (Switch) SOT-23-5 Thin, TSOT-23-5"
-			(at 628.65 169.418 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TI TLV61047QDDCRQ1"
-			(at 628.65 172.212 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "c79b1dbb-e338-450d-871c-eba1b490fa01")
-		)
-		(pin "4"
-			(uuid "a3f84c4f-2b72-4f24-ac65-b1fcb9f54e0f")
-		)
-		(pin "1"
-			(uuid "cfd2a8d1-3d06-4cf1-9a40-4c093df81121")
-		)
-		(pin "3"
-			(uuid "8820e333-cf60-4e5a-bf33-e87c9b57c89d")
-		)
-		(pin "2"
-			(uuid "622ad355-2ab7-4fef-bfde-9d98b7eb4f80")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "BC1")
 					(unit 1)
 				)
 			)
@@ -136589,83 +130510,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 612.14 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cd63344a-0aff-4021-ade5-b45d808eabc5")
-		(property "Reference" "#PWR085"
-			(at 612.14 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 612.14 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 612.14 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 612.14 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 612.14 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c880e408-c46c-47a7-ab92-19d39c354800")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR085")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 WH005")
 		(at 1362.71 461.01 0)
 		(unit 1)
@@ -139174,83 +133018,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 654.05 -29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d48078bb-6abd-486e-8cff-d0204e091f8c")
-		(property "Reference" "#PWR082"
-			(at 654.05 -22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 654.05 -25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 654.05 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 654.05 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 654.05 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "889d2ac6-085a-4278-841d-c7772338780e")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Wurth 560112120015")
 		(at 956.31 436.88 180)
 		(unit 1)
@@ -139335,83 +133102,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R86")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 567.69 -29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d49aa5dd-f968-49e5-8615-d2957432afd8")
-		(property "Reference" "#PWR087"
-			(at 567.69 -25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V_SHIP"
-			(at 567.944 -33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 567.69 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 567.69 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 567.69 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cafc9c6d-0506-4a16-839a-acb07bbb85cd")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -140842,98 +134532,6 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 535.94 -22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d88f1d61-33d2-446d-a8b9-449b4c646cb4")
-		(property "Reference" "C24"
-			(at 536.448 -25.146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 536.448 -20.574 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 536.9052 -19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 535.94 -22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 535.94 -22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 535.94 -22.86 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7571cfc2-9a82-4636-8725-ab27d7e96a2c")
-		)
-		(pin "2"
-			(uuid "fd10991c-2b98-4f72-ba06-84be3c70efc1")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 966.47 250.19 0)
 		(unit 1)
 		(body_style 1)
@@ -141019,83 +134617,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C76")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 594.36 -27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d8b20235-6e5b-414e-a1bb-de70d741518d")
-		(property "Reference" "#PWR0317"
-			(at 594.36 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_RAW"
-			(at 594.36 -32.004 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 594.36 -27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 594.36 -27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 594.36 -27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c597f564-2682-4864-87b9-9289585a210b")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0317")
 					(unit 1)
 				)
 			)
@@ -142694,83 +136215,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 612.14 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dc6589ca-4896-46ba-8cc8-88d461a9e8ff")
-		(property "Reference" "#PWR084"
-			(at 612.14 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 612.14 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 612.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 612.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 612.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72bd2ca9-0e5f-4308-be8a-fb0491c62ed9")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR084")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
 		(at 753.11 158.75 180)
 		(unit 1)
@@ -143730,96 +137174,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Bourns SRP2512PA-2R2M")
-		(at 628.65 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "df6a7d4f-82ce-4186-af77-298ee0513d69")
-		(property "Reference" "L2"
-			(at 628.65 146.558 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2uH"
-			(at 628.65 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Bourns SRP2512PA"
-			(at 628.65 152.654 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8948/SRP2512PA.pdf"
-			(at 628.65 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2.2 µH Shielded Molded Inductor 2.5 A 89mOhm Max 1008 (2520 Metric)"
-			(at 628.65 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Bourns SRP2512PA-2R2M"
-			(at 628.65 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76899da7-a3b9-4b2f-8a15-9bc745002756")
-		)
-		(pin "2"
-			(uuid "9e3d5189-2dad-4deb-b319-6bc4709f8e64")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:MCC SMBJP6KE18CAQ-TP")
 		(at 765.81 100.33 0)
 		(unit 1)
@@ -143908,83 +137262,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "TVS8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 654.05 -50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dffbfd08-6dc6-4243-bd6f-a4aa00a64fde")
-		(property "Reference" "#PWR080"
-			(at 654.05 -44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 654.05 -47.244 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 654.05 -50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 654.05 -50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 654.05 -50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a7bf5bbc-50ef-4cfc-bbee-08cea7806be3")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -144139,98 +137416,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
-		(at 582.93 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e0de8b54-487a-49a0-9571-5dd6a93fe4e8")
-		(property "Reference" "C23"
-			(at 583.184 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 583.438 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:TDK CGA5"
-			(at 582.93 165.862 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_soft_en.pdf"
-			(at 582.93 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 µF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 582.93 167.894 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TDK CGA5L1X7R1H106K160AE"
-			(at 582.93 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64703589-f299-496c-8b5f-6f32336e01cd")
-		)
-		(pin "2"
-			(uuid "66b10e1a-f51d-4d1f-a536-271e329d8f2b")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -147670,83 +140855,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 535.94 -16.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e7dd64bf-6df5-412e-983b-c917bdd0dc30")
-		(property "Reference" "#PWR067"
-			(at 535.94 -10.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 535.94 -12.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 535.94 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 535.94 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 535.94 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e0fcbef-4470-4d30-baef-d240ebbf1344")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -151663,115 +144771,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Meanwell SPBW06F-05")
-		(at 666.75 -36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f4b1bdf0-6aa5-4327-97bf-2463d4889645")
-		(property "Reference" "IDCB1"
-			(at 663.702 -48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SPBW06F-05"
-			(at 672.084 -30.734 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Meanwell SPBW06F05"
-			(at 688.34 58.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.meanwell-web.com/content/files/pdfs/productPdfs/MW/SPBW06/SPBW06,DPBW06-spec.pdf"
-			(at 688.34 158.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Isolated Module DC DC Converter 1 Output 5V 1.2A 9V - 36V Input , 8-SIP , -40C ~ 85C"
-			(at 666.75 -22.352 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Meanwell SPBW06F-05"
-			(at 666.75 -36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "b5ed19ee-3c45-4694-82ec-b1e313e4aef4")
-		)
-		(pin "3"
-			(uuid "291fa226-d397-4de0-8dc0-b03cfaa35597")
-		)
-		(pin "8"
-			(uuid "97f54bd0-e8e6-4c89-88f1-6a957b08dbf7")
-		)
-		(pin "2"
-			(uuid "1af3570c-9be1-43d1-b0a5-9b9f2db7a9d4")
-		)
-		(pin "5"
-			(uuid "be7b4d53-5e55-4eab-aa9c-99d0a8fc0b4e")
-		)
-		(pin "1"
-			(uuid "c3c5c96f-e2be-4828-a25b-23663f0468ed")
-		)
-		(pin "6"
-			(uuid "caca5271-e8ca-4c84-af41-58f69015b289")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "IDCB1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
 		(at 797.56 323.85 0)
 		(unit 1)
@@ -155025,98 +148024,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Murata GCJ32ER71C226KE01L")
-		(at 567.69 -24.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fe1dcb3b-1969-43aa-94cd-c9d961ff98cf")
-		(property "Reference" "C31"
-			(at 568.198 -26.416 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 568.198 -21.844 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Murata GCJ32ER71C"
-			(at 568.6552 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ32ER71C226KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
-			(at 567.69 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "22 µF ±10% 16V Ceramic Capacitor X7R 1210 (3225 Metric)"
-			(at 567.69 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Murata GCJ32ER71C226KE01L"
-			(at 567.69 -24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2804ed88-0051-441f-92ef-61d35ea0bd11")
-		)
-		(pin "2"
-			(uuid "235461ff-4154-4705-896f-9c4d50c257ca")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Vishay VOLA617A")
 		(at 1079.5 292.1 0)
 		(unit 1)
@@ -155548,6 +148455,52 @@
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR016")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 772.16 586.74)
+		(size 74.93 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "02b26a7a-a581-4167-a879-372458378c1a")
+		(property "Sheetname" "Power"
+			(at 772.16 586.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 772.16 631.7746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(page "2")
 				)
 			)
 		)
