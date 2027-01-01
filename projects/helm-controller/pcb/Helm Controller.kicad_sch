@@ -13108,6 +13108,156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mr-parts:Mallory PSR-40N08A05-JQ"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SPR"
+				(at 0 5.842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PSR-40N08A05-JQ"
+				(at 0 -6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mspindy.com/spec-sheets/PSR-40N08A05-JQ.pdf"
+				(at 0 -14.478 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "8 Ohms General Purpose Speaker 250 mW 500 Hz ~ 5 kHz Top Round"
+				(at 0 -12.192 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "Mallory Sonalert PSR-40N08A05-JQ"
+				(at 0 -9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "speaker sound"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Mallory PSR-40N08A05-JQ_0_0"
+				(rectangle
+					(start -2.54 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 2.54) (xy 3.556 5.08) (xy 3.556 -5.08) (xy 1.016 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Mallory PSR-40N08A05-JQ_1_1"
+				(pin input line
+					(at -5.08 1.27 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mr-parts:Meanwell SPBW06F-05"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -31120,6 +31270,18 @@
 		(uuid "11c4d992-f535-45d6-b1cc-00513d78965a")
 	)
 	(rectangle
+		(start 565.15 422.91)
+		(end 632.46 462.28)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "127ecb59-6c86-4604-874b-051949bdcf55")
+	)
+	(rectangle
 		(start 302.895 389.255)
 		(end 427.355 423.545)
 		(stroke
@@ -31468,8 +31630,8 @@
 		(uuid "bda38a99-8c50-4b54-b44f-0c257c28cce2")
 	)
 	(rectangle
-		(start 617.22 423.545)
-		(end 725.17 460.375)
+		(start 636.27 423.545)
+		(end 744.22 460.375)
 		(stroke
 			(width 0)
 			(type default)
@@ -31478,18 +31640,6 @@
 			(type none)
 		)
 		(uuid "c16a3ae2-1ca3-4521-9cf7-db0cc9dc7ee1")
-	)
-	(rectangle
-		(start 389.89 15.24)
-		(end 429.26 41.275)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c3c86490-0b7b-4291-a92b-ccfb847fae47")
 	)
 	(rectangle
 		(start 561.34 135.89)
@@ -31576,7 +31726,7 @@
 		(uuid "da5ec324-0676-42e2-8c46-17645cd6d54f")
 	)
 	(rectangle
-		(start 565.785 356.235)
+		(start 565.15 356.235)
 		(end 643.255 419.1)
 		(stroke
 			(width 0)
@@ -31974,17 +32124,6 @@
 		)
 		(uuid "5d610ecf-0dee-4b1a-8cf8-cd37f4cb1b33")
 	)
-	(text "Speaker is a Mallory \nSonalert PSR-40N08A05-JQ"
-		(exclude_from_sim no)
-		(at 390.144 42.418 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "5e10a582-f55b-4820-822a-999f4c6b4ef9")
-	)
 	(text "5KW I^{2}C Isolation"
 		(exclude_from_sim no)
 		(at 24.384 388.112 0)
@@ -32051,7 +32190,7 @@
 	)
 	(text "* The LED and THT resistor are off-board.\n* The LED is off so long as the MCU asserts /HELM_FAIL_LED"
 		(exclude_from_sim no)
-		(at 617.982 456.184 0)
+		(at 637.032 456.184 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32159,7 +32298,7 @@
 	)
 	(text "Alarm Speaker"
 		(exclude_from_sim no)
-		(at 389.89 14.732 0)
+		(at 565.15 422.148 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32581,7 +32720,7 @@
 	)
 	(text "Alarm Buzzer 1 (Continuous Tone)"
 		(exclude_from_sim no)
-		(at 565.658 355.854 0)
+		(at 565.15 355.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32592,7 +32731,7 @@
 	)
 	(text "Helm Failure LED"
 		(exclude_from_sim no)
-		(at 617.22 423.164 0)
+		(at 636.27 423.164 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32643,16 +32782,6 @@
 			)
 		)
 		(uuid "ed656ff6-9560-414f-9baf-b7451cddfdaa")
-	)
-	(text "Pos."
-		(exclude_from_sim no)
-		(at 424.18 28.194 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f0dc750e-eebd-4ec9-bb99-a65134e209f0")
 	)
 	(text "C21 (DNP) provided for optional\nCommon Mode EMI suppression\nIf used: Knowles Syfer 2211JA250102JKTSYX"
 		(exclude_from_sim no)
@@ -32709,16 +32838,6 @@
 		)
 		(uuid "fb5de459-6b05-4165-b0da-771fd5534ac4")
 	)
-	(text "Neg."
-		(exclude_from_sim no)
-		(at 416.306 28.194 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "fe0028c7-3e5f-4bd9-bf21-c4e6f5889634")
-	)
 	(text "I^{2}C_SCL"
 		(exclude_from_sim no)
 		(at 322.834 37.338 0)
@@ -32747,7 +32866,7 @@
 		(uuid "000bcb0e-8da9-4218-9a6e-1d7ab1080a40")
 	)
 	(junction
-		(at 678.18 433.07)
+		(at 697.23 433.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "00ead49c-b65e-49ef-aa5b-999758cb81f9")
@@ -32951,7 +33070,7 @@
 		(uuid "13abff11-657a-4a04-a014-b099713f34e6")
 	)
 	(junction
-		(at 401.32 24.13)
+		(at 577.85 445.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "142b22b2-5982-4814-a900-cec01a90e44c")
@@ -32969,7 +33088,7 @@
 		(uuid "16318fe4-cb43-4e8c-9b23-a10dd2102f81")
 	)
 	(junction
-		(at 416.56 34.29)
+		(at 593.09 455.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17c41799-6a47-44c1-8dfe-cbdffe42f02a")
@@ -33191,7 +33310,7 @@
 		(uuid "2d985caa-53a1-4731-a160-1b3683ef3d9f")
 	)
 	(junction
-		(at 660.4 439.42)
+		(at 679.45 439.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30887528-0344-482d-8cd2-8c912c8aa39f")
@@ -33377,7 +33496,7 @@
 		(uuid "457299ea-400d-4e7e-8baa-a134edde90e2")
 	)
 	(junction
-		(at 678.18 439.42)
+		(at 697.23 439.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "461809a2-6bf1-44ad-b9b0-c3f7d64a7ba9")
@@ -34007,7 +34126,7 @@
 		(uuid "929a1fb1-610b-4bd0-8e44-72e4b3d35d20")
 	)
 	(junction
-		(at 692.15 433.07)
+		(at 711.2 433.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "943e2c1b-35f0-4e58-8733-82cd0c6fd6f6")
@@ -34287,12 +34406,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbbb9d28-2d9f-488c-8d47-6a8e2a8b0f49")
-	)
-	(junction
-		(at 424.18 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd93ed7c-a639-4c5e-bea5-1a8dbc3f87dd")
 	)
 	(junction
 		(at 808.99 534.67)
@@ -35039,6 +35152,10 @@
 		(uuid "297d6e1f-86f2-4da1-a418-eb493e84e4d8")
 	)
 	(no_connect
+		(at 618.49 434.34)
+		(uuid "2a0bafb6-fa3d-474e-83a3-1906a6f1c3a7")
+	)
+	(no_connect
 		(at 118.11 360.68)
 		(uuid "2b0ce532-2664-477a-87e9-9c08b951cfd5")
 	)
@@ -35051,7 +35168,7 @@
 		(uuid "3447ead9-ce73-47d5-9514-406d271929c7")
 	)
 	(no_connect
-		(at 712.47 435.61)
+		(at 731.52 435.61)
 		(uuid "37a0f8b3-afd7-4677-90ac-2ebc3bf55b91")
 	)
 	(no_connect
@@ -35097,10 +35214,6 @@
 	(no_connect
 		(at 581.66 392.43)
 		(uuid "5bc7c723-5a2a-4db0-b581-5ebcf4a9e862")
-	)
-	(no_connect
-		(at 420.37 26.67)
-		(uuid "6a74739c-7122-4ae5-a985-af97915c3fcc")
 	)
 	(no_connect
 		(at 405.13 405.13)
@@ -35282,7 +35395,7 @@
 	)
 	(wire
 		(pts
-			(xy 678.18 433.07) (xy 678.18 439.42)
+			(xy 697.23 433.07) (xy 697.23 439.42)
 		)
 		(stroke
 			(width 0)
@@ -35412,7 +35525,7 @@
 	)
 	(wire
 		(pts
-			(xy 411.48 24.13) (xy 410.21 24.13)
+			(xy 588.01 445.77) (xy 586.74 445.77)
 		)
 		(stroke
 			(width 0)
@@ -35552,7 +35665,7 @@
 	)
 	(wire
 		(pts
-			(xy 673.1 439.42) (xy 678.18 439.42)
+			(xy 692.15 439.42) (xy 697.23 439.42)
 		)
 		(stroke
 			(width 0)
@@ -36562,7 +36675,7 @@
 	)
 	(wire
 		(pts
-			(xy 665.48 439.42) (xy 660.4 439.42)
+			(xy 684.53 439.42) (xy 679.45 439.42)
 		)
 		(stroke
 			(width 0)
@@ -37152,16 +37265,6 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 30.48) (xy 416.56 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "176e131c-6cca-413e-b68f-5ccb6eddfa43")
-	)
-	(wire
-		(pts
 			(xy 68.58 82.55) (xy 66.04 82.55)
 		)
 		(stroke
@@ -37739,6 +37842,16 @@
 			(type default)
 		)
 		(uuid "1e00d69a-2d73-4d16-809e-ccc96846d1a6")
+	)
+	(wire
+		(pts
+			(xy 615.95 436.88) (xy 618.49 436.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e2be782-05e3-40b3-a4ff-c4b622dcd2db")
 	)
 	(wire
 		(pts
@@ -39992,7 +40105,7 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 20.32) (xy 392.43 24.13)
+			(xy 568.96 441.96) (xy 568.96 445.77)
 		)
 		(stroke
 			(width 0)
@@ -40532,7 +40645,7 @@
 	)
 	(wire
 		(pts
-			(xy 406.4 34.29) (xy 407.67 34.29)
+			(xy 582.93 455.93) (xy 584.2 455.93)
 		)
 		(stroke
 			(width 0)
@@ -40682,7 +40795,7 @@
 	)
 	(wire
 		(pts
-			(xy 402.59 24.13) (xy 401.32 24.13)
+			(xy 579.12 445.77) (xy 577.85 445.77)
 		)
 		(stroke
 			(width 0)
@@ -41472,6 +41585,16 @@
 	)
 	(wire
 		(pts
+			(xy 593.09 447.04) (xy 600.71 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bbdfbf1-a031-4500-a410-b0ddcde34328")
+	)
+	(wire
+		(pts
 			(xy 241.3 458.47) (xy 242.57 458.47)
 		)
 		(stroke
@@ -41642,7 +41765,7 @@
 	)
 	(wire
 		(pts
-			(xy 660.4 439.42) (xy 657.86 439.42)
+			(xy 679.45 439.42) (xy 676.91 439.42)
 		)
 		(stroke
 			(width 0)
@@ -42402,7 +42525,7 @@
 	)
 	(wire
 		(pts
-			(xy 709.93 438.15) (xy 712.47 438.15)
+			(xy 728.98 438.15) (xy 731.52 438.15)
 		)
 		(stroke
 			(width 0)
@@ -42592,7 +42715,7 @@
 	)
 	(wire
 		(pts
-			(xy 692.15 433.07) (xy 692.15 431.8)
+			(xy 711.2 433.07) (xy 711.2 431.8)
 		)
 		(stroke
 			(width 0)
@@ -42722,7 +42845,7 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 34.29) (xy 396.24 34.29)
+			(xy 568.96 455.93) (xy 572.77 455.93)
 		)
 		(stroke
 			(width 0)
@@ -42982,7 +43105,7 @@
 	)
 	(wire
 		(pts
-			(xy 626.11 430.53) (xy 628.65 430.53)
+			(xy 645.16 430.53) (xy 647.7 430.53)
 		)
 		(stroke
 			(width 0)
@@ -43362,7 +43485,7 @@
 	)
 	(wire
 		(pts
-			(xy 417.83 26.67) (xy 417.83 30.48)
+			(xy 593.09 447.04) (xy 593.09 455.93)
 		)
 		(stroke
 			(width 0)
@@ -43542,6 +43665,16 @@
 	)
 	(wire
 		(pts
+			(xy 582.93 430.53) (xy 585.47 430.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66253092-90fb-4fd3-9ad8-c3af79b939ab")
+	)
+	(wire
+		(pts
 			(xy 387.35 443.23) (xy 386.08 443.23)
 		)
 		(stroke
@@ -43672,7 +43805,7 @@
 	)
 	(wire
 		(pts
-			(xy 688.34 453.39) (xy 688.34 449.58)
+			(xy 707.39 453.39) (xy 707.39 449.58)
 		)
 		(stroke
 			(width 0)
@@ -44012,16 +44145,6 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 30.48) (xy 417.83 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b1ead52-fd8e-4e1a-b614-f7cf43803f05")
-	)
-	(wire
-		(pts
 			(xy 369.57 400.05) (xy 374.65 400.05)
 		)
 		(stroke
@@ -44089,6 +44212,16 @@
 			(type default)
 		)
 		(uuid "6bc2a05f-2987-45c9-999d-4dcc8e558575")
+	)
+	(wire
+		(pts
+			(xy 582.93 433.07) (xy 585.47 433.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bc41a6d-b049-4066-9ba4-5584d579100b")
 	)
 	(wire
 		(pts
@@ -44552,7 +44685,7 @@
 	)
 	(wire
 		(pts
-			(xy 692.15 433.07) (xy 694.69 433.07)
+			(xy 711.2 433.07) (xy 713.74 433.07)
 		)
 		(stroke
 			(width 0)
@@ -45169,16 +45302,6 @@
 			(type default)
 		)
 		(uuid "78715286-6bb2-42f3-959a-aefca28fef69")
-	)
-	(wire
-		(pts
-			(xy 422.91 26.67) (xy 422.91 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "787ef103-0b32-4793-98b6-14c86aa615cf")
 	)
 	(wire
 		(pts
@@ -46072,7 +46195,7 @@
 	)
 	(wire
 		(pts
-			(xy 660.4 439.42) (xy 660.4 441.96)
+			(xy 679.45 439.42) (xy 679.45 441.96)
 		)
 		(stroke
 			(width 0)
@@ -46812,7 +46935,7 @@
 	)
 	(wire
 		(pts
-			(xy 670.56 449.58) (xy 673.1 449.58)
+			(xy 689.61 449.58) (xy 692.15 449.58)
 		)
 		(stroke
 			(width 0)
@@ -47032,7 +47155,7 @@
 	)
 	(wire
 		(pts
-			(xy 688.34 449.58) (xy 683.26 449.58)
+			(xy 707.39 449.58) (xy 702.31 449.58)
 		)
 		(stroke
 			(width 0)
@@ -47382,7 +47505,7 @@
 	)
 	(wire
 		(pts
-			(xy 401.32 24.13) (xy 400.05 24.13)
+			(xy 577.85 445.77) (xy 576.58 445.77)
 		)
 		(stroke
 			(width 0)
@@ -47482,7 +47605,7 @@
 	)
 	(wire
 		(pts
-			(xy 681.99 433.07) (xy 678.18 433.07)
+			(xy 701.04 433.07) (xy 697.23 433.07)
 		)
 		(stroke
 			(width 0)
@@ -47502,7 +47625,7 @@
 	)
 	(wire
 		(pts
-			(xy 642.62 436.88) (xy 645.16 436.88)
+			(xy 661.67 436.88) (xy 664.21 436.88)
 		)
 		(stroke
 			(width 0)
@@ -48262,7 +48385,7 @@
 	)
 	(wire
 		(pts
-			(xy 678.18 439.42) (xy 678.18 443.23)
+			(xy 697.23 439.42) (xy 697.23 443.23)
 		)
 		(stroke
 			(width 0)
@@ -48862,7 +48985,7 @@
 	)
 	(wire
 		(pts
-			(xy 657.86 433.07) (xy 678.18 433.07)
+			(xy 676.91 433.07) (xy 697.23 433.07)
 		)
 		(stroke
 			(width 0)
@@ -49192,7 +49315,7 @@
 	)
 	(wire
 		(pts
-			(xy 636.27 430.53) (xy 638.81 430.53)
+			(xy 655.32 430.53) (xy 657.86 430.53)
 		)
 		(stroke
 			(width 0)
@@ -50422,16 +50545,6 @@
 	)
 	(wire
 		(pts
-			(xy 422.91 30.48) (xy 424.18 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb97314d-4222-4b36-b096-2dadfec648c0")
-	)
-	(wire
-		(pts
 			(xy 240.03 200.66) (xy 236.22 200.66)
 		)
 		(stroke
@@ -50522,7 +50635,7 @@
 	)
 	(wire
 		(pts
-			(xy 657.86 433.07) (xy 657.86 436.88)
+			(xy 676.91 433.07) (xy 676.91 436.88)
 		)
 		(stroke
 			(width 0)
@@ -51222,7 +51335,7 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 34.29) (xy 415.29 34.29)
+			(xy 593.09 455.93) (xy 591.82 455.93)
 		)
 		(stroke
 			(width 0)
@@ -53372,6 +53485,16 @@
 	)
 	(wire
 		(pts
+			(xy 615.95 431.8) (xy 618.49 431.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e010a218-52bd-4ee6-8ff7-c349068eb037")
+	)
+	(wire
+		(pts
 			(xy 515.62 421.64) (xy 520.7 421.64)
 		)
 		(stroke
@@ -53412,7 +53535,7 @@
 	)
 	(wire
 		(pts
-			(xy 646.43 430.53) (xy 648.97 430.53)
+			(xy 665.48 430.53) (xy 668.02 430.53)
 		)
 		(stroke
 			(width 0)
@@ -53802,7 +53925,7 @@
 	)
 	(wire
 		(pts
-			(xy 689.61 433.07) (xy 692.15 433.07)
+			(xy 708.66 433.07) (xy 711.2 433.07)
 		)
 		(stroke
 			(width 0)
@@ -54392,7 +54515,7 @@
 	)
 	(wire
 		(pts
-			(xy 632.46 436.88) (xy 635 436.88)
+			(xy 651.51 436.88) (xy 654.05 436.88)
 		)
 		(stroke
 			(width 0)
@@ -54772,7 +54895,7 @@
 	)
 	(wire
 		(pts
-			(xy 424.18 34.29) (xy 426.72 34.29)
+			(xy 600.71 455.93) (xy 603.25 455.93)
 		)
 		(stroke
 			(width 0)
@@ -54859,16 +54982,6 @@
 			(type default)
 		)
 		(uuid "f44dbc56-b7e3-49d3-818b-da87192901c1")
-	)
-	(wire
-		(pts
-			(xy 424.18 30.48) (xy 424.18 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4521395-b01c-4510-b6a5-8feb56ff5c59")
 	)
 	(wire
 		(pts
@@ -55182,7 +55295,7 @@
 	)
 	(wire
 		(pts
-			(xy 401.32 24.13) (xy 401.32 26.67)
+			(xy 577.85 445.77) (xy 577.85 448.31)
 		)
 		(stroke
 			(width 0)
@@ -55602,7 +55715,7 @@
 	)
 	(wire
 		(pts
-			(xy 641.35 439.42) (xy 645.16 439.42)
+			(xy 660.4 439.42) (xy 664.21 439.42)
 		)
 		(stroke
 			(width 0)
@@ -55742,7 +55855,7 @@
 	)
 	(wire
 		(pts
-			(xy 702.31 433.07) (xy 712.47 433.07)
+			(xy 721.36 433.07) (xy 731.52 433.07)
 		)
 		(stroke
 			(width 0)
@@ -56331,7 +56444,7 @@
 		(uuid "0ff96884-419f-4136-82d7-543760911233")
 	)
 	(label "HFL_K"
-		(at 709.93 438.15 180)
+		(at 728.98 438.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56721,7 +56834,7 @@
 		(uuid "207caf26-87e9-407a-8e63-c0bbb1e8051a")
 	)
 	(label "HELM_FAIL_LED"
-		(at 632.46 436.88 180)
+		(at 651.51 436.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56931,7 +57044,7 @@
 		(uuid "2aa4b359-7072-4ede-ac09-2a410d187340")
 	)
 	(label "HFL_A"
-		(at 648.97 430.53 0)
+		(at 668.02 430.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56990,6 +57103,16 @@
 		)
 		(uuid "2cdc8c92-dcde-4e19-8005-bd09187a98dc")
 	)
+	(label "SPEAKER_NEG"
+		(at 615.95 436.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2d04fcb6-1147-4108-b71d-e4ab6dea0d94")
+	)
 	(label "BRIGHTNESS_POT_PLUG"
 		(at 494.03 185.42 180)
 		(effects
@@ -57001,7 +57124,7 @@
 		(uuid "2d976221-28de-468a-b4a5-c2d3ee1d579c")
 	)
 	(label "HFL_K"
-		(at 626.11 430.53 180)
+		(at 645.16 430.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57131,7 +57254,7 @@
 		(uuid "31de0c0b-88f4-4250-af6d-3fb175c3c786")
 	)
 	(label "SPEAKER_OUT"
-		(at 392.43 20.32 0)
+		(at 568.96 441.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57429,6 +57552,16 @@
 			(justify left bottom)
 		)
 		(uuid "3d534451-931e-42a5-a705-05ab985d75e4")
+	)
+	(label "SPEAKER_NEG"
+		(at 600.71 447.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ee03dc7-f063-4f5a-a625-b00a199ef8ac")
 	)
 	(label "THROTTLE_PORT_POT_PLUG"
 		(at 429.26 135.89 180)
@@ -57729,6 +57862,16 @@
 			(justify right bottom)
 		)
 		(uuid "4bd754c2-db7b-4c4a-b5b6-264bf8e1c477")
+	)
+	(label "SPEAKER_NEG"
+		(at 582.93 433.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4be93bef-40cb-4313-a514-61d4f44f2cfd")
 	)
 	(label "THROTTLE_PORT_POT_PLUG"
 		(at 417.83 146.05 180)
@@ -58411,7 +58554,7 @@
 		(uuid "6aee8514-b598-42af-99a3-02f97c17d550")
 	)
 	(label "HFL_A"
-		(at 709.93 433.07 180)
+		(at 728.98 433.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -61561,7 +61704,7 @@
 		(uuid "fc16dfce-5d92-4ff3-8d91-3299fc596ba4")
 	)
 	(label "HFL_K"
-		(at 670.56 449.58 180)
+		(at 689.61 449.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -62272,6 +62415,99 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022112032")
+		(at 623.57 434.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02375d73-40e7-46b3-a9ba-c2000d3b9c7b")
+		(property "Reference" "HDR32"
+			(at 623.57 429.006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022112032"
+			(at 623.57 439.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mr-stuff:Molex 0022112032"
+			(at 623.57 448.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112032_sd.pdf"
+			(at 623.824 443.992 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 3 position 0.100\" (2.54mm)"
+			(at 623.57 441.706 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022112032"
+			(at 623.57 446.278 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b36aa90c-ceb8-4b8e-8cf0-30f7eed21567")
+		)
+		(pin "1"
+			(uuid "d6835d97-5a66-4785-8980-4ba0be0013bd")
+		)
+		(pin "3"
+			(uuid "fe4f2a74-b6e5-4c01-a5f8-b214e68774df")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "HDR32")
 					(unit 1)
 				)
 			)
@@ -63584,99 +63820,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Molex 0022112032")
-		(at 420.37 21.59 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "05d30a99-6767-46d9-bbf1-ed37f2fc05c0")
-		(property "Reference" "HDR32"
-			(at 420.37 17.018 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0022112032"
-			(at 420.37 19.05 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Molex 0022112032"
-			(at 434.34 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112032_sd.pdf"
-			(at 430.022 21.336 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Through Hole 3 position 0.100\" (2.54mm)"
-			(at 427.736 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Molex 0022112032"
-			(at 432.308 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8b0ac9ff-051a-4bf5-a8a7-f28bb6b67377")
-		)
-		(pin "1"
-			(uuid "ae474eed-562e-4876-a1dd-85c71c235e4e")
-		)
-		(pin "3"
-			(uuid "5490e826-6c72-43cc-aa80-2294900fd0e9")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "HDR32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 SL005")
 		(at 904.24 267.97 0)
 		(unit 1)
@@ -64602,7 +64745,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
-		(at 707.39 457.2 0)
+		(at 726.44 457.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -64612,7 +64755,7 @@
 		(dnp no)
 		(uuid "08e5eb94-cb12-43c5-992a-9c4b0afa8b32")
 		(property "Reference" "PIN46"
-			(at 701.802 457.2 0)
+			(at 720.852 457.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64622,7 +64765,7 @@
 			)
 		)
 		(property "Value" "0008550102"
-			(at 716.026 457.2 0)
+			(at 735.076 457.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64632,7 +64775,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 707.39 475.742 0)
+			(at 726.44 475.742 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64643,7 +64786,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
-			(at 707.39 468.376 0)
+			(at 726.44 468.376 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64654,7 +64797,7 @@
 			)
 		)
 		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
-			(at 707.39 463.55 0)
+			(at 726.44 463.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64665,7 +64808,7 @@
 			)
 		)
 		(property "Part" "Molex 0008550102"
-			(at 707.39 470.916 0)
+			(at 726.44 470.916 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64676,7 +64819,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
-			(at 707.39 466.09 0)
+			(at 726.44 466.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79039,7 +79182,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 688.34 453.39 0)
+		(at 707.39 453.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -79049,7 +79192,7 @@
 		(dnp no)
 		(uuid "2fb6a3d0-d579-48f5-9637-605a9a4dd375")
 		(property "Reference" "#PWR0378"
-			(at 688.34 459.74 0)
+			(at 707.39 459.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79060,7 +79203,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 688.34 457.2 0)
+			(at 707.39 457.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79070,7 +79213,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 688.34 453.39 0)
+			(at 707.39 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79081,7 +79224,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 688.34 453.39 0)
+			(at 707.39 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79092,7 +79235,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 688.34 453.39 0)
+			(at 707.39 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80477,7 +80620,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 660.4 441.96 0)
+		(at 679.45 441.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -80487,7 +80630,7 @@
 		(dnp no)
 		(uuid "340e3395-2214-4900-b684-6ffc25724f2c")
 		(property "Reference" "#PWR0377"
-			(at 660.4 448.31 0)
+			(at 679.45 448.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80498,7 +80641,7 @@
 			)
 		)
 		(property "Value" "GND_SHIP"
-			(at 660.4 445.77 0)
+			(at 679.45 445.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80508,7 +80651,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 660.4 441.96 0)
+			(at 679.45 441.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80519,7 +80662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 660.4 441.96 0)
+			(at 679.45 441.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80530,7 +80673,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 660.4 441.96 0)
+			(at 679.45 441.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81249,6 +81392,101 @@
 		)
 	)
 	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 615.95 457.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3808cba0-49f6-48ae-b6b3-c23a8345844d")
+		(property "Reference" "PIN48"
+			(at 610.108 457.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 624.84 457.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 615.95 475.742 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 615.95 468.376 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 615.95 463.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 615.95 470.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 615.95 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1M00-HP")
 		(at 424.18 195.58 0)
 		(unit 1)
@@ -81605,7 +81843,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 641.35 439.42 0)
+		(at 660.4 439.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -81615,7 +81853,7 @@
 		(dnp no)
 		(uuid "39f9fb87-6f8d-4246-b43d-ffbdc7ac4567")
 		(property "Reference" "#PWR0376"
-			(at 641.35 445.77 0)
+			(at 660.4 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81626,7 +81864,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 641.35 443.23 0)
+			(at 660.4 443.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -81636,7 +81874,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 641.35 439.42 0)
+			(at 660.4 439.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81647,7 +81885,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 641.35 439.42 0)
+			(at 660.4 439.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81658,7 +81896,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 641.35 439.42 0)
+			(at 660.4 439.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82182,7 +82420,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 411.48 24.13 0)
+		(at 588.01 445.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -82192,7 +82430,7 @@
 		(dnp no)
 		(uuid "3bc6a9a1-db0e-4d2f-bdd8-21f269b5570a")
 		(property "Reference" "#PWR0238"
-			(at 411.48 30.48 0)
+			(at 588.01 452.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82203,7 +82441,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 411.48 27.94 0)
+			(at 588.01 449.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -82213,7 +82451,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 411.48 24.13 0)
+			(at 588.01 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82224,7 +82462,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 411.48 24.13 0)
+			(at 588.01 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82235,7 +82473,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 411.48 24.13 0)
+			(at 588.01 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83631,6 +83869,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "TVS3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0022013037")
+		(at 623.57 447.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3f5323b4-3d04-40a2-9850-b87686cea3d9")
+		(property "Reference" "PLG27"
+			(at 623.57 445.008 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0022013037"
+			(at 623.57 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 623.57 465.582 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022013037_sd.pdf"
+			(at 623.57 458.216 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
+			(at 623.57 453.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0022013037"
+			(at 623.57 460.756 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022112032"
+			(at 623.57 455.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PLG27")
 					(unit 1)
 				)
 			)
@@ -86552,6 +86885,101 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Molex 0008550102")
+		(at 615.95 454.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "46be5d5d-96db-4425-8c6e-c6cda7c269df")
+		(property "Reference" "PIN47"
+			(at 610.362 454.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0008550102"
+			(at 624.84 454.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 615.95 473.202 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
+			(at 615.95 465.836 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
+			(at 615.95 461.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Molex 0008550102"
+			(at 615.95 468.376 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
+			(at 615.95 463.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "PIN47")
 					(unit 1)
 				)
 			)
@@ -91613,7 +92041,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 BR005")
-		(at 632.46 448.31 0)
+		(at 651.51 448.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -91623,7 +92051,7 @@
 		(dnp no)
 		(uuid "548731d9-4f81-4e45-a7e6-063d7cd50a52")
 		(property "Reference" "WR45"
-			(at 625.094 448.31 0)
+			(at 644.144 448.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -91633,7 +92061,7 @@
 			)
 		)
 		(property "Value" "AZ221934 BR005"
-			(at 645.668 448.31 0)
+			(at 664.718 448.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -91643,7 +92071,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 632.46 466.852 0)
+			(at 651.51 466.852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91654,7 +92082,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
-			(at 632.46 454.66 0)
+			(at 651.51 454.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91665,7 +92093,7 @@
 			)
 		)
 		(property "Description" "22 AWG Hook-Up Wire 19/34 Brown 600V 100.0' (30.5m)"
-			(at 632.46 452.374 0)
+			(at 651.51 452.374 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91676,7 +92104,7 @@
 			)
 		)
 		(property "Part" "Alpha Wire AZ221934 BR005"
-			(at 632.46 457.2 0)
+			(at 651.51 457.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91687,7 +92115,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 632.46 459.232 0)
+			(at 651.51 459.232 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94298,6 +94726,83 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "HDR3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 582.93 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e819704-c880-4723-9773-23b193cbab57")
+		(property "Reference" "#PWR0426"
+			(at 582.93 434.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 582.93 426.974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 582.93 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 582.93 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 582.93 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4dadac0-41fe-4496-a4b3-939b176876eb")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0426")
 					(unit 1)
 				)
 			)
@@ -97310,7 +97815,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Nexperia PZU15B2,115")
-		(at 669.29 439.42 180)
+		(at 688.34 439.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -97320,7 +97825,7 @@
 		(dnp no)
 		(uuid "6661a185-9ffa-432e-94a7-9664f7e63165")
 		(property "Reference" "ZD7"
-			(at 669.29 436.88 0)
+			(at 688.34 436.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -97330,7 +97835,7 @@
 			)
 		)
 		(property "Value" "PZU15B2,115"
-			(at 669.29 441.96 0)
+			(at 688.34 441.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -97340,7 +97845,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Nexperia PZU15"
-			(at 669.29 430.53 0)
+			(at 688.34 430.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97351,7 +97856,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PZUXB_SER.pdf"
-			(at 669.29 432.562 0)
+			(at 688.34 432.562 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97362,7 +97867,7 @@
 			)
 		)
 		(property "Description" "Zener Diode 15 V 310 mW ±2% Surface Mount SOD-323F"
-			(at 669.29 434.594 0)
+			(at 688.34 434.594 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97373,7 +97878,7 @@
 			)
 		)
 		(property "Part" "Nexperia PZU15B2,115"
-			(at 669.29 428.498 0)
+			(at 688.34 428.498 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98366,7 +98871,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT100K-HP")
-		(at 685.8 433.07 180)
+		(at 704.85 433.07 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -98376,7 +98881,7 @@
 		(dnp no)
 		(uuid "69678837-4c61-445d-a857-94be828e96f3")
 		(property "Reference" "R146"
-			(at 685.8 433.07 0)
+			(at 704.85 433.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98386,7 +98891,7 @@
 			)
 		)
 		(property "Value" "100kR"
-			(at 685.8 431.038 0)
+			(at 704.85 431.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98396,7 +98901,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 687.578 433.07 0)
+			(at 706.628 433.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98407,7 +98912,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 685.8 433.07 0)
+			(at 704.85 433.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98418,7 +98923,7 @@
 			)
 		)
 		(property "Description" "100 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 685.8 433.07 0)
+			(at 704.85 433.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98429,7 +98934,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT100K-HP"
-			(at 685.8 433.07 0)
+			(at 704.85 433.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99977,7 +100482,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Kingbright WP383SURDTK")
-		(at 632.46 430.53 0)
+		(at 651.51 430.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -99988,7 +100493,7 @@
 		(fields_autoplaced yes)
 		(uuid "6ee0e004-5716-4d17-b3ef-c3c05f1522db")
 		(property "Reference" "LED1"
-			(at 630.8682 426.72 0)
+			(at 649.9182 426.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -99998,7 +100503,7 @@
 			)
 		)
 		(property "Value" "WP383SURDTK"
-			(at 632.46 433.07 0)
+			(at 651.51 433.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100009,7 +100514,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Kingbright WP383SURDTK"
-			(at 632.46 440.944 0)
+			(at 651.51 440.944 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100020,7 +100525,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/WP383SURDTK.pdf"
-			(at 632.46 443.23 0)
+			(at 651.51 443.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100031,7 +100536,7 @@
 			)
 		)
 		(property "Description" "Red 630nm LED Indication - Discrete 1.95V Radial 2.5 x 5mm rectangular"
-			(at 632.46 438.912 0)
+			(at 651.51 438.912 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100042,7 +100547,7 @@
 			)
 		)
 		(property "Part" "Kingbright WP383SURDTK"
-			(at 632.46 436.88 0)
+			(at 651.51 436.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101504,7 +102009,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 420.37 34.29 180)
+		(at 596.9 455.93 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -101514,7 +102019,7 @@
 		(dnp no)
 		(uuid "735da24e-663a-401b-8880-fc62d3a1ff1b")
 		(property "Reference" "SD1"
-			(at 420.624 31.75 0)
+			(at 597.154 453.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -101524,7 +102029,7 @@
 			)
 		)
 		(property "Value" "1N5822RL"
-			(at 420.37 37.084 0)
+			(at 596.9 458.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -101534,7 +102039,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:STM 1N5822RL"
-			(at 420.37 34.29 0)
+			(at 596.9 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101545,7 +102050,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d8/3f/72/85/bc/90/4e/f7/CD00001626.pdf/files/CD00001626.pdf/jcr:content/translations/en.CD00001626.pdf"
-			(at 420.37 34.29 0)
+			(at 596.9 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101556,7 +102061,7 @@
 			)
 		)
 		(property "Description" "Schottky diode 40 V 3A Through Hole DO-201AD"
-			(at 420.37 34.29 0)
+			(at 596.9 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102093,7 +102598,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
-		(at 638.81 436.88 180)
+		(at 657.86 436.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -102103,7 +102608,7 @@
 		(dnp no)
 		(uuid "747a72eb-414a-4396-9862-6cd31ff47e48")
 		(property "Reference" "R127"
-			(at 638.81 436.88 0)
+			(at 657.86 436.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -102113,7 +102618,7 @@
 			)
 		)
 		(property "Value" "1kR"
-			(at 638.81 434.848 0)
+			(at 657.86 434.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -102123,7 +102628,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 638.81 435.102 0)
+			(at 657.86 435.102 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102134,7 +102639,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 638.81 436.88 0)
+			(at 657.86 436.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102145,7 +102650,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 638.81 436.88 0)
+			(at 657.86 436.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102156,7 +102661,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT1K00-HP"
-			(at 638.81 436.88 0)
+			(at 657.86 436.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104196,7 +104701,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:DMN6075S")
-		(at 401.32 31.75 270)
+		(at 577.85 453.39 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -104206,7 +104711,7 @@
 		(dnp no)
 		(uuid "79db17d7-c5ed-400b-aefd-ea304ac47c07")
 		(property "Reference" "Q7"
-			(at 398.78 29.718 90)
+			(at 575.31 451.358 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -104216,7 +104721,7 @@
 			)
 		)
 		(property "Value" "DMN6075S"
-			(at 401.32 37.592 90)
+			(at 577.85 459.232 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -104226,7 +104731,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 399.415 36.83 0)
+			(at 575.945 458.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104239,7 +104744,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN6075SQ.pdf"
-			(at 397.51 36.83 0)
+			(at 574.04 458.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104251,7 +104756,7 @@
 			)
 		)
 		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
-			(at 401.32 31.75 0)
+			(at 577.85 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106780,7 +107285,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT4K70-HP")
-		(at 698.5 433.07 0)
+		(at 717.55 433.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -106790,7 +107295,7 @@
 		(dnp no)
 		(uuid "7fb575a8-a7c4-47c1-9267-87d1241fe77f")
 		(property "Reference" "R147"
-			(at 698.5 433.07 0)
+			(at 717.55 433.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -106800,7 +107305,7 @@
 			)
 		)
 		(property "Value" "4.7kR"
-			(at 698.5 431.038 0)
+			(at 717.55 431.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -106810,7 +107315,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 698.5 442.468 0)
+			(at 717.55 442.468 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106821,7 +107326,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 698.5 444.754 0)
+			(at 717.55 444.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106832,7 +107337,7 @@
 			)
 		)
 		(property "Description" "4.7 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 698.5 440.182 0)
+			(at 717.55 440.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106843,7 +107348,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT4K70-HP"
-			(at 698.5 437.896 0)
+			(at 717.55 437.896 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107669,7 +108174,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 392.43 34.29 0)
+		(at 568.96 455.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -107679,7 +108184,7 @@
 		(dnp no)
 		(uuid "8299a8c8-b817-451f-95c7-d3c77fda6993")
 		(property "Reference" "#PWR0231"
-			(at 392.43 40.64 0)
+			(at 568.96 462.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107690,7 +108195,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 392.43 38.1 0)
+			(at 568.96 459.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -107700,7 +108205,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 392.43 34.29 0)
+			(at 568.96 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107711,7 +108216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 392.43 34.29 0)
+			(at 568.96 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107722,7 +108227,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 392.43 34.29 0)
+			(at 568.96 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115440,7 +115945,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Alpha Wire AZ221934 YL005")
-		(at 632.46 450.85 0)
+		(at 651.51 450.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -115450,7 +115955,7 @@
 		(dnp no)
 		(uuid "974d7f17-aafe-4b4d-aca1-b141e38c5cfa")
 		(property "Reference" "WR46"
-			(at 625.094 450.85 0)
+			(at 644.144 450.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -115460,7 +115965,7 @@
 			)
 		)
 		(property "Value" "AZ221934 YL005"
-			(at 645.414 450.85 0)
+			(at 664.464 450.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -115470,7 +115975,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 632.46 469.392 0)
+			(at 651.51 469.392 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115481,7 +115986,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.alphawire.com/products/wire/hook-up-wire/premium/az221934/"
-			(at 632.46 457.2 0)
+			(at 651.51 457.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115492,7 +115997,7 @@
 			)
 		)
 		(property "Description" "22 AWG Hook-Up Wire 19/34 Yellow 600V 100.0' (30.5m)"
-			(at 632.46 454.914 0)
+			(at 651.51 454.914 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115503,7 +116008,7 @@
 			)
 		)
 		(property "Part" "Alpha Wire AZ221934 YL005"
-			(at 632.46 459.74 0)
+			(at 651.51 459.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115514,7 +116019,7 @@
 			)
 		)
 		(property "Length" "100mm"
-			(at 632.46 461.772 0)
+			(at 651.51 461.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118633,7 +119138,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0022112032")
-		(at 717.55 435.61 0)
+		(at 736.6 435.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -118643,7 +119148,7 @@
 		(dnp no)
 		(uuid "a0c00583-a2da-4c80-bcef-c353e206a430")
 		(property "Reference" "HDR30"
-			(at 717.55 430.276 0)
+			(at 736.6 430.276 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -118653,7 +119158,7 @@
 			)
 		)
 		(property "Value" "0022112032"
-			(at 717.55 440.69 0)
+			(at 736.6 440.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -118663,7 +119168,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Molex 0022112032"
-			(at 717.55 449.58 0)
+			(at 736.6 449.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118674,7 +119179,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022112032_sd.pdf"
-			(at 717.804 445.262 0)
+			(at 736.854 445.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118685,7 +119190,7 @@
 			)
 		)
 		(property "Description" "Connector Header Through Hole 3 position 0.100\" (2.54mm)"
-			(at 717.55 442.976 0)
+			(at 736.6 442.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118696,7 +119201,7 @@
 			)
 		)
 		(property "Part" "Molex 0022112032"
-			(at 717.55 447.548 0)
+			(at 736.6 447.548 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -123373,7 +123878,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 692.15 431.8 0)
+		(at 711.2 431.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -123383,7 +123888,7 @@
 		(dnp no)
 		(uuid "aede210c-8697-421e-a824-8105b9358f08")
 		(property "Reference" "#PWR0247"
-			(at 692.15 435.61 0)
+			(at 711.2 435.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -123394,7 +123899,7 @@
 			)
 		)
 		(property "Value" "V_RAW"
-			(at 692.15 427.99 0)
+			(at 711.2 427.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -123404,7 +123909,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 692.15 431.8 0)
+			(at 711.2 431.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -123415,7 +123920,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 692.15 431.8 0)
+			(at 711.2 431.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -123426,7 +123931,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 692.15 431.8 0)
+			(at 711.2 431.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -127749,7 +128254,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0008550102")
-		(at 707.39 454.66 0)
+		(at 726.44 454.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -127759,7 +128264,7 @@
 		(dnp no)
 		(uuid "baa6a17d-f509-411d-839c-26c00abb4c30")
 		(property "Reference" "PIN45"
-			(at 702.056 454.66 0)
+			(at 721.106 454.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -127769,7 +128274,7 @@
 			)
 		)
 		(property "Value" "0008550102"
-			(at 716.026 454.66 0)
+			(at 735.076 454.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -127779,7 +128284,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 707.39 473.202 0)
+			(at 726.44 473.202 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -127790,7 +128295,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/08550102?display=pdf"
-			(at 707.39 465.836 0)
+			(at 726.44 465.836 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -127801,7 +128306,7 @@
 			)
 		)
 		(property "Description" "Non-Gendered Contact Gold (0.38µm) 22-30 AWG Crimp"
-			(at 707.39 461.01 0)
+			(at 726.44 461.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -127812,7 +128317,7 @@
 			)
 		)
 		(property "Part" "Molex 0008550102"
-			(at 707.39 468.376 0)
+			(at 726.44 468.376 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -127823,7 +128328,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022013037 (3x 0008550102 per)"
-			(at 707.39 463.55 0)
+			(at 726.44 463.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -130138,7 +130643,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Vishay VOLA617A")
-		(at 651.51 438.15 0)
+		(at 670.56 438.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -130148,7 +130653,7 @@
 		(dnp no)
 		(uuid "bf7d613b-172f-4fdd-8976-654f1c738cd4")
 		(property "Reference" "OI15"
-			(at 651.51 434.594 0)
+			(at 670.56 434.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -130158,7 +130663,7 @@
 			)
 		)
 		(property "Value" "VOLA617A"
-			(at 651.51 441.96 0)
+			(at 670.56 441.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -130168,7 +130673,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Vishay VOLA617A"
-			(at 651.51 450.85 0)
+			(at 670.56 450.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -130180,7 +130685,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-			(at 651.51 448.564 0)
+			(at 670.56 448.564 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -130191,7 +130696,7 @@
 			)
 		)
 		(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-			(at 651.51 446.532 0)
+			(at 670.56 446.532 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -130202,7 +130707,7 @@
 			)
 		)
 		(property "Part" "Vishay VOLA617A-8X001T"
-			(at 651.51 444.5 0)
+			(at 670.56 444.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131294,7 +131799,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 426.72 34.29 0)
+		(at 603.25 455.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -131304,7 +131809,7 @@
 		(dnp no)
 		(uuid "c16b51c4-fd0b-422c-ac82-1e5324aa093c")
 		(property "Reference" "#PWR0254"
-			(at 426.72 38.1 0)
+			(at 603.25 459.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131315,7 +131820,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 426.72 30.734 0)
+			(at 603.25 452.374 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -131325,7 +131830,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 426.72 34.29 0)
+			(at 603.25 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131336,7 +131841,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 426.72 34.29 0)
+			(at 603.25 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -131347,7 +131852,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 426.72 34.29 0)
+			(at 603.25 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -134869,7 +135374,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Diodes Inc DMN6075SQ-13")
-		(at 678.18 448.31 90)
+		(at 697.23 448.31 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -134880,7 +135385,7 @@
 		(dnp no)
 		(uuid "cbbd2787-fa35-4437-b07f-7fbfb9c10af5")
 		(property "Reference" "NFET1"
-			(at 678.942 444.754 90)
+			(at 697.992 444.754 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -134891,7 +135396,7 @@
 			)
 		)
 		(property "Value" "DMN6075SQ-13"
-			(at 678.18 452.882 90)
+			(at 697.23 452.882 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -134901,7 +135406,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Diodes Inc DMN6075"
-			(at 695.96 448.31 0)
+			(at 715.01 448.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -134912,7 +135417,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN6075SQ.pdf"
-			(at 691.134 448.31 0)
+			(at 710.184 448.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -134923,7 +135428,7 @@
 			)
 		)
 		(property "Description" "N-Channel 60 V 2A (Ta) 800mW (Ta) Surface Mount SOT-23-3"
-			(at 698.246 448.31 0)
+			(at 717.296 448.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -134934,7 +135439,7 @@
 			)
 		)
 		(property "Part" "Diodes Inc DMN6075SQ-13"
-			(at 693.674 448.056 0)
+			(at 712.724 448.056 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -135571,7 +136076,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 411.48 34.29 270)
+		(at 588.01 455.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -135581,7 +136086,7 @@
 		(dnp no)
 		(uuid "cc5b259e-2ae7-4201-b147-f6b88919761b")
 		(property "Reference" "R55"
-			(at 409.702 34.29 90)
+			(at 586.232 455.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -135592,7 +136097,7 @@
 			)
 		)
 		(property "Value" "20R"
-			(at 409.702 32.258 90)
+			(at 586.232 453.898 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -135603,7 +136108,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 411.48 32.512 90)
+			(at 588.01 454.152 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -135614,7 +136119,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
-			(at 411.48 34.29 0)
+			(at 588.01 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -135625,7 +136130,7 @@
 			)
 		)
 		(property "Description" "20 Ohms ±1% 1W Chip Resistor 2512 (6332 Metric) Automotive AEC-Q200, Moisture Resistant Thick Film"
-			(at 411.48 34.29 0)
+			(at 588.01 455.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -140136,7 +140641,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 406.4 24.13 180)
+		(at 582.93 445.77 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -140146,7 +140651,7 @@
 		(dnp no)
 		(uuid "d787e1c7-2322-45cd-b9b3-e43d5ccad8cf")
 		(property "Reference" "R54"
-			(at 406.4 24.13 0)
+			(at 582.93 445.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -140156,7 +140661,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 406.4 21.844 0)
+			(at 582.93 443.484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -140166,7 +140671,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 408.178 24.13 0)
+			(at 584.708 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -140177,7 +140682,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 406.4 24.13 0)
+			(at 582.93 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -140188,7 +140693,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 406.4 24.13 0)
+			(at 582.93 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -140199,7 +140704,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 406.4 24.13 0)
+			(at 582.93 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -142078,6 +142583,83 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0386")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 615.95 431.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbb7c922-6486-4ab8-9ce3-5a75d9ac36bf")
+		(property "Reference" "#PWR0427"
+			(at 615.95 435.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 615.95 428.244 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 615.95 431.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 615.95 431.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 615.95 431.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a88078d-346e-49a4-b462-fa4f7ad099e1")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "#PWR0427")
 					(unit 1)
 				)
 			)
@@ -144054,6 +144636,96 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mr-parts:Mallory PSR-40N08A05-JQ")
+		(at 590.55 431.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e148b1e3-09bb-459c-97cf-15455d5915b8")
+		(property "Reference" "SPR1"
+			(at 590.55 425.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PSR-40N08A05-JQ"
+			(at 590.55 438.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 590.55 436.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mspindy.com/spec-sheets/PSR-40N08A05-JQ.pdf"
+			(at 590.55 446.278 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "8 Ohms General Purpose Speaker 250 mW 500 Hz ~ 5 kHz Top Round"
+			(at 590.55 443.992 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "Mallory Sonalert PSR-40N08A05-JQ"
+			(at 590.55 441.452 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4135bf58-b2cc-4bc8-bb42-4945b2ff89ef")
+		)
+		(pin "2"
+			(uuid "b87c7b88-cd92-45b4-a6b2-42743e008ea8")
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(reference "SPR1")
 					(unit 1)
 				)
 			)
@@ -147336,7 +148008,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
-		(at 396.24 24.13 0)
+		(at 572.77 445.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -147346,7 +148018,7 @@
 		(dnp no)
 		(uuid "e822e944-512d-484b-abc3-f10d672f69c2")
 		(property "Reference" "R49"
-			(at 396.24 24.13 0)
+			(at 572.77 445.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -147356,7 +148028,7 @@
 			)
 		)
 		(property "Value" "1kR"
-			(at 396.24 22.098 0)
+			(at 572.77 443.738 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -147366,7 +148038,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 394.462 24.13 0)
+			(at 570.992 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -147377,7 +148049,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 396.24 24.13 0)
+			(at 572.77 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -147388,7 +148060,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 396.24 24.13 0)
+			(at 572.77 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -147399,7 +148071,7 @@
 			)
 		)
 		(property "Part" "Stackpole RMCA0805FT1K00-HP"
-			(at 396.24 24.13 0)
+			(at 572.77 445.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -148516,7 +149188,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:KOA Speer MF1/4DCT26A1001F")
-		(at 642.62 430.53 0)
+		(at 661.67 430.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -148526,7 +149198,7 @@
 		(dnp no)
 		(uuid "ebfd724f-720d-4b7c-b841-2e05d81d0cf0")
 		(property "Reference" "R148"
-			(at 642.62 430.53 0)
+			(at 661.67 430.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -148536,7 +149208,7 @@
 			)
 		)
 		(property "Value" "1kR"
-			(at 642.62 428.498 0)
+			(at 661.67 428.498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -148546,7 +149218,7 @@
 			)
 		)
 		(property "Footprint" "mr-stuff:KOA Speer MF14"
-			(at 642.62 439.928 0)
+			(at 661.67 439.928 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -148557,7 +149229,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.koaspeer.com/pdfs/MF-MFS-RK.pdf"
-			(at 642.62 442.214 0)
+			(at 661.67 442.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -148568,7 +149240,7 @@
 			)
 		)
 		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Through Hole Resistor Axial Automotive AEC-Q200 Metal Film"
-			(at 642.62 437.642 0)
+			(at 661.67 437.642 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -148579,7 +149251,7 @@
 			)
 		)
 		(property "Part" "KOA Speer MF1/4DCT26A1001F"
-			(at 642.62 435.356 0)
+			(at 661.67 435.356 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149892,7 +150564,7 @@
 	)
 	(symbol
 		(lib_id "mr-parts:Molex 0022013037")
-		(at 708.66 448.31 0)
+		(at 727.71 448.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -149902,7 +150574,7 @@
 		(dnp no)
 		(uuid "f05f9162-85f2-45d9-9a47-5fd621c3f2b3")
 		(property "Reference" "PLG26"
-			(at 708.66 446.278 0)
+			(at 727.71 446.278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -149912,7 +150584,7 @@
 			)
 		)
 		(property "Value" "0022013037"
-			(at 708.66 450.85 0)
+			(at 727.71 450.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -149922,7 +150594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 708.66 466.852 0)
+			(at 727.71 466.852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149933,7 +150605,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/022013037_sd.pdf"
-			(at 708.66 459.486 0)
+			(at 727.71 459.486 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149944,7 +150616,7 @@
 			)
 		)
 		(property "Description" "3 Position Rectangular Housing Connector Receptacle White 0.100\" (2.54mm)"
-			(at 708.66 454.66 0)
+			(at 727.71 454.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149955,7 +150627,7 @@
 			)
 		)
 		(property "Part" "Molex 0022013037"
-			(at 708.66 462.026 0)
+			(at 727.71 462.026 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149966,7 +150638,7 @@
 			)
 		)
 		(property "Note" "BoM Part to go with Molex 0022112032"
-			(at 708.66 457.2 0)
+			(at 727.71 457.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
