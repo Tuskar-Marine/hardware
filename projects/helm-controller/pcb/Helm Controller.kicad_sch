@@ -5194,241 +5194,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Bel Fuse 0679L0750-05"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at 0 2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "750mA"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Bel Fuse 0679L"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0679l-series.pdf"
-				(at 0 -4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "750 mA 125 V 125 V Fuse Board Mount (Cartridge Style Excluded) Surface Mount 2-SMD, Square End Block"
-				(at 0 -7.112 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Bel Fuse 0679L0750-05"
-				(at 0 -9.398 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Alt-Part" "Bel Fuse 0679L0750-01"
-				(at 0 -13.716 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "fuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*Fuse*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Bel Fuse 0679L0750-05_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.635 -0.635)
-					(mid -1.084 -0.449)
-					(end -1.27 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid -0.186 -0.449)
-					(end -0.635 -0.635)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.186 0.449)
-					(end 0.635 0.635)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.635 0.635)
-					(mid 1.084 0.449)
-					(end 1.27 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Bel Fuse 0679L0750-05_1_1"
-				(rectangle
-					(start -2.54 1.27)
-					(end 2.54 -1.27)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Diodes Inc AP7583AQ-50MP-13"
 			(pin_names
 				(offset 0.254)
@@ -13586,171 +13351,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Nichicon PCA1J470MCL1GS"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -0.762 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "47uF"
-				(at -2.54 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "mr-stuff:Nichicon PCA"
-				(at 0 -7.366 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pca.pdf"
-				(at 0 -13.462 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "47 µF 63 V Aluminum - Polymer Capacitors Radial, Can - SMD 28mOhm 4000 Hrs @ 125°C"
-				(at 0 -11.176 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "Nichicon PCA1J470MCL1GS"
-				(at 0 -9.652 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "Nichicon PCA1J470MCL1GS_0_1"
-				(polyline
-					(pts
-						(xy -2.794 -1.27) (xy -1.778 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 -1.778) (xy -2.286 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.508 -2.286)
-					(end -1.016 2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.508 2.286)
-					(end 1.016 -2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "Nichicon PCA1J470MCL1GS_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Onsemi SZMMBZ27VCLT1G"
 			(pin_names
 				(offset 1.016)
@@ -21274,141 +20874,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mr-parts:Tuskar Ziptie slot 4.5x2mm"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "ZT"
-				(at 0 2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:Tuskar Ziptie Slot 4.5x2mm"
-				(at 0 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Tuskar Ziptie slot 4.5x2mm_1_1"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 1)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(arc
-					(start -1.2701 -1.2701)
-					(mid -2.1681 -0.8981)
-					(end -2.5401 -0.0001)
-					(stroke
-						(width 1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.54 0)
-					(mid -2.168 0.898)
-					(end -1.27 1.27)
-					(stroke
-						(width 1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.2701 1.2701)
-					(mid 2.1681 0.8981)
-					(end 2.5401 0.0001)
-					(stroke
-						(width 1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.54 0)
-					(mid 2.168 -0.898)
-					(end 1.27 -1.27)
-					(stroke
-						(width 1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 1)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "mr-parts:Vishay NTCS0805E3103FHT"
 			(pin_names
 				(offset 0.254)
@@ -22042,470 +21507,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:WireSolderPoint - 1x02 - 2.5mm pitch x 1.0mm diameter"
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files no)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "E"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:WireSolderPoint - 1x02 - 2.5mm pitch x 1.0mm diameter"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder point for wire up to 0.34 mm² / 22 AWG"
-				(at 0 -4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "n/a"
-				(at 0 -8.382 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "WireSolderPoint - 1x02 - 2.5mm pitch x 1.0mm diameter_1_1"
-				(rectangle
-					(start -1.27 2.54)
-					(end 1.27 -2.54)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -0.635 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -0.635 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 1.27)
-					(radius 0.635)
-					(stroke
-						(width 0.5)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 255 1)
-					)
-				)
-				(circle
-					(center 0 -1.27)
-					(radius 0.635)
-					(stroke
-						(width 0.5)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 255 1)
-					)
-				)
-				(pin passive line
-					(at -3.81 1.27 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -1.27 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "mr-parts:WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter"
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files no)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "E"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "mr-stuff:WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder point for wire up to 0.34 mm² / 22 AWG"
-				(at 0 -7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "n/a"
-				(at 0 -12.192 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter_1_1"
-				(rectangle
-					(start -1.27 6.35)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 5.08) (xy -0.635 5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -0.635 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.635 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -5.08) (xy -0.635 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 5.08)
-					(radius 0.635)
-					(stroke
-						(width 0.5)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 255 1)
-					)
-				)
-				(circle
-					(center 0 2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.5)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 255 1)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.635)
-					(stroke
-						(width 0.5)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 255 1)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.5)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 255 1)
-					)
-				)
-				(circle
-					(center 0 -5.08)
-					(radius 0.635)
-					(stroke
-						(width 0.5)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 255 1)
-					)
-				)
-				(pin passive line
-					(at -3.81 5.08 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -5.08 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -24569,18 +23570,6 @@
 		(uuid "f849cc2b-2acb-429d-831c-f9cda361c944")
 	)
 	(rectangle
-		(start 473.71 12.7)
-		(end 574.04 111.76)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "fc33f6aa-393a-4b3d-9d26-483340743c74")
-	)
-	(rectangle
 		(start 632.46 12.7)
 		(end 701.04 85.09)
 		(stroke
@@ -24876,17 +23865,6 @@
 		)
 		(uuid "7be61260-e5c7-4215-8b3a-432e4f7474e2")
 	)
-	(text "NMEA2000"
-		(exclude_from_sim no)
-		(at 473.71 11.684 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84047107-4fbb-48ec-9f13-0800bd19726e")
-	)
 	(text "I^{2}C_SDA"
 		(exclude_from_sim no)
 		(at 755.65 27.178 0)
@@ -25058,17 +24036,6 @@
 			(justify left bottom)
 		)
 		(uuid "b7cdc90e-dd54-4c4c-93cc-64befdbcccf0")
-	)
-	(text "Notes:\n* BW1, BW2 and BW3 are fed by \"Breakwater\" MRGN-0020 Rev. A\n* V_RAW can be 9~16 VDC, from ship's 12V or the NMEA2000 bus\n  (installer's choice at Breakwater).\n* /BW_OK_MCU low is healthy, high is shorted BW MOSFET, broken wire,\n  failed detection circuit or loss of +5V_SHIP.\n  * Watch for high longer than 2000ms before triggering fault PGN.\n* /POWER_CYCLE_MCU, set high to trigger hard power cycle to reboot.\n  * Low or floating is supply on.\n  * Do NOT add a pull-up (including PA8's internal pull-up)!\n    It can turn Breakwater off and cause boot loops.\n* OI1 and OI2 isolate both signals. Only the _MCU side is 3.3V logic;\n  /BW_OK and /POWER_CYCLE are referenced to GND_SHIP."
-		(exclude_from_sim no)
-		(at 502.666 14.478 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "b9a3fc58-2c77-4e59-8f47-b53949992179")
 	)
 	(text "Motor Controller CAN Connections"
 		(exclude_from_sim no)
@@ -25416,12 +24383,6 @@
 		(uuid "0ca357d0-34b6-46af-96ec-69fea5bf0367")
 	)
 	(junction
-		(at 524.51 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d82ad1b-916e-4b3a-8ae3-025887355367")
-	)
-	(junction
 		(at 660.4 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -25704,18 +24665,6 @@
 		(uuid "4bca8b5a-4542-43ab-a6fe-952b6fdc5c68")
 	)
 	(junction
-		(at 530.86 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c61a43d-a611-4285-afbe-b9279a837d55")
-	)
-	(junction
-		(at 525.78 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "513f9bc0-a043-4021-bb2d-decc0b5fe6f0")
-	)
-	(junction
 		(at 631.19 326.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -25756,12 +24705,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b89afd1-789a-4432-b179-d50505be6954")
-	)
-	(junction
-		(at 525.78 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e17b593-814f-4d27-adce-9c7761d8429a")
 	)
 	(junction
 		(at 965.2 306.07)
@@ -25822,12 +24765,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "66660cb3-fb1c-4d4e-82cb-3fd4f066e449")
-	)
-	(junction
-		(at 483.87 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "690ebed9-0a7a-4c5c-b03a-647c457c05f5")
 	)
 	(junction
 		(at 1094.74 367.03)
@@ -25908,12 +24845,6 @@
 		(uuid "783f2084-5b6b-4407-afae-5f27cdc5ba81")
 	)
 	(junction
-		(at 490.22 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7885c01f-30e7-4704-bbaa-ff7ea0b7b8c6")
-	)
-	(junction
 		(at 844.55 405.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -25966,12 +24897,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80d8eb35-b67a-41e7-b93f-3d67f16156f7")
-	)
-	(junction
-		(at 528.32 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8257196a-54e3-42dc-a007-53197f004fc5")
 	)
 	(junction
 		(at 670.56 128.27)
@@ -26160,12 +25085,6 @@
 		(uuid "b3240e84-869d-4d43-b710-16ae38ac00b0")
 	)
 	(junction
-		(at 483.87 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4397d75-493c-48d0-b5c0-b13b0b8de7cd")
-	)
-	(junction
 		(at 1200.15 332.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -26262,12 +25181,6 @@
 		(uuid "c86a7702-7e0c-40f9-a8ce-a8bbe75a9451")
 	)
 	(junction
-		(at 482.6 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8929a35-cf83-410b-b41a-d01bce6f15f9")
-	)
-	(junction
 		(at 1094.74 377.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -26302,12 +25215,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf082b12-54ee-4025-8b58-e85662f3aa87")
-	)
-	(junction
-		(at 494.03 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d055a489-f95f-4108-8054-7fd3af384dd2")
 	)
 	(junction
 		(at 1176.02 377.19)
@@ -26538,22 +25445,10 @@
 		(uuid "f44d7c07-8600-42d0-8196-650c63c3511b")
 	)
 	(junction
-		(at 482.6 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f53314fa-7c1f-4196-9699-57cc7b8261fa")
-	)
-	(junction
 		(at 915.67 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7045f37-32a5-4fb2-81b0-399e7be5f7cf")
-	)
-	(junction
-		(at 524.51 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f765de37-09c9-45fe-a4ad-7f0bd1d8927e")
 	)
 	(junction
 		(at 694.69 342.9)
@@ -26842,16 +25737,6 @@
 			(type default)
 		)
 		(uuid "010642e8-15f1-4a26-bbcd-9e815d2422ba")
-	)
-	(wire
-		(pts
-			(xy 539.75 68.58) (xy 539.75 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "010ff192-4cc8-43e3-ad38-1e4a0f23671e")
 	)
 	(wire
 		(pts
@@ -27365,16 +26250,6 @@
 	)
 	(wire
 		(pts
-			(xy 539.75 68.58) (xy 525.78 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a2009fa-7c1b-41d1-9edf-2c8e10d8a297")
-	)
-	(wire
-		(pts
 			(xy 518.16 325.12) (xy 521.97 325.12)
 		)
 		(stroke
@@ -27665,16 +26540,6 @@
 	)
 	(wire
 		(pts
-			(xy 482.6 55.88) (xy 482.6 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10c1dd69-3761-4864-8a6f-d3259b7591a3")
-	)
-	(wire
-		(pts
 			(xy 1149.35 318.77) (xy 1151.89 318.77)
 		)
 		(stroke
@@ -27925,16 +26790,6 @@
 	)
 	(wire
 		(pts
-			(xy 496.57 99.06) (xy 499.11 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15ed2f24-02d4-4d3b-ae39-c1280dccb2ae")
-	)
-	(wire
-		(pts
 			(xy 783.59 403.86) (xy 783.59 414.02)
 		)
 		(stroke
@@ -28035,16 +26890,6 @@
 	)
 	(wire
 		(pts
-			(xy 527.05 80.01) (xy 524.51 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17bcb000-9a07-460b-9c9e-d003b2717a48")
-	)
-	(wire
-		(pts
 			(xy 664.21 57.15) (xy 670.56 57.15)
 		)
 		(stroke
@@ -28102,16 +26947,6 @@
 			(type default)
 		)
 		(uuid "18d95893-3e7a-4258-92c9-324bb8378d8d")
-	)
-	(wire
-		(pts
-			(xy 482.6 64.77) (xy 505.46 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19140fc8-482c-4477-9527-b97bfd2ef11c")
 	)
 	(wire
 		(pts
@@ -28445,16 +27280,6 @@
 	)
 	(wire
 		(pts
-			(xy 525.78 64.77) (xy 525.78 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e9dd594-de34-4d7b-8562-534a5d41aa7a")
-	)
-	(wire
-		(pts
 			(xy 617.22 325.12) (xy 617.22 327.66)
 		)
 		(stroke
@@ -28742,16 +27567,6 @@
 			(type default)
 		)
 		(uuid "230c97fb-5772-4038-8b07-b76f4664e6cc")
-	)
-	(wire
-		(pts
-			(xy 521.97 86.36) (xy 527.05 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2354808d-76a8-414e-b56e-2cf5ca6c6199")
 	)
 	(wire
 		(pts
@@ -29065,16 +27880,6 @@
 	)
 	(wire
 		(pts
-			(xy 490.22 41.91) (xy 490.22 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a1ef6ea-3250-4dbd-9c81-50715253f86e")
-	)
-	(wire
-		(pts
 			(xy 1106.17 340.36) (xy 1107.44 340.36)
 		)
 		(stroke
@@ -29345,16 +28150,6 @@
 	)
 	(wire
 		(pts
-			(xy 481.33 26.67) (xy 483.87 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ff34ce7-ce0a-46e8-a0c1-d5fd31b550ad")
-	)
-	(wire
-		(pts
 			(xy 495.3 505.46) (xy 505.46 505.46)
 		)
 		(stroke
@@ -29382,26 +28177,6 @@
 			(type default)
 		)
 		(uuid "304ef9b5-81eb-49ed-8ffa-54c7b77152a8")
-	)
-	(wire
-		(pts
-			(xy 524.51 101.6) (xy 527.05 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3078b8b9-3cd5-45f6-a574-837dd4d33d6a")
-	)
-	(wire
-		(pts
-			(xy 502.92 62.23) (xy 505.46 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "308d3275-0d90-4c9a-acfa-bf4811af5539")
 	)
 	(wire
 		(pts
@@ -29475,16 +28250,6 @@
 	)
 	(wire
 		(pts
-			(xy 523.24 59.69) (xy 530.86 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "320d56c0-f982-40f7-9216-c846bd982719")
-	)
-	(wire
-		(pts
 			(xy 1116.33 266.7) (xy 1116.33 265.43)
 		)
 		(stroke
@@ -29515,16 +28280,6 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 63.5) (xy 557.53 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "334122d6-43d3-4738-82ac-7122083ceb3e")
-	)
-	(wire
-		(pts
 			(xy 1173.48 53.34) (xy 1181.1 53.34)
 		)
 		(stroke
@@ -29542,16 +28297,6 @@
 			(type default)
 		)
 		(uuid "33b93da1-2fdb-4759-930a-eb6e61777a47")
-	)
-	(wire
-		(pts
-			(xy 481.33 39.37) (xy 483.87 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33edf575-9919-4c17-bbe0-e8aad5ed5048")
 	)
 	(wire
 		(pts
@@ -29662,16 +28407,6 @@
 			(type default)
 		)
 		(uuid "35d3879b-a532-4b34-a71e-88b0cf789cbe")
-	)
-	(wire
-		(pts
-			(xy 525.78 49.53) (xy 525.78 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3621c783-6ea1-4b2b-8746-ae8d2c41cfde")
 	)
 	(wire
 		(pts
@@ -30015,16 +28750,6 @@
 	)
 	(wire
 		(pts
-			(xy 554.99 68.58) (xy 557.53 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c94025d-1a15-496d-a330-f3b174c71fb8")
-	)
-	(wire
-		(pts
 			(xy 684.53 207.01) (xy 687.07 207.01)
 		)
 		(stroke
@@ -30285,16 +29010,6 @@
 	)
 	(wire
 		(pts
-			(xy 497.84 26.67) (xy 497.84 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "413fc3f1-b95a-4999-a655-06aa4b17cd6f")
-	)
-	(wire
-		(pts
 			(xy 863.6 407.67) (xy 863.6 410.21)
 		)
 		(stroke
@@ -30382,16 +29097,6 @@
 			(type default)
 		)
 		(uuid "4242a257-d666-4121-a080-97b4774cdc89")
-	)
-	(wire
-		(pts
-			(xy 532.13 59.69) (xy 530.86 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4275886f-b315-409c-8246-572848f53e16")
 	)
 	(wire
 		(pts
@@ -30575,16 +29280,6 @@
 	)
 	(wire
 		(pts
-			(xy 483.87 41.91) (xy 483.87 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46abaf38-c4cb-43d8-8349-cc2ec1eef120")
-	)
-	(wire
-		(pts
 			(xy 519.43 508) (xy 521.97 508)
 		)
 		(stroke
@@ -30602,16 +29297,6 @@
 			(type default)
 		)
 		(uuid "46f8ef33-9ed6-49df-93d0-a05f9cccaa5e")
-	)
-	(wire
-		(pts
-			(xy 530.86 59.69) (xy 530.86 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4710c24d-e31e-4325-8211-b961ad54804d")
 	)
 	(wire
 		(pts
@@ -30732,16 +29417,6 @@
 			(type default)
 		)
 		(uuid "48ffb029-5de8-4e98-b9a5-5bc4fa5c7319")
-	)
-	(wire
-		(pts
-			(xy 534.67 80.01) (xy 538.48 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49025178-44ff-4777-8d2d-7ca96630c64f")
 	)
 	(wire
 		(pts
@@ -31165,16 +29840,6 @@
 	)
 	(wire
 		(pts
-			(xy 502.92 59.69) (xy 505.46 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50c49244-4b87-4438-9903-983d6da4fb78")
-	)
-	(wire
-		(pts
 			(xy 661.67 152.4) (xy 664.21 152.4)
 		)
 		(stroke
@@ -31242,16 +29907,6 @@
 			(type default)
 		)
 		(uuid "51f758ad-a064-4d54-b277-1e7629964c20")
-	)
-	(wire
-		(pts
-			(xy 521.97 83.82) (xy 524.51 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "521740cd-9297-4b60-b948-5b651d68d282")
 	)
 	(wire
 		(pts
@@ -32025,16 +30680,6 @@
 	)
 	(wire
 		(pts
-			(xy 1135.38 97.79) (xy 1137.92 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "629dbb5f-c5f2-4da4-8caf-c90882463883")
-	)
-	(wire
-		(pts
 			(xy 807.72 401.32) (xy 810.26 401.32)
 		)
 		(stroke
@@ -32052,16 +30697,6 @@
 			(type default)
 		)
 		(uuid "62b059d1-9a91-4a24-88b9-31d6138348c1")
-	)
-	(wire
-		(pts
-			(xy 482.6 64.77) (xy 482.6 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62d50e45-6657-49e7-9d29-aa644bacd591")
 	)
 	(wire
 		(pts
@@ -32505,16 +31140,6 @@
 	)
 	(wire
 		(pts
-			(xy 539.75 66.04) (xy 557.53 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6987f903-557f-4487-8c43-a83a8445bc4a")
-	)
-	(wire
-		(pts
 			(xy 976.63 402.59) (xy 976.63 406.4)
 		)
 		(stroke
@@ -32745,16 +31370,6 @@
 	)
 	(wire
 		(pts
-			(xy 523.24 62.23) (xy 528.32 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c55fdb4-f628-4d79-8045-080a8ebd9470")
-	)
-	(wire
-		(pts
 			(xy 1080.77 265.43) (xy 1079.5 265.43)
 		)
 		(stroke
@@ -32915,16 +31530,6 @@
 	)
 	(wire
 		(pts
-			(xy 538.48 52.07) (xy 538.48 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7110469a-8ca6-4f56-bebe-5f8a1f9814af")
-	)
-	(wire
-		(pts
 			(xy 645.16 115.57) (xy 642.62 115.57)
 		)
 		(stroke
@@ -33042,16 +31647,6 @@
 			(type default)
 		)
 		(uuid "73323eb4-4fea-46af-9648-b415d8719a61")
-	)
-	(wire
-		(pts
-			(xy 524.51 105.41) (xy 524.51 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73930ea7-c9d0-4e23-aa57-1ec5cfe2d221")
 	)
 	(wire
 		(pts
@@ -33445,6 +32040,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 49.53) (xy 54.61 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f94697-bdca-4082-9a74-bbcdf6417545")
+	)
+	(wire
+		(pts
 			(xy 774.7 317.5) (xy 777.24 317.5)
 		)
 		(stroke
@@ -33575,16 +32180,6 @@
 	)
 	(wire
 		(pts
-			(xy 525.78 48.26) (xy 525.78 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cb0e2ec-50b1-449d-8aab-1763c11ad409")
-	)
-	(wire
-		(pts
 			(xy 974.09 421.64) (xy 976.63 421.64)
 		)
 		(stroke
@@ -33682,6 +32277,16 @@
 			(type default)
 		)
 		(uuid "7f38f5d5-18ca-4d70-b5df-fbdf69becf98")
+	)
+	(wire
+		(pts
+			(xy 52.07 52.07) (xy 54.61 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f46e9b9-e129-4e46-aa3a-42f640682005")
 	)
 	(wire
 		(pts
@@ -33815,13 +32420,13 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 66.04) (xy 532.13 66.04)
+			(xy 52.07 44.45) (xy 54.61 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "81d7ccf6-a1db-4604-ac27-21ba8b8163b4")
+		(uuid "81c9bf88-5e85-4446-81f4-2a8855174e83")
 	)
 	(wire
 		(pts
@@ -33835,16 +32440,6 @@
 	)
 	(wire
 		(pts
-			(xy 496.57 82.55) (xy 496.57 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82162655-ad51-4221-9cb3-f50e143d8f02")
-	)
-	(wire
-		(pts
 			(xy 588.01 193.04) (xy 588.01 187.96)
 		)
 		(stroke
@@ -33852,16 +32447,6 @@
 			(type default)
 		)
 		(uuid "822c7c8d-4445-4a19-a8e5-a1be99ebe5fb")
-	)
-	(wire
-		(pts
-			(xy 483.87 29.21) (xy 483.87 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "823933ad-1d10-4955-9c59-cec87439b38f")
 	)
 	(wire
 		(pts
@@ -33922,16 +32507,6 @@
 			(type default)
 		)
 		(uuid "83d8e8e1-0265-4a21-9775-f9d0b30d8988")
-	)
-	(wire
-		(pts
-			(xy 1135.38 100.33) (xy 1137.92 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83e9d95a-4f22-492d-83a2-8036bc4eebce")
 	)
 	(wire
 		(pts
@@ -34245,16 +32820,6 @@
 	)
 	(wire
 		(pts
-			(xy 1141.73 91.44) (xy 1141.73 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "893e8303-cfc8-460c-8f6a-014dc1812f87")
-	)
-	(wire
-		(pts
 			(xy 1212.85 53.34) (xy 1220.47 53.34)
 		)
 		(stroke
@@ -34265,16 +32830,6 @@
 	)
 	(wire
 		(pts
-			(xy 524.51 80.01) (xy 524.51 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8962562c-03c6-4697-8150-a4b8dc665d39")
-	)
-	(wire
-		(pts
 			(xy 551.18 157.48) (xy 553.72 157.48)
 		)
 		(stroke
@@ -34282,16 +32837,6 @@
 			(type default)
 		)
 		(uuid "8964a7ab-817c-4a1e-97f6-13571cf6e49b")
-	)
-	(wire
-		(pts
-			(xy 523.24 57.15) (xy 525.78 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "897be3e6-571c-48b6-b952-a7d658b32dc4")
 	)
 	(wire
 		(pts
@@ -34465,16 +33010,6 @@
 	)
 	(wire
 		(pts
-			(xy 527.05 105.41) (xy 524.51 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8be754fe-7539-40ac-a449-2191bb7be310")
-	)
-	(wire
-		(pts
 			(xy 1173.48 73.66) (xy 1182.37 73.66)
 		)
 		(stroke
@@ -34632,16 +33167,6 @@
 			(type default)
 		)
 		(uuid "8ec4dd5f-3fb3-46f2-ae9b-52e03eb7d91a")
-	)
-	(wire
-		(pts
-			(xy 538.48 49.53) (xy 534.67 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8efd7066-4d05-4e2b-809b-c70aca3d5695")
 	)
 	(wire
 		(pts
@@ -34822,16 +33347,6 @@
 			(type default)
 		)
 		(uuid "91dbac19-0d12-48e5-af38-45f91cd328d3")
-	)
-	(wire
-		(pts
-			(xy 494.03 22.86) (xy 494.03 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91e4a511-156f-42d5-a62d-82cce2d00d5b")
 	)
 	(wire
 		(pts
@@ -35032,16 +33547,6 @@
 			(type default)
 		)
 		(uuid "979b4cdc-b84b-408a-b7ff-11fda8d294b2")
-	)
-	(wire
-		(pts
-			(xy 525.78 64.77) (xy 523.24 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97afc3c1-c0c3-4833-bdc2-7f35cbfcbab5")
 	)
 	(wire
 		(pts
@@ -35325,16 +33830,6 @@
 	)
 	(wire
 		(pts
-			(xy 528.32 62.23) (xy 528.32 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c89d1ea-2f54-4215-9b56-c08271c0109c")
-	)
-	(wire
-		(pts
 			(xy 670.56 118.11) (xy 670.56 119.38)
 		)
 		(stroke
@@ -35435,16 +33930,6 @@
 	)
 	(wire
 		(pts
-			(xy 524.51 83.82) (xy 527.05 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e3119c2-b52c-4086-904b-e1963168c455")
-	)
-	(wire
-		(pts
 			(xy 976.63 26.67) (xy 977.9 26.67)
 		)
 		(stroke
@@ -35482,16 +33967,6 @@
 			(type default)
 		)
 		(uuid "9f44733d-5c0b-4e36-9b75-b5fb55d7b5a3")
-	)
-	(wire
-		(pts
-			(xy 521.97 101.6) (xy 524.51 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f69c826-c255-4fe4-a2dc-b0bb4c6a3d64")
 	)
 	(wire
 		(pts
@@ -35765,16 +34240,6 @@
 	)
 	(wire
 		(pts
-			(xy 1135.38 95.25) (xy 1141.73 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a39eee28-7539-4f53-b142-e66cd29b8a82")
-	)
-	(wire
-		(pts
 			(xy 960.12 454.66) (xy 961.39 454.66)
 		)
 		(stroke
@@ -35792,16 +34257,6 @@
 			(type default)
 		)
 		(uuid "a41dc922-ae46-4a29-9071-be29596d08d7")
-	)
-	(wire
-		(pts
-			(xy 481.33 29.21) (xy 483.87 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a42f3049-77e6-4ed7-a7b1-2d7f9da5accd")
 	)
 	(wire
 		(pts
@@ -36065,16 +34520,6 @@
 	)
 	(wire
 		(pts
-			(xy 494.03 29.21) (xy 497.84 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa4f967a-4ac0-41eb-9030-8fe6e5aab0a5")
-	)
-	(wire
-		(pts
 			(xy 734.06 394.97) (xy 734.06 400.05)
 		)
 		(stroke
@@ -36142,16 +34587,6 @@
 			(type default)
 		)
 		(uuid "ac573619-4f99-4590-9725-5880f07dcf6d")
-	)
-	(wire
-		(pts
-			(xy 490.22 40.64) (xy 490.22 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aca23870-ec05-43a1-8e07-ba08af86c49c")
 	)
 	(wire
 		(pts
@@ -36302,16 +34737,6 @@
 			(type default)
 		)
 		(uuid "af272491-dc0a-4dd1-8a14-78b56ad04330")
-	)
-	(wire
-		(pts
-			(xy 530.86 60.96) (xy 557.53 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af6d4bcd-ce31-4bb9-9982-bc7d7cf2ff83")
 	)
 	(wire
 		(pts
@@ -36615,16 +35040,6 @@
 	)
 	(wire
 		(pts
-			(xy 554.99 58.42) (xy 557.53 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b67cdd8c-3297-446a-98b9-bd3db7c9dfbf")
-	)
-	(wire
-		(pts
 			(xy 546.1 294.64) (xy 546.1 292.1)
 		)
 		(stroke
@@ -36752,16 +35167,6 @@
 			(type default)
 		)
 		(uuid "b940691d-ff49-4d39-b77a-4a314edaad23")
-	)
-	(wire
-		(pts
-			(xy 496.57 86.36) (xy 509.27 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9439483-4ca8-4f66-8553-5669808640da")
 	)
 	(wire
 		(pts
@@ -37145,16 +35550,6 @@
 	)
 	(wire
 		(pts
-			(xy 565.15 77.47) (xy 565.15 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfae08ef-bf33-4215-9815-fa28ffa181e0")
-	)
-	(wire
-		(pts
 			(xy 698.5 198.12) (xy 698.5 195.58)
 		)
 		(stroke
@@ -37485,16 +35880,6 @@
 	)
 	(wire
 		(pts
-			(xy 483.87 41.91) (xy 490.22 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c667195a-5e63-48d4-9939-2941522a901d")
-	)
-	(wire
-		(pts
 			(xy 497.84 354.33) (xy 497.84 358.14)
 		)
 		(stroke
@@ -37652,16 +36037,6 @@
 			(type default)
 		)
 		(uuid "caf7b2d6-6de0-4e30-ad31-2ef00e241e4f")
-	)
-	(wire
-		(pts
-			(xy 527.05 49.53) (xy 525.78 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb31621f-a0ae-4aef-b7ad-852ee4e58eab")
 	)
 	(wire
 		(pts
@@ -37835,16 +36210,6 @@
 	)
 	(wire
 		(pts
-			(xy 502.92 101.6) (xy 509.27 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd759a9b-e0c2-4138-accf-5dcc80d6cf38")
-	)
-	(wire
-		(pts
 			(xy 913.13 422.91) (xy 915.67 422.91)
 		)
 		(stroke
@@ -37932,16 +36297,6 @@
 			(type default)
 		)
 		(uuid "cfde4118-af7d-450d-85b5-46b8e9686d01")
-	)
-	(wire
-		(pts
-			(xy 506.73 99.06) (xy 509.27 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfe58852-08a1-4584-b419-e39de964f0da")
 	)
 	(wire
 		(pts
@@ -38092,16 +36447,6 @@
 			(type default)
 		)
 		(uuid "d48fc8fa-fb58-4e98-bbba-22416470ff54")
-	)
-	(wire
-		(pts
-			(xy 492.76 29.21) (xy 494.03 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4a5f3a3-cf5d-47a5-a451-fcffd3ebc2d9")
 	)
 	(wire
 		(pts
@@ -38305,16 +36650,6 @@
 	)
 	(wire
 		(pts
-			(xy 481.33 41.91) (xy 483.87 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d98d896a-7a3e-480d-b378-33de82326065")
-	)
-	(wire
-		(pts
 			(xy 698.5 190.5) (xy 701.04 190.5)
 		)
 		(stroke
@@ -38322,6 +36657,16 @@
 			(type default)
 		)
 		(uuid "d9aa9fd5-184c-4e7a-a0d0-85d894f5c9f8")
+	)
+	(wire
+		(pts
+			(xy 52.07 46.99) (xy 54.61 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9ab5a67-03c7-40d2-937e-22b5191267ae")
 	)
 	(wire
 		(pts
@@ -38362,16 +36707,6 @@
 			(type default)
 		)
 		(uuid "da166a22-0b10-4115-bb3f-a3c9e1ac2d29")
-	)
-	(wire
-		(pts
-			(xy 496.57 83.82) (xy 499.11 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da179288-1b5f-4fa0-8c3e-cddc95d097f1")
 	)
 	(wire
 		(pts
@@ -38635,16 +36970,6 @@
 	)
 	(wire
 		(pts
-			(xy 506.73 83.82) (xy 509.27 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddb2ab11-d77e-4a2e-8540-3de0795a3649")
-	)
-	(wire
-		(pts
 			(xy 1117.6 358.14) (xy 1118.87 358.14)
 		)
 		(stroke
@@ -38692,16 +37017,6 @@
 			(type default)
 		)
 		(uuid "decb2d53-868d-420f-9903-a8aac8b38b87")
-	)
-	(wire
-		(pts
-			(xy 525.78 68.58) (xy 525.78 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df1695b3-0c44-4956-b0e9-a615247e19f5")
 	)
 	(wire
 		(pts
@@ -39025,16 +37340,6 @@
 	)
 	(wire
 		(pts
-			(xy 534.67 105.41) (xy 538.48 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e501a40d-6088-4920-bd3e-4dbcc0988463")
-	)
-	(wire
-		(pts
 			(xy 1167.13 430.53) (xy 1169.67 430.53)
 		)
 		(stroke
@@ -39225,16 +37530,6 @@
 	)
 	(wire
 		(pts
-			(xy 505.46 57.15) (xy 482.6 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9b1624f-2e5e-4601-b684-79d376c8fab3")
-	)
-	(wire
-		(pts
 			(xy 685.8 457.2) (xy 687.07 457.2)
 		)
 		(stroke
@@ -39272,26 +37567,6 @@
 			(type default)
 		)
 		(uuid "eab6907a-9372-4f8d-bdd5-f1745ae48e43")
-	)
-	(wire
-		(pts
-			(xy 1148.08 91.44) (xy 1141.73 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaca122c-e975-48ee-a80f-1f1e124c4a0c")
-	)
-	(wire
-		(pts
-			(xy 528.32 66.04) (xy 528.32 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ead7b4bc-5f1a-4fe7-b336-e9006ab698a2")
 	)
 	(wire
 		(pts
@@ -39422,16 +37697,6 @@
 			(type default)
 		)
 		(uuid "edc92fce-3668-469a-a4c2-8142682c924b")
-	)
-	(wire
-		(pts
-			(xy 483.87 29.21) (xy 485.14 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee5e8e24-28cd-40fc-941e-57cf1dc924b2")
 	)
 	(wire
 		(pts
@@ -40095,16 +38360,6 @@
 	)
 	(wire
 		(pts
-			(xy 1135.38 92.71) (xy 1139.19 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fac087d1-e003-4d9a-8d5f-a5eba1c99ee9")
-	)
-	(wire
-		(pts
 			(xy 949.96 419.1) (xy 952.5 419.1)
 		)
 		(stroke
@@ -40182,16 +38437,6 @@
 			(type default)
 		)
 		(uuid "fbe93dd8-caf3-4bf9-a8e2-a86d69fe8f27")
-	)
-	(wire
-		(pts
-			(xy 565.15 88.9) (xy 565.15 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbef5b39-e088-4955-9811-a355538d0b8f")
 	)
 	(wire
 		(pts
@@ -40355,16 +38600,6 @@
 	)
 	(wire
 		(pts
-			(xy 521.97 99.06) (xy 527.05 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdcacbd8-5fd8-404e-a015-83b0111f81ff")
-	)
-	(wire
-		(pts
 			(xy 1029.97 77.47) (xy 1032.51 77.47)
 		)
 		(stroke
@@ -40472,16 +38707,6 @@
 			(justify right bottom)
 		)
 		(uuid "005626d8-e9b4-4748-9529-95c80db1e1d4")
-	)
-	(label "V_BW"
-		(at 481.33 26.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "00ca75b1-3793-4d04-a2f8-1f0c19eaaa28")
 	)
 	(label "FAN2_TACH_OUT"
 		(at 1153.16 334.01 180)
@@ -40622,16 +38847,6 @@
 			(justify right bottom)
 		)
 		(uuid "0a84865a-5dbc-4229-9c78-85e8293d9a35")
-	)
-	(label "BW_OK"
-		(at 496.57 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0acddd83-2d8a-4172-8472-c51497937862")
 	)
 	(label "BOARD_SPI_COPI"
 		(at 189.23 142.24 0)
@@ -40863,6 +39078,16 @@
 		)
 		(uuid "18f6c491-1026-4e15-bc60-1eca011ace2b")
 	)
+	(label "BW_OK_MCU"
+		(at 54.61 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "199cdb87-d1ec-4f00-8884-0c3bcb173738")
+	)
 	(label "VBUS_USB"
 		(at 609.6 325.12 90)
 		(effects
@@ -41033,6 +39258,16 @@
 		)
 		(uuid "22922007-eda6-4e53-840a-01b03135769b")
 	)
+	(label "N2K_FDCAN_TX"
+		(at 54.61 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22a9aabe-8eef-4ce2-b0c8-6605d215f95a")
+	)
 	(label "LCD_SPI_SCLK_MCU"
 		(at 825.5 30.48 0)
 		(effects
@@ -41082,6 +39317,16 @@
 			(justify right bottom)
 		)
 		(uuid "2649005c-0f55-4bae-83f6-e6d1376fa690")
+	)
+	(label "N2K_FDCAN_RX"
+		(at 54.61 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "269c7be0-2e47-4356-ba77-344cdb03c854")
 	)
 	(label "ESTOP_TRIP_OUT"
 		(at 588.01 260.35 180)
@@ -41422,16 +39667,6 @@
 			(justify left bottom)
 		)
 		(uuid "362609f0-1886-4aea-b01e-70014d23b1b4")
-	)
-	(label "POWER_CYCLE"
-		(at 554.99 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "378558ab-2a80-4cf2-a2e4-1d712f747f6e")
 	)
 	(label "BUZZ1_SW"
 		(at 189.23 147.32 0)
@@ -42453,15 +40688,15 @@
 		)
 		(uuid "767c1f0f-9c8f-4a17-9830-d7193bd3d03a")
 	)
-	(label "CAN-"
-		(at 532.13 66.04 0)
+	(label "POWER_CYCLE_MCU"
+		(at 54.61 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "76854017-e329-4a3f-9d4a-60cbd87bc642")
+		(uuid "7680159c-f9f2-4323-bff7-341e5ad874ae")
 	)
 	(label "M10KW_FDCAN_RX"
 		(at 496.57 278.13 180)
@@ -42502,16 +40737,6 @@
 			(justify right bottom)
 		)
 		(uuid "782b875b-9618-4ee2-bd2b-8a95961b848c")
-	)
-	(label "N2K_FDCAN_RX"
-		(at 502.92 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "78576173-be5a-4ed7-a3f1-6d3447f294b6")
 	)
 	(label "M5KW_ALARM_MCU"
 		(at 496.57 406.4 180)
@@ -42742,26 +40967,6 @@
 			(justify left bottom)
 		)
 		(uuid "84257122-3001-4370-a52e-1e3a36a91a27")
-	)
-	(label "POWER_CYCLE"
-		(at 527.05 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "843cd970-ed24-433f-9665-117fde4fc5d3")
-	)
-	(label "N2K_FDCAN_TX"
-		(at 502.92 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "84a5c514-2937-4e0a-b56a-737e0d970d4e")
 	)
 	(label "M5KW_LOW_SW_CTRL"
 		(at 979.17 421.64 0)
@@ -43083,16 +41288,6 @@
 		)
 		(uuid "996e3916-d4d0-4f46-9f14-e2c1959c9355")
 	)
-	(label "POWER_CYCLE_MCU"
-		(at 496.57 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "99847ad8-ab47-418c-aa16-e5963b99b16c")
-	)
 	(label "ESTOP_TRIP_OUT"
 		(at 640.08 402.59 180)
 		(effects
@@ -43112,16 +41307,6 @@
 			(justify left bottom)
 		)
 		(uuid "9b2e2983-c067-4d9f-8fd4-4d618fa9fb6c")
-	)
-	(label "BW_OK_MCU"
-		(at 527.05 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9b95e6a5-5457-467f-848f-77c23ab5a325")
 	)
 	(label "FAN2_SP_MCU"
 		(at 495.3 162.56 180)
@@ -43312,16 +41497,6 @@
 			(justify left bottom)
 		)
 		(uuid "a58bfe8d-4245-4c1f-b020-1a431a1df43f")
-	)
-	(label "CAN-"
-		(at 1137.92 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a5a75de7-c8f5-46e7-861d-8ff1db95f20e")
 	)
 	(label "ROM1_WP"
 		(at 588.01 195.58 180)
@@ -43542,16 +41717,6 @@
 			(justify left bottom)
 		)
 		(uuid "b1ea8490-2b0b-4089-96ef-3a59c514039f")
-	)
-	(label "V_BW"
-		(at 565.15 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b20bc6ba-061d-4318-88fc-6c15d36e2d29")
 	)
 	(label "LS_I2C_SDA"
 		(at 541.02 210.82 270)
@@ -43853,16 +42018,6 @@
 		)
 		(uuid "cc33dd9d-07ff-4938-b02e-821fe1c61f2c")
 	)
-	(label "CAN+"
-		(at 532.13 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cd5772ca-319f-4900-8972-d9fea2e8e026")
-	)
 	(label "CA9"
 		(at 497.84 515.62 0)
 		(effects
@@ -43892,16 +42047,6 @@
 			(justify left bottom)
 		)
 		(uuid "d0857354-b260-4f1c-8ad3-cf9b6993052b")
-	)
-	(label "BW_OK"
-		(at 554.99 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d3b84ebc-2443-482f-b478-573cc017f591")
 	)
 	(label "MOTOR_I2C_SCL"
 		(at 915.67 427.99 180)
@@ -44152,16 +42297,6 @@
 			(justify left bottom)
 		)
 		(uuid "e010c51e-13c2-47ad-8174-2e8599c1ba34")
-	)
-	(label "CAN+"
-		(at 1137.92 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e04de32f-afff-4a2f-9fa4-f9b7d4de7789")
 	)
 	(label "M10KW_ESTOP_SW_OUT"
 		(at 979.17 454.66 0)
@@ -47333,83 +45468,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 565.15 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e383eba-4068-42d3-a4ea-4e550270595f")
-		(property "Reference" "#PWR056"
-			(at 565.15 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 565.15 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 565.15 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 565.15 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 565.15 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b276c85d-8faa-493e-aa3d-98fc1c1c6001")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 1051.56 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -47966,100 +46024,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Nichicon PCA1J470MCL1GS")
-		(at 565.15 85.09 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "102dd346-7961-4513-a3dd-2e81e3f55195")
-		(property "Reference" "C18"
-			(at 565.404 82.804 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47uF"
-			(at 565.658 87.376 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Nichicon PCA"
-			(at 558.292 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-pca.pdf"
-			(at 552.196 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "47 µF 63 V Aluminum - Polymer Capacitors Radial, Can - SMD 28mOhm 4000 Hrs @ 125°C"
-			(at 554.482 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Nichicon PCA1J470MCL1GS"
-			(at 556.006 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "5bfc3e00-ea77-4476-86a8-fd37b2851a0c")
-		)
-		(pin "1"
-			(uuid "3e0f481f-0801-439c-8744-2c9eb0c51628")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kyocera 08051C105K4Z2A")
 		(at 542.29 364.49 0)
 		(unit 1)
@@ -48146,83 +46110,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 527.05 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "118c8d88-feea-4e60-aed3-03983b3b027a")
-		(property "Reference" "#PWR032"
-			(at 527.05 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 527.05 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 527.05 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 527.05 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 527.05 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a442b21d-7485-4ff5-b958-5889703182c8")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -49366,158 +47253,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 538.48 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "19627d71-0a7c-484b-b524-c19e1f75cfdb")
-		(property "Reference" "#PWR036"
-			(at 538.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 538.48 76.454 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 538.48 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 538.48 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f557de2-d318-487e-9603-e72dd51e5241")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Tuskar Ziptie slot 4.5x2mm")
-		(at 480.06 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "19704600-61dc-48be-88f5-22a0381113df")
-		(property "Reference" "ZT4"
-			(at 483.87 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 480.06 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Tuskar Ziptie Slot 4.5x2mm"
-			(at 480.06 94.488 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 480.06 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 480.06 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "ZT4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 483.87 147.32 0)
 		(unit 1)
@@ -50136,115 +47871,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:TI ISO1044BDR")
-		(at 514.35 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1d3c3351-4c91-47c0-b129-030329ce4b24")
-		(property "Reference" "ICT1"
-			(at 514.35 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ISO1044BDR"
-			(at 514.35 68.834 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:TI ISO1044BDR"
-			(at 514.35 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso1044.pdf"
-			(at 514.35 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Isolated CAN FD Transceiver, SOIC-8"
-			(at 514.35 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "TI ISO1044BDR"
-			(at 514.35 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "9afaf71c-0bb8-496b-9cdb-be5e0583cec7")
-		)
-		(pin "2"
-			(uuid "059ed5ed-d085-44b9-9817-bc025b6939eb")
-		)
-		(pin "1"
-			(uuid "9deb8cf9-cca5-4db3-b0be-d9361da4bcfe")
-		)
-		(pin "8"
-			(uuid "85b2af30-645a-4229-a95d-5ec160568eab")
-		)
-		(pin "4"
-			(uuid "eb5b450c-28c0-44a6-9f22-6f573ac69d25")
-		)
-		(pin "6"
-			(uuid "9225f354-df44-4053-8c54-ddcb086f3f92")
-		)
-		(pin "3"
-			(uuid "2e7b1f12-0ab8-49b9-8b91-2fd810a2471a")
-		)
-		(pin "5"
-			(uuid "f02edb1f-af19-476d-83f1-4fb59a187770")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "ICT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5VA")
 		(at 1178.56 49.53 0)
 		(unit 1)
@@ -50316,83 +47942,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0337")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 490.22 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1e57ac73-3965-4cd2-9ba9-9d36ac132d27")
-		(property "Reference" "#PWR08"
-			(at 490.22 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 490.22 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 490.22 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 490.22 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 490.22 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e931ca0e-a6e0-4e53-9e68-286d6970f04d")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -50485,81 +48034,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "C83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Tuskar Ziptie slot 4.5x2mm")
-		(at 480.06 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1f417325-0c6b-4b02-8dc3-266a580972b6")
-		(property "Reference" "ZT2"
-			(at 483.87 81.2799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 480.06 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Tuskar Ziptie Slot 4.5x2mm"
-			(at 480.06 84.328 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 480.06 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 480.06 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "ZT2")
 					(unit 1)
 				)
 			)
@@ -51131,96 +48605,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR077")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Stackpole RMCA0805FT1K00-HP")
-		(at 502.92 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "24bff4db-fe18-4cd4-bb9d-be1c73183ab9")
-		(property "Reference" "R3"
-			(at 502.92 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1kR"
-			(at 502.92 96.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 502.92 100.838 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 502.92 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 502.92 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RMCA0805FT1K00-HP"
-			(at 502.92 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "13696eac-f0b1-4418-b9fc-995f9d494fe2")
-		)
-		(pin "1"
-			(uuid "593152f5-cca4-4170-aed5-8d9f50ad362f")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -54969,103 +52353,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Adam Tech PH1-04-UA")
-		(at 1130.3 95.25 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "36573390-5f26-4f80-8180-8db40d831a7e")
-		(property "Reference" "TP10"
-			(at 1130.3 89.916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "N2K CAN"
-			(at 1127.506 96.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Adam Tech PH1-04-UA"
-			(at 1130.3 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/201605/ph1-xx-ua-data-sheet.pdf"
-			(at 1130.3 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Through Hole 4 position 0.100\" (2.54mm)"
-			(at 1130.3 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Adam Tech PH1-04-UA"
-			(at 1130.3 108.204 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "cda5cf83-54c1-4e64-8870-951a2d1bd9f2")
-		)
-		(pin "3"
-			(uuid "9f894937-14d8-46e9-b4c1-371ff6e0395b")
-		)
-		(pin "1"
-			(uuid "26060030-0441-481d-9e78-2ea3a7c39445")
-		)
-		(pin "2"
-			(uuid "f03e9ac0-8825-49c7-8520-ba2d8d90af8f")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "TP10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Stackpole RMCA0805FT20K0-HP")
 		(at 980.44 53.34 180)
 		(unit 1)
@@ -56241,103 +53528,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Vishay VOLA617A")
-		(at 515.62 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3d9f769c-c0f1-46aa-9128-dafcc06dfc0a")
-		(property "Reference" "OI2"
-			(at 515.62 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VOLA617A"
-			(at 515.62 104.394 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Vishay VOLA617A"
-			(at 515.62 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-			(at 515.62 110.744 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-			(at 515.62 108.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Vishay VOLA617A-8X001T"
-			(at 515.62 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c089cb8b-cb03-4e7e-b50b-9dc70589369d")
-		)
-		(pin "1"
-			(uuid "2305225d-a5ab-4bbc-95c1-3a9b28b4ef03")
-		)
-		(pin "4"
-			(uuid "73649168-1ab3-436a-a9ba-2cf10a93544f")
-		)
-		(pin "3"
-			(uuid "4291ce8c-6608-4c3b-912f-8c6395392397")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "OI2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Molex 0022112032")
 		(at 1126.49 407.67 0)
 		(unit 1)
@@ -56597,174 +53787,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "PIN5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 527.05 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3eb3fc80-1e33-4dff-8e10-7aab3cd4f63d")
-		(property "Reference" "#PWR033"
-			(at 527.05 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_RAW"
-			(at 527.05 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 527.05 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 527.05 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 527.05 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "791c4b76-c271-42f2-a1a4-77212bc81776")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:WireSolderPoint - 1x02 - 2.5mm pitch x 1.0mm diameter")
-		(at 477.52 40.64 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "3ef882bd-6a1d-43f0-8d78-322dd6e5d0e0")
-		(property "Reference" "BW2"
-			(at 477.52 37.084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 477.52 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:WireSolderPoint - 1x02 - 2.5mm pitch x 1.0mm diameter"
-			(at 477.52 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 477.52 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder point for wire up to 0.34 mm² / 22 AWG"
-			(at 477.52 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "n/a"
-			(at 477.52 49.022 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b13f1d81-c3d4-43bd-ae09-11f979d76d64")
-		)
-		(pin "1"
-			(uuid "add35601-af39-4ab7-addc-261fd8f7f1f7")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "BW2")
 					(unit 1)
 				)
 			)
@@ -57138,83 +54160,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 1139.19 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "404d56f5-f22e-457c-bb1b-85fc6583587f")
-		(property "Reference" "#PWR0316"
-			(at 1139.19 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V_SHIP"
-			(at 1139.19 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 1139.19 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 1139.19 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 1139.19 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3041610-9030-4e33-b629-58d2b1397866")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0316")
 					(unit 1)
 				)
 			)
@@ -59900,83 +56845,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 496.57 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4ce1b8cf-7aae-47e3-ba0a-8ee348f2820f")
-		(property "Reference" "#PWR017"
-			(at 496.57 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V_SHIP"
-			(at 496.824 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 496.57 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 496.57 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 496.57 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1826506-6694-4b89-b0b8-9dcaa3087ba5")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Microchip Technology MCP4726")
 		(at 516.89 448.31 0)
 		(unit 1)
@@ -60865,98 +57733,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 482.6 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "520aac84-562a-431a-b2c4-8d82d869fa5e")
-		(property "Reference" "C1"
-			(at 482.854 58.928 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 482.854 63.246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 483.5652 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 482.6 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 482.6 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 482.6 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a40da20a-c45f-4c67-ba5a-87a73c71d8cb")
-		)
-		(pin "2"
-			(uuid "678c67a2-507c-4bec-9b2c-fccaa509d4b5")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -63348,83 +60124,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 538.48 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "60fb169b-dff7-4c51-97f9-8e060fc81500")
-		(property "Reference" "#PWR035"
-			(at 538.48 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 538.48 55.626 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 538.48 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 538.48 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7485dd9a-3370-4f13-97bb-4c451c207655")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
 		(at 553.72 419.1 270)
 		(unit 1)
@@ -65127,83 +61826,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 490.22 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "66ccec54-6cc7-45cc-a592-a17fc0059681")
-		(property "Reference" "#FLG01"
-			(at 490.22 38.735 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 490.22 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 490.22 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 490.22 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 490.22 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ba397b8-2f04-4026-b56e-e9e87fd3db91")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -67952,97 +64574,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:WireSolderPoint - 1x02 - 2.5mm pitch x 1.0mm diameter")
-		(at 477.52 27.94 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "757f72e7-dd96-4e4b-9069-17d6531b40d0")
-		(property "Reference" "BW1"
-			(at 477.52 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 477.52 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:WireSolderPoint - 1x02 - 2.5mm pitch x 1.0mm diameter"
-			(at 477.52 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 477.52 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder point for wire up to 0.34 mm² / 22 AWG"
-			(at 477.52 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "n/a"
-			(at 477.52 36.322 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "553205a9-f6e5-4be8-8c62-b6ef942cd967")
-		)
-		(pin "1"
-			(uuid "494e9499-833d-4de1-89dd-4cd26dffd60f")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "BW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:Diodes Inc AP7583AQ-50MP-13")
 		(at 854.71 400.05 0)
 		(unit 1)
@@ -68815,83 +65346,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "PIN1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 482.6 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "78a5f896-2cdb-4155-8496-68d18284b532")
-		(property "Reference" "#PWR02"
-			(at 482.6 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 482.6 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 482.6 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 482.6 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 482.6 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b1f19d3c-ecfd-44d4-946f-15e7921844b2")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -70287,103 +66741,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R129")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Vishay VOLA617A")
-		(at 515.62 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7fc7fc47-dc8f-44e2-9bd4-18b5b4caba33")
-		(property "Reference" "OI1"
-			(at 515.62 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VOLA617A"
-			(at 515.62 89.154 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Vishay VOLA617A"
-			(at 515.62 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/80342/vola617a.pdf"
-			(at 515.62 95.504 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Optoisolator Transistor Output 5000Vrms 1 Channel 4-LSOP"
-			(at 515.62 93.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Vishay VOLA617A-8X001T"
-			(at 515.62 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f0cd5d6b-62f6-4840-8ada-28c984d50cd3")
-		)
-		(pin "1"
-			(uuid "7c1b7bdd-b0aa-4c8c-9820-e37f37b35270")
-		)
-		(pin "4"
-			(uuid "903eaacd-5c28-452d-ac21-0cd5a96206c4")
-		)
-		(pin "3"
-			(uuid "7f412374-6447-4e0e-b886-fa1ed3f98655")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "OI1")
 					(unit 1)
 				)
 			)
@@ -73025,173 +69382,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 482.6 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8ba53716-742a-4aa1-9903-9f0ff0d4aecb")
-		(property "Reference" "#PWR03"
-			(at 482.6 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 482.6 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 482.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 482.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 482.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "63c4ee41-eeda-4b10-991f-5eeaba982a58")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Stackpole RMCA0805FT470R-HP")
-		(at 502.92 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8db3f353-4f62-4f24-a372-5331dd2a7310")
-		(property "Reference" "R2"
-			(at 502.92 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470R"
-			(at 502.92 81.534 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 502.92 93.218 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 502.92 95.504 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "470 Ohms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 502.92 90.932 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RMCA0805FT470R-HP"
-			(at 502.92 88.646 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "432e310b-91ac-48ea-8fac-63742d9634fe")
-		)
-		(pin "2"
-			(uuid "2147bef6-bbfd-403a-8c91-7a9be6e3f3da")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 1040.13 54.61 0)
 		(unit 1)
@@ -73263,105 +69453,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0258")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter")
-		(at 561.34 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "8eb0c3a4-a9d6-4a39-b815-89e7fa56c334")
-		(property "Reference" "BW3"
-			(at 561.34 56.134 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 561.34 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:WireSolderPoint - 1x05 - 2.5mm pitch x 1.0mm diameter"
-			(at 561.34 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 561.34 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder point for wire up to 0.34 mm² / 22 AWG"
-			(at 561.34 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "n/a"
-			(at 561.34 74.422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b03a1098-e356-4011-b67b-fdea3f5be6e9")
-		)
-		(pin "1"
-			(uuid "2470db11-5664-4a35-82b1-3067f42c5adb")
-		)
-		(pin "3"
-			(uuid "ce9569c2-3c1a-4c0d-a0af-c887b258176f")
-		)
-		(pin "4"
-			(uuid "81f4a5a4-9330-4078-b96c-5b853fb9635c")
-		)
-		(pin "5"
-			(uuid "b9c2b1b4-3992-4483-8f44-bc8b14166e13")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "BW3")
 					(unit 1)
 				)
 			)
@@ -74043,83 +70134,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "HDR3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 497.84 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9245ff09-22c3-43fb-afc4-95071a505ef0")
-		(property "Reference" "#PWR020"
-			(at 497.84 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_RAW"
-			(at 497.84 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 497.84 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 497.84 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 497.84 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed9316aa-f772-42bb-8106-41e0dca28405")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -76505,83 +72519,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 525.78 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e2b8cbb-207b-4037-95d6-c097b540955b")
-		(property "Reference" "#PWR030"
-			(at 525.78 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 527.05 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 525.78 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 525.78 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 525.78 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70894839-3a24-463c-bafe-50b8fa36e694")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 1094.74 378.46 0)
 		(unit 1)
 		(body_style 1)
@@ -76832,98 +72769,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R91")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Kyocera 08051C104K4Z2A")
-		(at 530.86 49.53 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e945e92-4a37-4301-8067-0f26f881a284")
-		(property "Reference" "C11"
-			(at 532.13 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 532.13 51.054 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "mr-stuff:Kyocera AVX 0805"
-			(at 527.05 50.4952 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://spicat.kyocera-avx.com/datasheet/08051C104K4Z2A"
-			(at 530.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 530.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Kyocera 08051C104K4Z2A"
-			(at 530.86 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d0c98d4-f55b-45f3-af5c-ab44fdb82dd0")
-		)
-		(pin "2"
-			(uuid "d5410064-7dac-4df8-84a3-29d551941b28")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -79498,96 +75343,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 530.86 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aca8e956-dd7f-47fb-a84c-0fa8f00fc675")
-		(property "Reference" "R4"
-			(at 530.86 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10kR"
-			(at 530.86 77.978 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 529.082 80.01 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 530.86 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 530.86 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 530.86 80.01 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d8294818-631b-43e6-9718-b1b5904d9caa")
-		)
-		(pin "1"
-			(uuid "7be4010f-b42a-4b3c-8a95-5d1b35f6ca67")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mr-parts:TDK CGA5L1X7R1H106K160AE")
 		(at 1066.8 269.24 0)
 		(unit 1)
@@ -81649,81 +77404,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0226")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Tuskar Ziptie slot 4.5x2mm")
-		(at 480.06 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b5ec9c5f-8e6d-4f2c-b84b-a985c811e05a")
-		(property "Reference" "ZT1"
-			(at 483.87 76.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 480.06 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Tuskar Ziptie Slot 4.5x2mm"
-			(at 480.06 79.248 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 480.06 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 480.06 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "ZT1")
 					(unit 1)
 				)
 			)
@@ -86501,83 +82181,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 538.48 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cbcdcc4e-7d2c-40e1-9dc1-0b26e541efef")
-		(property "Reference" "#PWR037"
-			(at 538.48 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 538.48 108.966 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 538.48 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 538.48 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "35de6dc5-5f06-4d36-9c9b-faf8501c037f")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 1033.78 49.53 0)
 		(unit 1)
@@ -87259,83 +82862,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR0285")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 494.03 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cd013265-6115-4da9-b983-872eda626ebd")
-		(property "Reference" "#FLG02"
-			(at 494.03 20.955 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 494.03 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 494.03 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 494.03 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 494.03 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "13578328-ff41-40b3-a62e-4a09248f5f49")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -88032,83 +83558,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 525.78 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d00b540f-c0b6-4012-a5f8-0cd0ba00c9b5")
-		(property "Reference" "#PWR029"
-			(at 525.78 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V_SHIP"
-			(at 525.78 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 525.78 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 525.78 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 525.78 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a2165c3-4a68-49f9-b6eb-eaa97c1842c8")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 744.22 355.6 0)
 		(unit 1)
@@ -88534,83 +83983,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "PIN12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 502.92 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d2f68da9-d37b-4f90-b390-46f9f178e96a")
-		(property "Reference" "#PWR022"
-			(at 502.92 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 502.92 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 502.92 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 502.92 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 502.92 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec28d2fc-bd78-4033-b48d-26650aa11bca")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -90438,107 +85810,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Bel Fuse 0679L0750-05")
-		(at 488.95 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d9317582-0224-4328-a987-d5540558b30c")
-		(property "Reference" "F1"
-			(at 488.95 26.924 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "750mA"
-			(at 488.95 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Bel Fuse 0679L"
-			(at 488.95 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0679l-series.pdf"
-			(at 488.95 34.036 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "750 mA 125 V 125 V Fuse Board Mount (Cartridge Style Excluded) Surface Mount 2-SMD, Square End Block"
-			(at 488.95 36.322 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Bel Fuse 0679L0750-05"
-			(at 488.95 38.608 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alt-Part" "Bel Fuse 0679L0750-01"
-			(at 488.95 42.926 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0198f043-3271-4d50-b86a-67c0b4745504")
-		)
-		(pin "2"
-			(uuid "7b1017d2-35a6-4a9c-bb98-8e99fb9653ef")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -95400,96 +90671,6 @@
 		)
 	)
 	(symbol
-		(lib_id "mr-parts:Stackpole RMCA0805FT10K0-HP")
-		(at 530.86 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "efb97357-f95e-4811-9819-0e210ac517ce")
-		(property "Reference" "R5"
-			(at 530.86 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10kR"
-			(at 530.86 103.378 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Stackpole RMCA0805"
-			(at 529.082 105.41 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCA.pdf"
-			(at 530.86 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 530.86 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "Stackpole RMCA0805FT10K0-HP"
-			(at 530.86 105.41 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c2f6cabc-7eac-4fb6-84b1-1390c1d9906e")
-		)
-		(pin "1"
-			(uuid "d11b0662-3fe2-40d2-9146-a44f2b427a0b")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 1066.8 260.35 0)
 		(unit 1)
@@ -95656,81 +90837,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "PLG17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "mr-parts:Tuskar Ziptie slot 4.5x2mm")
-		(at 480.06 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f188a566-e96b-4a28-bf47-d104772091f4")
-		(property "Reference" "ZT3"
-			(at 483.87 86.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 480.06 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "mr-stuff:Tuskar Ziptie Slot 4.5x2mm"
-			(at 480.06 89.408 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 480.06 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 480.06 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "ZT3")
 					(unit 1)
 				)
 			)
@@ -96626,83 +91732,6 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 1148.08 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f8af3bbc-8e7b-4f92-9b89-f4a5f69c7221")
-		(property "Reference" "#PWR0321"
-			(at 1148.08 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_SHIP"
-			(at 1148.08 94.996 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 1148.08 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 1148.08 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 1148.08 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6aa0748a-aa73-4334-8f99-4caa61091786")
-		)
-		(instances
-			(project "Helm Controller"
-				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
-					(reference "#PWR0321")
 					(unit 1)
 				)
 			)
@@ -98664,7 +93693,7 @@
 		)
 	)
 	(sheet
-		(at 161.29 22.86)
+		(at 26.67 22.86)
 		(size 25.4 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -98680,7 +93709,7 @@
 		)
 		(uuid "02b26a7a-a581-4167-a879-372458378c1a")
 		(property "Sheetname" "Power"
-			(at 161.29 22.1484 0)
+			(at 26.67 22.1484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98691,7 +93720,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 161.29 34.8746 0)
+			(at 26.67 34.8746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98927,6 +93956,92 @@
 			(project "Helm Controller"
 				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
 					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 41.91)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "769b97fe-6d36-4ae1-a3f3-590699ef8514")
+		(property "Sheetname" "NMEA 2000"
+			(at 26.67 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "nmea2000.kicad_sch"
+			(at 26.67 55.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "N2K_FDCAN_RX" output
+			(at 52.07 46.99 0)
+			(uuid "4a451d8a-6ebd-4904-8484-2c659dc624e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "N2K_FDCAN_TX" input
+			(at 52.07 44.45 0)
+			(uuid "9c3594a4-1d51-4331-8558-0b5378983765")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BW_OK_MCU" output
+			(at 52.07 49.53 0)
+			(uuid "b2359011-2638-4edc-a4f6-f3c052ce1f9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POWER_CYCLE_MCU" input
+			(at 52.07 52.07 0)
+			(uuid "c116cf4f-ca6b-45e4-b33b-ac484abc7507")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Helm Controller"
+				(path "/66b9b57f-ad5a-4774-9c04-72011a45113c"
+					(page "4")
 				)
 			)
 		)
